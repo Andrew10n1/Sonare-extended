@@ -1,0 +1,199 @@
+package com.example.ui.screens
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import com.example.domain.engine.DailySessionBeat
+import com.example.domain.model.C1Pillar
+import com.example.ui.SituationEvalUiState
+import com.example.ui.components.VisualMediationFunnelCard
+import com.example.ui.ds.DsGhostAction
+import com.example.ui.ds.DsGlowButton
+import com.example.ui.ds.DsMood
+import com.example.ui.ds.DsSpace
+import com.example.ui.theme.LocalVibePalette
+
+@Composable
+internal fun renderVisualSituationBeat(
+    beat: DailySessionBeat,
+    evalState: SituationEvalUiState,
+    pillarColor: Color,
+    onEvaluate: (String, String, String, String, C1Pillar) -> Unit,
+    onReset: () -> Unit,
+    onComplete: () -> Unit
+) {
+    val palette = LocalVibePalette.current
+
+    // Each new scenario gets a clean draft and cannot inherit an old assessment.
+    beat.mediationScenario?.let { med ->
+        var response by rememberSaveable(med.id) { mutableStateOf("") }
+        var showModel by rememberSaveable(med.id) { mutableStateOf(false) }
+        LaunchedEffect(med.id) {
+            response = ""
+            showModel = false
+            onReset()
+        }
+        val canAssess = response.trim().length >= 40 && evalState !is SituationEvalUiState.Loading &&
+            evalState !is SituationEvalUiState.Success
+        Column(
+            modifier = Modifier.fillMaxWidth().padding(horizontal = DsSpace.lg, vertical = DsSpace.md),
+            verticalArrangement = Arrangement.spacedBy(DsSpace.lg)
+        ) {
+            VisualMediationFunnelCard(
+                mediationType = med.mediationType.ifBlank { "Sprachmittlung" },
+                title = med.title,
+                sourceMaterial = med.sourceMaterial,
+                recipientContext = med.recipientContext,
+                pitfalls = med.criticalPitfallsToAvoid
+            )
+            Surface(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(palette.visualStyle.stageRadiusDp.dp),
+                color = palette.imprintStageBg,
+                border = null
+            ) {
+                Column(Modifier.padding(DsSpace.xl), verticalArrangement = Arrangement.spacedBy(DsSpace.md)) {
+                    if (med.cefrDescriptor.isNotBlank()) {
+                        Text("CEFR-BESCHREIBER: " + med.cefrDescriptor, style = MaterialTheme.typography.labelSmall, color = palette.textSecondary)
+                    }
+                    if (med.targetRegister != "neutral") {
+                        Text("REGISTER: " + med.targetRegister, style = MaterialTheme.typography.labelSmall, color = palette.textSecondary)
+                    }
+                    Text(med.sourceMaterial, style = MaterialTheme.typography.bodyMedium, color = palette.textPrimary)
+                    Text("Adressat: " + med.recipientContext, style = MaterialTheme.typography.labelMedium, color = palette.textSecondary)
+                    if (med.criticalPitfallsToAvoid.isNotEmpty()) {
+                        Text("Typische Fallstricke:", style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold), color = palette.textPrimary)
+                        med.criticalPitfallsToAvoid.forEach { pit ->
+                            Text("· " + pit, style = MaterialTheme.typography.bodySmall, color = palette.textSecondary)
+                        }
+                    }
+                    BeatGhost(
+                        text = if (showModel) "Muster ausblenden" else "Musterreformulierung ansehen",
+                        onClick = { showModel = !showModel },
+                        background = palette.elevatedSurface
+                    )
+                    if (showModel) {
+                        Text(med.targetReformulationModel, style = MaterialTheme.typography.bodySmall, color = palette.textSecondary)
+                    }
+                }
+            }
+            Text("DEINE VERMITTLUNG", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = pillarColor)
+            Text(
+                "Fasse die wesentlichen Informationen für den genannten Adressaten zusammen. Bewahre die Aussage, passe Register und Detailtiefe an und vermeide die markierten Fallstricke.",
+                style = MaterialTheme.typography.bodyMedium, color = palette.textSecondary
+            )
+            OutlinedTextField(
+                value = response,
+                onValueChange = {
+                    response = it.take(5000)
+                    if (evalState is SituationEvalUiState.Error) onReset()
+                },
+                modifier = Modifier.fillMaxWidth().testTag("situation_response_input"),
+                minLines = 4,
+                enabled = evalState !is SituationEvalUiState.Loading && evalState !is SituationEvalUiState.Success,
+                label = { Text("Deine eigene Formulierung") }
+            )
+            when (evalState) {
+                is SituationEvalUiState.Loading -> Text("Deine Antwort wird bewertet …", color = palette.textSecondary)
+                is SituationEvalUiState.Error -> Text(evalState.message, color = palette.warningRed)
+                else -> Unit
+            }
+            if (evalState !is SituationEvalUiState.Success) {
+                BeatPrimary(
+                    text = if (evalState is SituationEvalUiState.Error) "Erneut bewerten" else "Vermittlung bewerten",
+                    onClick = { onEvaluate(med.title, med.sourceMaterial, med.recipientContext, response.trim(), beat.targetPillar) },
+                    mood = DsMood.PRIMARY,
+                    enabled = canAssess,
+                    testTag = "situation_assess_btn"
+                )
+            }
+            SituationAssessmentResult(evalState, pillarColor, onComplete)
+        }
+        return
+    }
+
+    beat.personalizedExercise?.let { exercise ->
+        var response by rememberSaveable(exercise.id) { mutableStateOf("") }
+        LaunchedEffect(exercise.id) {
+            response = ""
+            onReset()
+        }
+        val canAssess = response.trim().length >= 40 && evalState !is SituationEvalUiState.Loading &&
+            evalState !is SituationEvalUiState.Success
+        Column(
+            modifier = Modifier.fillMaxWidth().padding(horizontal = DsSpace.lg, vertical = DsSpace.md),
+            verticalArrangement = Arrangement.spacedBy(DsSpace.lg)
+        ) {
+            Surface(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(palette.visualStyle.stageRadiusDp.dp),
+                color = palette.imprintStageBg,
+                border = null
+            ) {
+                Column(Modifier.padding(DsSpace.xl), verticalArrangement = Arrangement.spacedBy(DsSpace.md)) {
+                    Text("SITUATION", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = pillarColor)
+                    Text(exercise.title, style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold), color = palette.imprintStageText)
+                    Text(exercise.learningObjective, style = MaterialTheme.typography.bodyMedium, color = palette.textPrimary)
+                    if (exercise.context.isNotBlank()) Text("Kontext: " + exercise.context, style = MaterialTheme.typography.bodySmall, color = palette.textSecondary)
+                    if (exercise.subRegister.isNotBlank()) Text("Register: " + exercise.subRegister, style = MaterialTheme.typography.labelSmall, color = palette.textSecondary)
+                    Text("DEINE AUFGABE", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = pillarColor)
+                    Text(exercise.speakingTask, style = MaterialTheme.typography.bodyMedium, color = palette.textPrimary)
+                    if (exercise.interactionTask.isNotBlank()) {
+                        Text("UNERWARTETE REAKTION", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = palette.textSecondary)
+                        Text(exercise.interactionTask, style = MaterialTheme.typography.bodyMedium, color = palette.textPrimary)
+                    }
+                    if (exercise.usefulExpressions.isNotEmpty()) {
+                        Text("NÜTZLICHE AUSDRÜCKE", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = palette.textSecondary)
+                        Text(exercise.usefulExpressions.take(5).joinToString(" · "), style = MaterialTheme.typography.bodySmall, color = palette.textSecondary)
+                    }
+                }
+            }
+            Text("DEINE ANTWORT", style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold), color = pillarColor)
+            OutlinedTextField(
+                value = response,
+                onValueChange = {
+                    response = it.take(5000)
+                    if (evalState is SituationEvalUiState.Error) onReset()
+                },
+                modifier = Modifier.fillMaxWidth().testTag("situation_response_input"),
+                minLines = 4,
+                enabled = evalState !is SituationEvalUiState.Loading && evalState !is SituationEvalUiState.Success,
+                label = { Text("Deine eigene Formulierung") }
+            )
+            when (evalState) {
+                is SituationEvalUiState.Loading -> Text("Deine Antwort wird bewertet …", color = palette.textSecondary)
+                is SituationEvalUiState.Error -> Text(evalState.message, color = palette.warningRed)
+                else -> Unit
+            }
+            if (evalState !is SituationEvalUiState.Success) {
+                BeatPrimary(
+                    text = if (evalState is SituationEvalUiState.Error) "Erneut bewerten" else "Antwort bewerten",
+                    onClick = { onEvaluate(exercise.title, exercise.interactionTask, exercise.learningObjective, response.trim(), exercise.mappedPillar) },
+                    mood = DsMood.PRIMARY,
+                    enabled = canAssess,
+                    testTag = "situation_assess_btn"
+                )
+            }
+            SituationAssessmentResult(evalState, pillarColor, onComplete)
+        }
+    }
+}

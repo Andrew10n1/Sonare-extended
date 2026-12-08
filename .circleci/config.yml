@@ -1,0 +1,117 @@
+# Debug APK build on CircleCI free plan, machine executor large (about 15 GB) (30 Nov 2026, Instinct).
+# Why: Codemagic's 8 GB macOS machine runs out of memory in :app:compileDebugKotlin.
+# NOT verified until a run is green.
+version: 2.1
+
+jobs:
+  build-debug-apk:
+    machine:
+      image: ubuntu-2204:current
+    resource_class: large
+    environment:
+      GRADLE_OPTS: "-Dorg.gradle.daemon=false -Dorg.gradle.workers.max=2"
+    steps:
+      - checkout
+      - run:
+          name: JDK 17 and Android SDK
+          command: |
+            exec > >(tee -a /tmp/ci.log) 2>&1
+            set -x
+            sudo apt-get update -qq && sudo apt-get install -y -qq openjdk-17-jdk-headless unzip cmake ninja-build
+            export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+            echo "export JAVA_HOME=$JAVA_HOME" >> $BASH_ENV
+            export ANDROID_HOME=$HOME/android-sdk
+            mkdir -p $ANDROID_HOME/cmdline-tools
+            curl -sL -o /tmp/cmd.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q /tmp/cmd.zip -d $ANDROID_HOME/cmdline-tools
+            mv $ANDROID_HOME/cmdline-tools/cmdline-tools $ANDROID_HOME/cmdline-tools/latest
+            echo "export ANDROID_HOME=$ANDROID_HOME ANDROID_SDK_ROOT=$ANDROID_HOME" >> $BASH_ENV
+            yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
+            $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'ndk;27.0.12077973' 'cmake;3.22.1'
+      - run:
+          name: Fetch whisper.cpp sources
+          command: |
+            exec > >(tee -a /tmp/ci.log) 2>&1
+            set -x
+            git clone --branch v1.5.4 --depth 1 https://github.com/ggerganov/whisper.cpp.git app/src/main/cpp/whisper.cpp
+      - run:
+          name: Debug keystore
+          command: |
+            exec > >(tee -a /tmp/ci.log) 2>&1
+            set -x
+            if [ ! -f debug.keystore ]; then
+              keytool -genkeypair -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+            fi
+      - run:
+          name: Machine memory
+          command: |
+            exec > >(tee -a /tmp/ci.log) 2>&1
+            set -x
+            free -g; nproc; java -version
+      - run:
+          name: Build debug APK
+          no_output_timeout: 40m
+          command: |
+            exec > >(tee -a /tmp/ci.log) 2>&1
+            set -x
+            chmod +x gradlew
+            ./gradlew assembleDebug --no-daemon \
+              -Dorg.gradle.jvmargs="-Xmx10g -XX:MaxMetaspaceSize=1g" \
+              -Pkotlin.compiler.execution.strategy=in-process \
+              -Pkotlin.incremental=false \
+              -Dorg.gradle.caching=false -Dorg.gradle.configuration-cache=false
+      - run:
+          name: Report failure tail
+          when: on_fail
+          command: |
+            tail -c 3800 /tmp/ci.log | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+      - run:
+          name: Report success
+          command: |
+            echo "BUILD OK $(ls -la app/build/outputs/apk/debug | tail -3)" | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+      - store_artifacts:
+          path: app/build/outputs/apk/debug
+          destination: apk
+      - persist_to_workspace:
+          root: .
+          paths:
+            - app/build/outputs/apk/debug
+
+  emulator-shots:
+    machine:
+      image: ubuntu-2204:current
+    resource_class: large
+    steps:
+      - checkout
+      - attach_workspace:
+          at: .
+      - run:
+          name: JDK and SDK tools
+          command: |
+            sudo apt-get update -qq && sudo apt-get install -y -qq openjdk-17-jdk-headless unzip
+            export ANDROID_HOME=$HOME/android-sdk
+            mkdir -p $ANDROID_HOME/cmdline-tools
+            curl -sL -o /tmp/cmd.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q /tmp/cmd.zip -d $ANDROID_HOME/cmdline-tools
+            mv $ANDROID_HOME/cmdline-tools/cmdline-tools $ANDROID_HOME/cmdline-tools/latest
+            echo "export ANDROID_HOME=$ANDROID_HOME" >> $BASH_ENV
+            yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
+            $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager 'build-tools;36.0.0'
+      - run:
+          name: Emulator screenshots
+          no_output_timeout: 25m
+          command: bash scripts/ci-screens.sh sonare-ci-955e0c374a1ad6e6 || true
+      - store_artifacts:
+          path: /tmp/shots
+          destination: shots
+
+workflows:
+  debug-apk:
+    jobs:
+      - build-debug-apk
+      # emulator-shots is paused (30 Nov 2026, Instinct): it never completed and
+      # its hangs blocked the single free-plan queue, so compile checks stalled.
+      # Re-enable by restoring the two lines below once the job is reliable.
+      # - emulator-shots:
+      #     requires:
+      #       - build-debug-apk

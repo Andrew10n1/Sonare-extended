@@ -1,0 +1,719 @@
+package com.example.ui.screens
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.Crossfade
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import com.example.audio.rememberGeminiLiveVoiceController
+import com.example.audio.rememberHybridC1AudioController
+import com.example.domain.engine.MasterControlState
+import com.example.domain.engine.SessionController
+import com.example.domain.model.AdaptiveProductionPrompt
+import com.example.domain.model.C1Pillar
+import com.example.domain.model.C1QuizItem
+import com.example.domain.model.C1VocabCard
+import com.example.domain.model.PersonalizedExercise
+import com.example.domain.model.PostSessionAdaptationSummary
+import com.example.domain.model.VisualLessonModule
+import com.example.domain.model.WritingDiagnosticResult
+import com.example.data.curriculum.C1CurriculumRepository
+import com.example.data.local.AdaptiveLearningTaskEntity
+import com.example.ui.AdaptiveProductionEvalUiState
+import com.example.ui.AuthenticAssessmentUiState
+import com.example.ui.SituationEvalUiState
+import com.example.ui.components.WordLookupUiState
+import com.example.ui.SpontaneousEvalUiState
+import com.example.ui.WritingEvalUiState
+import com.example.ui.ds.AnchorWaveformHero
+import com.example.ui.ds.DsCard
+import com.example.ui.ds.WaveformMeter
+import com.example.ui.ds.DsGhostAction
+import com.example.ui.ds.DsGlowButton
+import com.example.ui.ds.DsMood
+import com.example.ui.ds.DsSpace
+import com.example.ui.theme.LocalVibePalette
+import com.example.ui.theme.Motion
+
+@Composable
+fun SessionPlayerScreen(
+    controlState: MasterControlState,
+    initialBeatIndex: Int = 0,
+    spontaneousEvalState: SpontaneousEvalUiState,
+    situationEvalState: SituationEvalUiState,
+    adaptiveProductionEvalState: AdaptiveProductionEvalUiState,
+    writingEvalState: WritingEvalUiState = WritingEvalUiState.Idle,
+    authenticAssessmentState: AuthenticAssessmentUiState = AuthenticAssessmentUiState.Idle,
+    wordLookupState: WordLookupUiState = WordLookupUiState.Idle,
+    onWordTapped: (String, String, String, String?) -> Unit = { _, _, _, _ -> },
+    onSaveTappedWord: () -> Unit = {},
+    onDismissWordSheet: () -> Unit = {},
+    postSessionAdaptation: PostSessionAdaptationSummary? = null,
+    onBeatCompleted: (String, String) -> Unit,
+    restoredCompletedBeatIds: Set<String> = emptySet(),
+    restoredSkippedBeatIds: Set<String> = emptySet(),
+    onSessionBeatNavigated: (String) -> Unit = {},
+    onSessionBeatSkipped: (String) -> Unit = {},
+    onRecordReadingResult: (String, com.example.domain.model.C1Pillar, Map<Int, Boolean>, Int) -> Unit = { _, _, _, _ -> },
+    pilotResumeStageLoader: (String, (Int?) -> Unit) -> Unit = { _, onResult -> onResult(null) },
+    onPilotStageAdvanced: (String, Int) -> Unit = { _, _ -> },
+    onPilotMediaQuizResult: (String, String, Map<Int, Boolean>, Int) -> Unit = { _, _, _, _ -> },
+    onListeningFreeResponse: (String, String, String) -> Unit = { _, _, _ -> },
+    onPilotPuzzleFirstWrong: (String, String, String, String, String) -> Unit = { _, _, _, _, _ -> },
+    onPilotPuzzleSolved: (String) -> Unit = {},
+    onPilotRecallFirstChoice: (String, String, String, String, String, String, Boolean) -> Unit = { _, _, _, _, _, _, _ -> },
+    onPilotContextFirstChoice: (String, String, String, String, String, String, String, Boolean) -> Unit = { _, _, _, _, _, _, _, _ -> },
+    onSlideCheckpoint: (C1Pillar, Int, Boolean) -> Unit = { _, _, _ -> },
+    onEvaluateSpontaneous: (PersonalizedExercise, String) -> Unit,
+    onResetSpontaneousEval: () -> Unit,
+    onRateSrsCard: (C1VocabCard, Int) -> Unit,
+    onAssessVocabulary: (C1VocabCard, String, String, (Result<com.example.domain.model.AdaptiveProductionAssessment>) -> Unit) -> Unit = { _, _, _, done ->
+        done(Result.failure(IllegalStateException("Bewertung ist hier nicht verfügbar.")))
+    },
+    onRecordRepoStep: (String, String) -> Unit,
+    onRecordMediaMission: (String, Boolean) -> Unit,
+    onSubmitQuizProbe: (C1QuizItem, Int, Long, Boolean) -> Unit,
+    onEvaluateSituationReply: (String, String, String, String, C1Pillar) -> Unit,
+    onEvaluateAdaptiveProduction: (AdaptiveLearningTaskEntity, AdaptiveProductionPrompt, String) -> Unit,
+    onBeginAuthenticStage: (String, String) -> Unit = { _, _ -> },
+    onSubmitAuthenticStage: (String, String, String) -> Unit = { _, _, _ -> },
+    onResetAuthenticAssessment: () -> Unit = {},
+    onEvaluateWriting: (String, String, Boolean, String?) -> Unit = { _, _, _, _ -> },
+    onRetryWriting: ((String?) -> Unit)? = null,
+    onSaveWritingSubmission: (String, String, String, String?, WritingDiagnosticResult) -> Unit = { _, _, _, _, _ -> },
+    onResetAdaptiveProductionEval: () -> Unit,
+    onResetSituationEval: () -> Unit,
+    onConcludeStint: (Int, Long, Int) -> Unit,
+    onAdvanceStintCycle: () -> Unit,
+    onOpenEngineSettings: () -> Unit,
+    onExitToHome: () -> Unit,
+    onOpenLessonArticle: (String) -> Unit = {},
+    onOpenCoachDebrief: () -> Unit = {},
+    modifier: Modifier = Modifier
+) {
+    val palette = LocalVibePalette.current
+    val queue = controlState.dailySessionQueue
+
+    // --- Controller layer (state machine moved out of UI) ---
+    val session = remember(queue, initialBeatIndex, restoredCompletedBeatIds, restoredSkippedBeatIds) {
+        SessionController(queue, initialBeatIndex, restoredCompletedBeatIds, restoredSkippedBeatIds)
+    }
+    // SessionController is a plain mutable state machine. Skipping changes its
+    // activeBeat without Compose observing that mutation, so explicitly invalidate
+    // this screen after a skip to render the next activity (or completion state).
+    // (Bug scan S-01, 29 Nov 2026: pause/resume and the hint toggle mutate the
+    // same unobserved controller, so they bump this revision too — otherwise
+    // the "Pausiert" scrim sticks and the Tipp card never appears.)
+    var sessionUiRevision by remember(queue, initialBeatIndex, restoredCompletedBeatIds, restoredSkippedBeatIds) {
+        mutableStateOf(0)
+    }
+    val sessionStartedAtMs = remember(queue) { System.currentTimeMillis() }
+
+    val audioController = rememberHybridC1AudioController()
+    val liveVoiceController = rememberGeminiLiveVoiceController()
+
+    // Item 5: the audio is the hero — meter the real playback RMS from the
+    // active MediaPlayer session while it plays, release with the screen.
+    val context = LocalContext.current
+
+    // Editorial cover (29 Nov 2026, innovation run): a weakness-led opening
+    // shown ONLY on a fresh start — first beat, nothing restored, nothing
+    // completed. Never on resume (restored ids, initialBeatIndex > 0, or a
+    // completed beat all skip the cover), and never re-shown after the first
+    // beat completes. Dismissal is a tap on "Beginnen", never a timer.
+    val shouldShowCover = initialBeatIndex == 0 &&
+        restoredCompletedBeatIds.isEmpty() &&
+        restoredSkippedBeatIds.isEmpty() &&
+        session.completedCount == 0
+    var showCover by remember(initialBeatIndex, restoredCompletedBeatIds, restoredSkippedBeatIds) {
+        mutableStateOf(shouldShowCover)
+    }
+    val coverBeat = session.activeBeat
+    // Hero-sentence module, resolved the same way VisualSessionBeat resolves
+    // it (orderedModules first, repository fallback) — guarded against an
+    // empty module list, which the beat renderer does not guard.
+    val coverModule: VisualLessonModule? = remember(coverBeat?.id, controlState.orderedModules) {
+        val beat = coverBeat
+        if (beat == null || !beat.offersCurriculumModule) {
+            null
+        } else {
+            controlState.orderedModules
+                .firstOrNull { it.module.pillar == beat.targetPillar }
+                ?.module
+                ?: run {
+                    val modules = C1CurriculumRepository.getInstance(context.applicationContext)
+                        .getModulesForPillar(beat.targetPillar)
+                    if (modules.isEmpty()) null
+                    else modules.getOrNull(Math.abs(beat.id.hashCode()) % modules.size)
+                }
+        }
+    }
+    val coverHeroSentence = remember(coverBeat, coverModule) {
+        coverBeat?.let { SessionPlayerTransitions.coverHeroSentence(it, coverModule) } ?: ""
+    }
+
+    // Diagnostic checkpoint: proves the session screen actually entered composition,
+    // so an export shows whether a reported "start closes the app" failure happens
+    // before or after navigation.
+    LaunchedEffect(Unit) {
+        com.example.diagnostics.FunnelLog.log(
+            java.io.File(context.filesDir, "diagnostics"),
+            com.example.diagnostics.FunnelLog.Events.SESSION_SCREEN_SHOWN,
+            mapOf("beats" to queue.size, "startIndex" to initialBeatIndex)
+        )
+    }
+    DisposableEffect(audioController.audioSessionId) {
+        val sessionId = audioController.audioSessionId
+        if (sessionId != 0) {
+            WaveformMeter.attach(context, sessionId)
+        } else {
+            WaveformMeter.release()
+        }
+        onDispose { WaveformMeter.release() }
+    }
+
+    fun stopAudio() {
+        audioController.stop()
+        liveVoiceController.stopSession()
+    }
+
+    // The session audio stops when the screen leaves composition.
+    DisposableEffect(Unit) {
+        onDispose { stopAudio() }
+    }
+
+    // Sound language (item 2): the session's world ambience follows the active
+    // beat's scene (Platz -> Uni -> Kantine -> Büro); muted in Profil, silent
+    // when the mute is on. (Bug scan A-12, 29 Nov 2026: the old
+    // DisposableEffect(Unit) read the first beat's scene once and never
+    // followed the session, so the whole session played the first beat's
+    // ambience — or silence. The audio stop stays in its own Unit effect so
+    // a scene change never stops session audio.)
+    // The cue decision lives in SessionPlayerTransitions (pure, tested).
+    val ambienceScene = session.activeBeat?.personalizedExercise?.visualSceneType
+    DisposableEffect(ambienceScene) {
+        val ambienceCue = SessionPlayerTransitions.ambienceCueFor(ambienceScene)
+        ambienceCue?.let { com.example.ui.sound.FocusStageSoundManager.startAmbience(it) }
+        onDispose {
+            com.example.ui.sound.FocusStageSoundManager.stopAmbience()
+        }
+    }
+
+    // Hardware Back mid-session asks first (7 Dec 2026, UX audit P1-6): it used to leave at once.
+    // The cover (nothing started) and a finished stint still leave immediately. Progress is
+    // persisted per beat, so leaving does not lose it.
+    var confirmExit by remember { mutableStateOf(false) }
+    BackHandler {
+        if (showCover || session.isStintCompleted) {
+            stopAudio()
+            onExitToHome()
+        } else {
+            confirmExit = true
+        }
+    }
+    if (confirmExit) {
+        com.example.ui.ds.ImmersiveDialog(
+            title = "Sitzung verlassen?",
+            onDismiss = { confirmExit = false },
+            tag = "session_exit_dialog"
+        ) {
+            Column {
+                com.example.ui.ds.DialogText("Schon erledigte Schritte bleiben gespeichert. Auf Heute kannst du die Sitzung fortsetzen.")
+                androidx.compose.foundation.layout.Spacer(Modifier.height(20.dp))
+                com.example.ui.ds.ImmersiveButton("Weitermachen", { confirmExit = false }, "session_exit_stay")
+                androidx.compose.foundation.layout.Spacer(Modifier.height(10.dp))
+                com.example.ui.ds.ImmersiveButton(
+                    "Verlassen",
+                    {
+                        confirmExit = false
+                        stopAudio()
+                        com.example.ui.sound.FocusStageSoundManager.stopAmbience()
+                        onExitToHome()
+                    },
+                    "session_exit_leave",
+                    primary = false
+                )
+            }
+        }
+    }
+
+    // Authentic lesson stage begins when its beat becomes active (freeze +
+    // crash recovery); assessment state resets when the beat changes.
+    // Keyed by id AND position: a queue can repeat an id, and the effect must still reset per step.
+    LaunchedEffect(session.activeBeat?.id, session.completedCount + session.skippedBeatIds.size) {
+        session.activeBeat?.let { beat ->
+            val lessonId = beat.authenticLessonId
+            val stageId = beat.authenticLessonStageId
+            if (lessonId != null && stageId != null) {
+                onBeginAuthenticStage(lessonId, stageId)
+            }
+            onResetAuthenticAssessment()
+        }
+    }
+
+    // A fully restored stint was already concluded before the process died;
+    // concluding again would double-count session activity. (Bug scan S-02,
+    // 29 Nov 2026: the comment stated the hazard but the code had no guard.)
+    // Only conclude a stint this composition has actually seen incomplete
+    // first: a restored session starts completed and must not re-fire
+    // onConcludeStint, while a stint completed live still concludes once.
+    // Lane P (3 Dec 2026): conclude from the tap handlers, not from a
+    // composition effect. The effect's guards were reset whenever the screen's
+    // remember keys changed (restored ids / queue are recomputed from persisted
+    // progress), so a stint completed live looked "restored" and was never
+    // concluded: minutes stayed 0 and the debrief sat on "Zeit wird berechnet".
+    // A handler only runs for a live session that was incomplete before the
+    // tap, so a restored (already complete) stint still never concludes twice.
+    fun concludeIfJustCompleted(wasCompleted: Boolean) {
+        if (!wasCompleted && session.isStintCompleted) {
+            onConcludeStint(
+                session.completedCount,
+                sessionStartedAtMs,
+                controlState.dailyGoalMinutes
+            )
+        }
+    }
+
+    // Advance to the next beat (idempotent completion via SessionController).
+    fun advanceToNextSector() {
+        stopAudio()
+        val wasCompleted = session.isStintCompleted
+        session.activeBeat?.let { finished ->
+            session.completeBeat(finished)?.let { completed ->
+                onSessionBeatNavigated(completed.id)
+                // SessionController is not Compose state: without an explicit
+                // invalidation the next beat only renders once some other state
+                // changes (observed on device as dead "Weiter" taps).
+                sessionUiRevision += 1
+                concludeIfJustCompleted(wasCompleted)
+            }
+        }
+    }
+
+    // Skip: move to the next activity WITHOUT recording completion evidence.
+    // The skip is persisted distinctly (Task 5) so it survives interruption.
+    fun skipBeat() {
+        stopAudio()
+        session.setHint(false)
+        val wasCompleted = session.isStintCompleted
+        session.skipBeat()?.let { skipped ->
+            onSessionBeatSkipped(skipped.id)
+            sessionUiRevision += 1
+            concludeIfJustCompleted(wasCompleted)
+        }
+    }
+
+    val scrollState = rememberScrollState()
+
+    val haptic = LocalHapticFeedback.current
+
+    ThemedSessionWrapper(
+        controlState = controlState,
+        activeBeat = session.activeBeat,
+        etaMinutes = session.etaMinutes,
+        modifier = modifier,
+        onExit = {
+            stopAudio()
+            com.example.ui.sound.FocusStageSoundManager.stopAmbience()
+            onExitToHome()
+        },
+        // While the cover is up the header stays hidden, so the cover is the
+        // first screen with no dashboard chrome above it.
+        showHeader = !showCover,
+        content = {
+            if (showCover && coverBeat != null) {
+                // The pilot-resume gate stays BEHIND the dismissal: the beat
+                // (and its checkpoint load) first composes after "Beginnen",
+                // and the skeleton branch below still guards it.
+                SessionCover(
+                    beat = coverBeat,
+                    controlState = controlState,
+                    heroSentence = coverHeroSentence,
+                    totalBeats = session.totalCount,
+                    etaMinutes = session.etaMinutes,
+                    stepTitles = SessionStepTitles.friendlyAll(session.queuedBeats.map { it.beatType to it.title }),
+                    onBegin = { showCover = false },
+                    onExit = {
+                        stopAudio()
+                        com.example.ui.sound.FocusStageSoundManager.stopAmbience()
+                        onExitToHome()
+                    }
+                )
+            } else {
+            // Session invalidation (pre-existing mechanism — the read matters,
+            // not the value): SessionController is a plain mutable state
+            // machine, so this read during composition is what re-renders
+            // the screen after a skip, a pause/resume or a hint toggle
+            // (S-01). It used to feed the theater-glow seed; the glow is
+            // deleted, the read stays.
+            @Suppress("UNUSED_VARIABLE")
+            val uiRevision = sessionUiRevision
+            // Focus stage (directive §4.2, 29 Nov 2026, worker W5): the
+            // breathing glow + particle drift were decorative motion — the
+            // glow animated nothing linguistic, so both are deleted. The
+            // stage keeps a static low-alpha tint (the old reduced-motion
+            // value), so reduced-motion and full-motion render identically.
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .testTag("session_activity_host")
+                    .background(
+                        androidx.compose.ui.graphics.Brush.verticalGradient(
+                            listOf(com.example.ui.ds.PaletteB.BgBase, com.example.ui.ds.PaletteB.BgBase)
+                        )
+                    )
+                    .padding(horizontal = 18.dp)
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .weight(1f)
+                        .padding(vertical = 10.dp),
+                    verticalArrangement = Arrangement.spacedBy(DsSpace.md)
+                ) {
+                    // (Bug scan A-13, 29 Nov 2026.) The active beat is
+                    // captured once so the null check below and the use in
+                    // the else branch can never disagree — the old
+                    // `session.activeBeat!!` re-read a plain getter on the
+                    // non-observable controller after the check.
+                    val activeBeat = session.activeBeat
+                    if (session.isStintCompleted) {
+                        // 3 Dec 2026, Instinct (lane A): the stint end opens the combined debrief screen
+                        // once, as soon as the coach debrief exists. Back returns to this card, which keeps
+                        // its buttons; it does not re-open (saved flag).
+                        var debriefAutoOpened by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+                        val debriefReady = postSessionAdaptation?.coachDebrief != null
+                        LaunchedEffect(debriefReady) {
+                            if (debriefReady && !debriefAutoOpened) {
+                                debriefAutoOpened = true
+                                onOpenCoachDebrief()
+                            }
+                        }
+                        Column(modifier = Modifier.fillMaxSize().verticalScroll(scrollState)) {
+                            StintCompletedCard(
+                                completedCount = session.completedCount,
+                                totalSectorsCount = session.totalCount,
+                                overallIndexPercent = controlState.overallC1Index.toInt(),
+                                cefrLevel = controlState.cefrLevel,
+                                hasScoredEvidence = controlState.hasScoredSkillEvidence &&
+                                    hasEvidenceFloorForPercent(
+                                        controlState.scoredAssessmentCount,
+                                        controlState.scoredSkillCount
+                                    ),
+                                adaptationSummary = postSessionAdaptation,
+                                practicedSkills = queue.map { it.targetPillar.titleDe }.distinct(),
+                                expressionsEncountered = queue.sumOf { it.srsCards.size },
+                                keyCorrectionDe = controlState.dominantErrorArchetype?.labelDe
+                                    ?: postSessionAdaptation?.weakestPillarLabel?.takeIf { it.isNotBlank() }
+                                    ?: "",
+                                onBackToHome = onExitToHome,
+                                onNextStint = {
+                                    onAdvanceStintCycle()
+                                },
+                                onOpenEngine = onOpenEngineSettings,
+                                onOpenCoachDebrief = onOpenCoachDebrief
+                            )
+                        }
+                    } else if (activeBeat == null) {
+                        Column(modifier = Modifier.fillMaxSize().verticalScroll(scrollState)) {
+                            com.example.ui.ds.DsStateView(
+                                kind = com.example.ui.ds.DsStateKind.EMPTY,
+                                title = if (queue.isEmpty()) "Keine Aufgaben bereit" else "Sitzung wird vorbereitet",
+                                body = if (queue.isEmpty()) {
+                                    "Dein Lernstand liefert gerade keine passenden Schritte."
+                                } else {
+                                    "Die ersten Schritte werden zusammengestellt."
+                                },
+                                actionLabel = if (queue.isEmpty()) "Zurück zu Heute" else null,
+                                onAction = if (queue.isEmpty()) onExitToHome else null
+                            )
+                        }
+                    } else {
+                        // The only control row: pause / hint / skip stay obvious and
+                        // 48 dp tall. Step position and remaining time are shown once
+                        // in the wrapper's contextual line — never duplicated here.
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("session_controls"),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            com.example.ui.ds.DsButton(
+                                text = if (session.paused) "Weiter" else "Pause",
+                                tone = com.example.ui.ds.DsButtonTone.Chip,
+                                tag = "session_pause",
+                                onClick = {
+                                    session.togglePause()
+                                    if (session.paused) stopAudio()
+                                    // S-01: the controller is unobserved — bump
+                                    // the revision so the label/scrim recompose.
+                                    sessionUiRevision += 1
+                                },
+                            )
+                            com.example.ui.ds.DsButton(
+                                text = if (session.showHint) "Tipp aus" else "Tipp",
+                                tone = if (session.showHint) com.example.ui.ds.DsButtonTone.Primary else com.example.ui.ds.DsButtonTone.Text,
+                                tag = "session_hint",
+                                // S-01: bump the revision so the hint card recomposes.
+                                onClick = { session.setHint(!session.showHint); sessionUiRevision += 1 }
+                            )
+                            // One-tap confirm: the first tap arms, the second skips; it disarms after 4 s
+                            // or when the step changes. Skip never records evidence (unchanged).
+                            var skipArmed by remember(activeBeat.id) { mutableStateOf(false) }
+                            LaunchedEffect(skipArmed, activeBeat.id) {
+                                if (skipArmed) {
+                                    kotlinx.coroutines.delay(4000)
+                                    skipArmed = false
+                                }
+                            }
+                            com.example.ui.ds.DsButton(
+                                text = if (skipArmed) "Wirklich überspringen?" else "Überspringen",
+                                tone = com.example.ui.ds.DsButtonTone.Text,
+                                tag = "session_skip",
+                                onClick = {
+                                    if (skipArmed) {
+                                        skipArmed = false
+                                        skipBeat()
+                                    } else {
+                                        skipArmed = true
+                                    }
+                                }
+                            )
+                        }
+                        // Item 5: the anchor's audio as the focal visual — the
+                        // hero waveform follows the real playback amplitude.
+                        // 2 Dec 2026: the strip only shows while audio plays; on text steps it
+                        // took 56dp of a small screen and cropped the step card.
+                        if (audioController.isPlaying) {
+                            AnchorWaveformHero(
+                                seed = activeBeat.id.hashCode(),
+                                playing = audioController.isPlaying,
+                                metering = WaveformMeter.active,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(56.dp)
+                            )
+                        }
+                        if (session.showHint) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clip(androidx.compose.foundation.shape.RoundedCornerShape(14.dp))
+                                    .background(palette.primaryAccent.copy(alpha = 0.10f))
+                                    .padding(horizontal = DsSpace.lg, vertical = DsSpace.md),
+                                verticalArrangement = Arrangement.spacedBy(DsSpace.xs)
+                            ) {
+                                Text(
+                                    text = "HINWEIS",
+                                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                    color = palette.primaryAccent
+                                )
+                                Text(
+                                    text = session.activeBeatHint()?.takeIf { it.isNotBlank() }
+                                        ?: "Konzentriere dich auf die markierte Struktur und produziere dann eigenständig.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = palette.textPrimary
+                                )
+                            }
+                        }
+                        val pilotUnitId = activeBeat.repoUnit?.unit?.id
+                        // Tri-state resume gate: null = no checkpoint (fresh start), and the beat
+                        // must not compose until the load finished, because VisualSessionBeat seeds
+                        // its section stage in remember(beat.id) at first composition. A resume value
+                        // arriving after first composition could never apply, so the restored
+                        // progress would be silently ignored and the just-completed checkpoint write
+                        // could then overwrite a more advanced live session on the next resume.
+                        var pilotResumeLoaded by remember(pilotUnitId) { mutableStateOf(pilotUnitId == null) }
+                        var pilotResumeStage by remember(pilotUnitId) { mutableStateOf<Int?>(null) }
+                        LaunchedEffect(pilotUnitId) {
+                            if (pilotUnitId != null) {
+                                pilotResumeStageLoader(pilotUnitId) { loaded ->
+                                    pilotResumeStage = loaded
+                                    pilotResumeLoaded = true
+                                }
+                            }
+                        }
+                        Box(modifier = Modifier.fillMaxSize()) {
+                            if (pilotUnitId != null && !pilotResumeLoaded) {
+                                Column(
+                                    modifier = Modifier.fillMaxWidth().padding(DsSpace.lg),
+                                    verticalArrangement = Arrangement.spacedBy(DsSpace.sm)
+                                ) {
+                                    Text(
+                                        text = "Gespeicherter Lernstand wird geladen",
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = palette.textSecondary
+                                    )
+                                    com.example.ui.ds.DsSkeletonLine(widthFraction = 0.85f)
+                                    com.example.ui.ds.DsSkeletonLine(widthFraction = 0.6f)
+                                    com.example.ui.ds.DsSkeletonLine(widthFraction = 0.4f)
+                                }
+                            } else {
+                                Crossfade(
+                                    targetState = activeBeat,
+                                    animationSpec = tween(
+                                        durationMillis = Motion.ENTER_MS,
+                                        easing = Motion.easeEnter
+                                    ),
+                                    label = "beatTransition"
+                                ) { beatForRender ->
+                                    // Directional read: each new phase enters from the
+                                    // right and settles — the session moves forward.
+                                    val slide = remember(beatForRender) { Animatable(1f) }
+                                    LaunchedEffect(beatForRender) {
+                                        slide.animateTo(
+                                            0f,
+                                            tween(durationMillis = Motion.ENTER_MS, easing = Motion.easeEnter)
+                                        )
+                                    }
+                                    Box(
+                                        modifier = Modifier
+                                            .fillMaxSize()
+                                            .graphicsLayer {
+                                                translationX = slide.value * 28.dp.toPx()
+                                                alpha = 1f - 0.3f * slide.value
+                                            }
+                                    ) {
+                                        DaylightNightScope {
+                                        androidx.compose.runtime.CompositionLocalProvider(com.example.ui.ds.LocalFlatCards provides true) {
+                                        Box(Modifier.fillMaxSize().background(com.example.ui.ds.PaletteB.BgBase)) {
+                                        SessionReadingTheme {
+                                        VisualSessionBeat(
+                                            modifier = Modifier.fillMaxSize(),
+                                            beat = beatForRender,
+                                            controlState = controlState,
+                                            pilotResumeStage = pilotResumeStage,
+                                            onPilotStageAdvanced = onPilotStageAdvanced,
+                                            onPilotMediaQuizResult = onPilotMediaQuizResult,
+                                            onListeningFreeResponse = onListeningFreeResponse,
+                                            onPilotPuzzleFirstWrong = onPilotPuzzleFirstWrong,
+                                            onPilotPuzzleSolved = onPilotPuzzleSolved,
+                                            onPilotRecallFirstChoice = onPilotRecallFirstChoice,
+                                            onPilotContextFirstChoice = onPilotContextFirstChoice,
+                                            onSlideCheckpoint = onSlideCheckpoint,
+                                            adaptiveProductionEvalState = adaptiveProductionEvalState,
+                                            writingEvalState = writingEvalState,
+                                            authenticAssessmentState = authenticAssessmentState,
+                                            wordLookupState = wordLookupState,
+                                            onWordTapped = onWordTapped,
+                                            onSaveTappedWord = onSaveTappedWord,
+                                            onDismissWordSheet = onDismissWordSheet,
+                                            audioController = audioController,
+                                            situationEvalState = situationEvalState,
+                                            spontaneousEvalState = spontaneousEvalState,
+                                            postSessionAdaptation = postSessionAdaptation,
+                                            onBeatCompleted = { beatId, beatType ->
+                                                onBeatCompleted(beatId, beatType)
+                                                // Tactile confirmation: the phase is done.
+                                                haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                                                advanceToNextSector()
+                                            },
+                                            onRecordReadingResult = onRecordReadingResult,
+                                            onEvaluateSpontaneous = onEvaluateSpontaneous,
+                                            onResetSpontaneousEval = onResetSpontaneousEval,
+                                            onRateSrsCard = onRateSrsCard,
+                                            onAssessVocabulary = onAssessVocabulary,
+                                            onRecordRepoStep = onRecordRepoStep,
+                                            onRecordMediaMission = onRecordMediaMission,
+                                            onSubmitQuizProbe = onSubmitQuizProbe,
+                                            onEvaluateSituationReply = onEvaluateSituationReply,
+                                            onEvaluateAdaptiveProduction = onEvaluateAdaptiveProduction,
+                                            onSubmitAuthenticStage = onSubmitAuthenticStage,
+                                            onEvaluateWriting = onEvaluateWriting,
+                                            onSaveWritingSubmission = onSaveWritingSubmission,
+                                            onResetAdaptiveProductionEval = onResetAdaptiveProductionEval,
+                                            onResetSituationEval = onResetSituationEval,
+                                            onConcludeStint = onConcludeStint,
+                                            onAdvanceStintCycle = onAdvanceStintCycle,
+                                            onOpenEngineSettings = onOpenEngineSettings,
+                                            onExitToHome = onExitToHome,
+                                            onOpenLessonArticle = onOpenLessonArticle,
+                                            // Owner bug (6 Dec 2026): a payload-less step was a dead
+                                            // card; its primary action runs the session's own skip.
+                                            onSkipStep = { skipBeat() }
+                                        )
+                                        }
+                                        }
+                                        }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        // §7.6 Pause: scrim over the (state-preserving) beat; resume returns to it.
+                        if (session.paused) {
+                            com.example.ui.ds.ImmersiveBackdrop(
+                                accent = com.example.ui.ds.SkillAccent.Hoeren,
+                                modifier = Modifier.fillMaxSize()
+                            ) {
+                                Column(
+                                    modifier = Modifier.fillMaxSize().padding(DsSpace.xxl),
+                                    verticalArrangement = Arrangement.spacedBy(DsSpace.lg, Alignment.CenterVertically),
+                                    horizontalAlignment = Alignment.CenterHorizontally
+                                ) {
+                                    Text(
+                                        text = "Pausiert",
+                                        style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.Bold),
+                                        color = androidx.compose.ui.graphics.Color.White
+                                    )
+                                    com.example.ui.ds.ImmersiveButton(
+                                        text = "Weiter lernen",
+                                        // S-01: bump the revision so the
+                                        // scrim recomposes away on resume.
+                                        onClick = { session.togglePause(); sessionUiRevision += 1 },
+                                        tag = "session_resume",
+                                        accent = com.example.ui.ds.SkillAccent.Hoeren
+                                    )
+                                    // Leave from the pause sheet: same exit path as the header exit.
+                                    com.example.ui.ds.ImmersiveButton(
+                                        text = "Sitzung verlassen",
+                                        onClick = {
+                                            stopAudio()
+                                            com.example.ui.sound.FocusStageSoundManager.stopAmbience()
+                                            onExitToHome()
+                                        },
+                                        tag = "session_pause_leave",
+                                        primary = false
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            }
+        }
+    )
+}

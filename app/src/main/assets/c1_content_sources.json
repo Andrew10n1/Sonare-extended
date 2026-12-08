@@ -1,0 +1,4208 @@
+{
+  "version": "1.6",
+  "updated": "2026-11-26",
+  "note": "Online content sources for the adaptive controller. GermanLearningResourceDiscovery parses this asset and falls back to its built-in defaults when the asset is missing or invalid. externalListeningSources from c1_repo_bundle.json are merged at load time. Roles and session use per source follow the curriculum strategy: sources are the learning backbone with defined roles, not optional links. WS07-Kreuzreferenz 23 Nov 2026: alle Podcast-Feed-IDs der authenticMissions/mediaImmersionMissions sind jetzt hier gepflegt; Missions liefern KEIN eigenes Audio, der Player streamt Folgen aus diesen Live-RSS-Feeds. Publisher pages are linked rather than copied; transcript and caption availability is tracked per episode/video.",
+  "feeds": [
+    {
+      "id": "quarks",
+      "name": "Quarks",
+      "feedUrl": "https://www.quarks.de/feed/",
+      "allowedHosts": [
+        "quarks.de",
+        "www.quarks.de"
+      ],
+      "format": "VISUAL_MAGAZINE",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "VOCABULARY",
+        "GRAMMAR"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliche Wissensbeiträge. Artikelgrafiken und interaktive Elemente bleiben auf der Originalseite; Rechte pro Beitrag beachten.",
+      "roleDe": "Visueller Primäreinstieg",
+      "sessionUseDe": "Einen illustrierten Artikel beim Anbieter öffnen, das Konzept anhand der Originalgrafiken verstehen, Redemittel extrahieren und die Implikationen diskutieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "INFOGRAPHIC",
+        "PROVIDER_ORIGINAL"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "zdfheute",
+      "name": "ZDFheute",
+      "feedUrl": "https://www.zdf.de/rss/zdf/nachrichten",
+      "allowedHosts": [
+        "zdf.de",
+        "www.zdf.de",
+        "zdfheute.de",
+        "www.zdfheute.de"
+      ],
+      "format": "VIDEO",
+      "relatedSkills": [
+        "LISTENING",
+        "READING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Verfügbarkeit einzelner Videos kann variieren",
+      "roleDe": "Nachrichtensprache & Aktualität",
+      "sessionUseDe": "Die Hauptmeldung verstehen, formale Nachrichtensprache lernen, das Geschehen zusammenfassen und dieselbe Meldung mit einer zweiten Quelle vergleichen."
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "feedUrl": "https://rss.dw.com/rdf/rss-de-top",
+      "allowedHosts": [
+        "dw.com",
+        "www.dw.com",
+        "rss.dw.com"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliche Nachrichten und Lernangebote",
+      "roleDe": "Nachrichten & Lernmedien",
+      "sessionUseDe": "Aktuelle Beiträge mit Sprachfokus nutzen, zentrale Aussagen identifizieren und den Wortschatz des Themas aktivieren."
+    },
+    {
+      "id": "tagesschau",
+      "name": "tagesschau",
+      "feedUrl": "https://www.tagesschau.de/xml/rss2/",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliche Nachrichten der ARD (Live-RSS, geprüft 26.11.2026)",
+      "roleDe": "Tagesaktuelle Nachrichtensprache",
+      "sessionUseDe": "Die Hauptmeldung des Tages lesen, Kernaussagen und Zitate bestimmen und dieselbe Meldung als Hörtext mit der Video-Version vergleichen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "practiceTier": "CORE"
+    },
+    {
+      "id": "deutschlandfunk",
+      "name": "Deutschlandfunk",
+      "feedUrl": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "WRITING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliche Hörfunknachrichten (Live-RSS, geprüft 26.11.2026)",
+      "roleDe": "Sachtext-Register & Hintergrund",
+      "sessionUseDe": "Einen Hintergrundbeitrag lesen, das Sachtext-Register mit Nachrichtensprache vergleichen und eine eigene Stellungnahme mit Redebeitrag verfassen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "practiceTier": "CORE"
+    },
+    {
+      "id": "deutschland3000-feed",
+      "name": "Deutschland3000 mit Eva Schulz",
+      "feedUrl": "https://www.ndr.de/n-joy/podcast/podcast4504.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "SPEAKING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "ARD-Seite und offizieller NDR-RSS geprüft (22.11.2026). Lange Folgen; kein Transkript bestätigt. Themen und Tempo je nach Gast unterschiedlich.",
+      "roleDe": "Alltagsgespräche · Erzählen und Nachfragen",
+      "sessionUseDe": "Drei bis acht Minuten hören, Füllwörter und Selbstkorrekturen erkennen, die Geschichte nacherzählen und eine natürliche Anschlussfrage beantworten.",
+      "sourceTags": [
+        "GENERAL_COLLOQUIAL"
+      ],
+      "practiceTier": "CORE"
+    },
+    {
+      "id": "bpb-online-feed",
+      "name": "bpb · Neue Online-Angebote",
+      "feedUrl": "https://www.bpb.de/rss-feed/133223.rss",
+      "allowedHosts": [
+        "bpb.de",
+        "www.bpb.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "WRITING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Muttersprachliches Deutsch. Allgemeiner bpb-Feed, nicht nur Grafiken. Originalseite mit Abbildungen und Lizenz pro Beitrag prüfen; keine pauschale CC-Lizenz für alle Inhalte.",
+      "roleDe": "Aktuelle politische Bildung · Original mit Abbildungen",
+      "sessionUseDe": "Einen passenden Originalbeitrag öffnen und Argumente mit Daten und Grafiken abgleichen. Rechte und Datum pro Beitrag beachten.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "fluter-feed",
+      "name": "fluter / bpb",
+      "feedUrl": "https://www.fluter.de/rss.xml",
+      "allowedHosts": [
+        "fluter.de",
+        "www.fluter.de"
+      ],
+      "format": "VISUAL_MAGAZINE",
+      "relatedSkills": [
+        "READING",
+        "WRITING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliche Gesellschaftsartikel",
+      "roleDe": "Gesellschaftliche Themen lesen",
+      "sessionUseDe": "Zugänglich aufbereitete Gesellschaftsthemen lesen, Positionen vergleichen und als Einstieg in Diskussionen nutzen.",
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "tagesschau_100s",
+      "name": "tagesschau in 100 Sekunden",
+      "feedUrl": "https://www.tagesschau.de/multimedia/sendung/tagesschau_in_100_sekunden/podcast-ts100-audio-100~podcast.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de",
+        "download.tagesschau.de",
+        "tagesschau-progressive.ard-mcdn.de"
+      ],
+      "format": "NEWS_BRIEF",
+      "relatedSkills": [
+        "LISTENING",
+        "READING"
+      ],
+      "accessNoteDe": "Kostenfreier ARD-Podcast, URLs auf download.tagesschau.de",
+      "roleDe": "Nachrichtensprache im Kurzformat",
+      "sessionUseDe": "100 Sekundenblindhören, Kernfakten notieren, dann zweites Hören mit Transkript."
+    },
+    {
+      "id": "swr_wissen",
+      "name": "SWR Wissen",
+      "feedUrl": "https://www.swr.de/~rss/swrkultur/programm/podcast-swr-das-wissen-102.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de",
+        "media.swr.de"
+      ],
+      "format": "SCIENCE_TALK",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenloser offizieller RSS-Feed mit direkten Audio-Enclosures. Ein veröffentlichtes Transkript ist nicht für jede Folge zugesichert; Folge und Manuskript einzeln prüfen.",
+      "roleDe": "Wissenschaftssprache erklärt",
+      "sessionUseDe": "Beitrag global verstehen, Fachbegriffe sammeln, erklärt lautsprechen.",
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "dlf_der_tag",
+      "name": "Deutschlandfunk: Der Tag",
+      "feedUrl": "https://www.deutschlandfunk.de/podcast-104.xml",
+      "allowedHosts": [
+        "audio.deutschlandfunk.de",
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "NEWS_ANALYSIS",
+      "relatedSkills": [
+        "LISTENING",
+        "SPEAKING"
+      ],
+      "accessNoteDe": "Kostenfreier DLF-Podcast",
+      "roleDe": "Analytische Argumentation",
+      "sessionUseDe": "Positionen des Tages diskutieren und eine eigene Stellungnahme begründen."
+    },
+    {
+      "id": "tagesschau_wissen",
+      "name": "tagesschau · Wissen",
+      "feedUrl": "https://www.tagesschau.de/wissen/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Wissenschaft in klarem Nachrichtendeutsch",
+      "sessionUseDe": "Einen Artikel lesen, drei Fachbegriffe markieren und die Kernaussage in zwei Sätzen wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "tagesschau_inland",
+      "name": "tagesschau · Inland",
+      "feedUrl": "https://www.tagesschau.de/inland/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Politik und Gesellschaft",
+      "sessionUseDe": "Position und Gegenposition im Text finden und mit eigenen Worten zusammenfassen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "tagesschau_ausland",
+      "name": "tagesschau · Ausland",
+      "feedUrl": "https://www.tagesschau.de/ausland/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Internationale Politik",
+      "sessionUseDe": "Nachrichtenwortschatz sammeln und den Bericht mündlich nacherzählen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "tagesschau_wirtschaft",
+      "name": "tagesschau · Wirtschaft",
+      "feedUrl": "https://www.tagesschau.de/wirtschaft/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Wirtschaft und Arbeit",
+      "sessionUseDe": "Zahlen und Zusammenhänge im Text finden und Funktionsverbgefüge notieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "tagesschau_kultur",
+      "name": "tagesschau · Kultur",
+      "feedUrl": "https://www.tagesschau.de/kultur/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Kultur und Debatten",
+      "sessionUseDe": "Wertende Sprache erkennen und die Haltung des Textes benennen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "dlf_wissen",
+      "name": "Deutschlandfunk · Wissen",
+      "feedUrl": "https://www.deutschlandfunk.de/wissen-106.rss",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Forschung und Gesellschaft",
+      "sessionUseDe": "Abschnitte vorlesen lassen, Fachwortschatz sammeln und die These herausarbeiten.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "mdr_nachrichten",
+      "name": "MDR · Nachrichten",
+      "feedUrl": "https://www.mdr.de/nachrichten/index-rss.xml",
+      "allowedHosts": [
+        "mdr.de",
+        "www.mdr.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Regionale und überregionale Nachrichten",
+      "sessionUseDe": "Meldung lesen, Quelle und Aussage trennen, eine Anschlussfrage formulieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "dlfnova_history",
+      "name": "Deutschlandfunk Nova · Eine Stunde History",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/eine-stunde-history",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de",
+        "podcast-mp3.dradio.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Geschichte als erzählte Reportage",
+      "sessionUseDe": "Zehn Minuten hören, Zeitangaben und Ursachen notieren, das Ereignis nacherzählen.",
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "dlfnova_hielscher",
+      "name": "Deutschlandfunk Nova · Hielscher oder Haase",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/hielscher-oder-haase",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de",
+        "podcast-mp3.dradio.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "SPEAKING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Gespräch, Meinung, Humor",
+      "sessionUseDe": "Argumente beider Seiten sammeln und die eigene Position mündlich begründen."
+    },
+    {
+      "id": "swr2_wissen",
+      "name": "SWR2 Wissen",
+      "feedUrl": "https://www.swr.de/~rss/swr2/programm/podcast-swr2-wissen-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de",
+        "media.swr.de",
+        "swr-pd.ard-mcdn.de"
+      ],
+      "format": "SCIENCE_TALK",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Wissenschaft für Erwachsene",
+      "sessionUseDe": "Eine Folge in Abschnitten hören, Fachbegriffe markieren, Kernthese zusammenfassen.",
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "correctiv",
+      "name": "CORRECTIV · Recherche",
+      "feedUrl": "https://correctiv.org/feed/",
+      "allowedHosts": [
+        "correctiv.org"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Gemeinnütziger Recherchejournalismus",
+      "sessionUseDe": "Eine Recherche lesen, Belege und Behauptungen trennen und das Ergebnis in drei Sätzen darlegen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "dlf_politik",
+      "name": "Deutschlandfunk · Politik",
+      "feedUrl": "https://www.deutschlandfunk.de/politikportal-100.rss",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Politik und Hintergrund",
+      "sessionUseDe": "Hintergrundtext lesen, Positionen vergleichen und eine eigene begründete Einschätzung formulieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "hr_info",
+      "name": "hessenschau · Nachrichten",
+      "feedUrl": "https://www.hessenschau.de/index.rss",
+      "allowedHosts": [
+        "hessenschau.de",
+        "hr.de",
+        "hr1.de",
+        "www.hessenschau.de",
+        "www.hr.de",
+        "www.hr1.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Regionalnachrichten aus Hessen",
+      "sessionUseDe": "Meldung lesen, Behördensprache und Fachbegriffe sammeln und sachlich zusammenfassen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "kn_amnesty",
+      "name": "Amnesty International Deutschland",
+      "feedUrl": "https://www.amnesty.de/rss.xml",
+      "allowedHosts": [
+        "amnesty.de",
+        "www.amnesty.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Menschenrechte und Gesellschaft",
+      "sessionUseDe": "Argumentation und Appell im Text unterscheiden und die Zielgruppe benennen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "ndr_info",
+      "name": "NDR Info · Nachrichten",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/index-rss.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "tagesschau.de",
+        "www.ndr.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Nachrichten aus dem Norden",
+      "sessionUseDe": "Meldung lesen, Schlüsselwörter markieren und mündlich nacherzählen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "ndr_kultur",
+      "name": "NDR Kultur",
+      "feedUrl": "https://www.ndr.de/kultur/index-rss.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Kultur, Literatur, Gesellschaft",
+      "sessionUseDe": "Wertende Sprache erkennen und das Urteil des Textes in eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "netzpolitik",
+      "name": "netzpolitik.org",
+      "feedUrl": "https://netzpolitik.org/feed/",
+      "allowedHosts": [
+        "cdn.netzpolitik.org",
+        "netzpolitik.org"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Digitale Gesellschaft und Recht",
+      "sessionUseDe": "Fachwortschatz zu Technik und Recht sammeln und die Kernaussage erklären.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Technologie"
+      ]
+    },
+    {
+      "id": "rbb24",
+      "name": "rbb24 · Berlin und Brandenburg",
+      "feedUrl": "https://www.rbb24.de/aktuell/index.xml/feed=rss.xml",
+      "allowedHosts": [
+        "rbb24.de",
+        "www.rbb24.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Regionalnachrichten",
+      "sessionUseDe": "Berichte lesen, Orts- und Verwaltungsbegriffe sammeln und knapp zusammenfassen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "srf_news",
+      "name": "SRF News",
+      "feedUrl": "https://www.srf.ch/news/bnf/rss/1646",
+      "allowedHosts": [
+        "srf.ch",
+        "www.srf.ch"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY",
+        "LISTENING"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Schweizer Nachrichten (Hochdeutsch)",
+      "sessionUseDe": "Helvetismen erkennen und die Meldung in Standarddeutsch zusammenfassen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ]
+    },
+    {
+      "id": "taz",
+      "name": "taz · die tageszeitung",
+      "feedUrl": "https://taz.de/rss.xml",
+      "allowedHosts": [
+        "taz.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Meinungsstarke Tageszeitung",
+      "sessionUseDe": "Haltung des Textes erkennen, rhetorische Mittel benennen und kritisch antworten.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "wissenschaft_de",
+      "name": "wissenschaft.de",
+      "feedUrl": "https://www.wissenschaft.de/feed/",
+      "allowedHosts": [
+        "wissenschaft.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Forschungsnachrichten",
+      "sessionUseDe": "Fachtexte lesen, Passiv und Nominalstil markieren und umformulieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "br_hoerspiel",
+      "name": "BR Hörspiel Pool",
+      "feedUrl": "https://feeds.br.de/hoerspiel-pool/feed.xml",
+      "allowedHosts": [
+        "br.de",
+        "media.neuland.br.de",
+        "www.br.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Hörspiele und Features",
+      "sessionUseDe": "Eine Szene hören, Figurenabsichten und Stimmungen beschreiben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "dw_langsam",
+      "name": "DW · Langsam gesprochene Nachrichten",
+      "feedUrl": "https://rss.dw.com/xml/DKpodcast_lgn_de",
+      "allowedHosts": [
+        "dw.com",
+        "learngerman.dw.com",
+        "radiodownloaddw-a.akamaihd.net",
+        "www.dw.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Nachrichten in verlangsamtem Tempo",
+      "sessionUseDe": "Zuerst langsam hören, dann gegen die Originalmeldung prüfen und Wortschatz sichern.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ]
+    },
+    {
+      "id": "ldn",
+      "name": "Lage der Nation",
+      "feedUrl": "https://feeds.lagedernation.org/feeds/ldn-mp3.xml",
+      "allowedHosts": [
+        "dts.podtrac.com",
+        "lagedernation.org"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "SPEAKING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Politik im Gespräch",
+      "sessionUseDe": "Argumentationsketten mitschreiben und eine Gegenposition mündlich formulieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lnp",
+      "name": "Logbuch Netzpolitik",
+      "feedUrl": "https://feeds.metaebene.me/lnp/mp3",
+      "allowedHosts": [
+        "logbuch-netzpolitik.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Technik, Recht und Gesellschaft im Gespräch",
+      "sessionUseDe": "Fachbegriffe sammeln und die Debatte mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Technologie"
+      ]
+    },
+    {
+      "id": "ts_20",
+      "name": "tagesschau · 20-Uhr-Ausgabe (Audio)",
+      "feedUrl": "https://www.tagesschau.de/multimedia/sendung/tagesschau_20_uhr/podcast-ts2000-audio-100~podcast.xml",
+      "allowedHosts": [
+        "tagesschau-podcast.ard-mcdn.de",
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Nachrichten in Standardsprache",
+      "sessionUseDe": "Meldungen hören, Kernaussagen notieren und einzelne Meldungen nachsprechen.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ]
+    },
+    {
+      "id": "zeitzeichen",
+      "name": "WDR Zeitzeichen",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/zeitzeichen/zeitzeichen-podcast-100.podcast",
+      "allowedHosts": [
+        "wdrmedien-a.akamaihd.net",
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei; Abruf in der App am 30.11.2026 geprüft.",
+      "roleDe": "Geschichte in 15 Minuten",
+      "sessionUseDe": "Zeitangaben und Ursache-Wirkung mitschreiben und die Biografie nacherzählen.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "tagesschau_sport",
+      "name": "tagesschau · Sport",
+      "feedUrl": "https://www.tagesschau.de/sport/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf am 3.12.2026 geprüft.",
+      "roleDe": "Sport und Gesellschaft",
+      "sessionUseDe": "Spielbericht und Hintergrund lesen, Fachwörter zu Taktik und Wettbewerb sammeln.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Sport"
+      ]
+    },
+    {
+      "id": "tagesschau_klima",
+      "name": "tagesschau · Klima",
+      "feedUrl": "https://www.tagesschau.de/wissen/klima/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf am 3.12.2026 geprüft.",
+      "roleDe": "Klima und Umwelt",
+      "sessionUseDe": "Ursache und Folge im Text markieren, Fachwortschatz zu Umwelt sammeln.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Umwelt"
+      ]
+    },
+    {
+      "id": "dlf_umwelt",
+      "name": "Deutschlandfunk · Umwelt und Verbraucher",
+      "feedUrl": "https://www.deutschlandfunk.de/umwelt-und-verbraucher-100.rss",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf am 3.12.2026 geprüft.",
+      "roleDe": "Umwelt und Verbraucher",
+      "sessionUseDe": "Argumente und Zahlen im Text finden, Argumente, Zahlen und Fachwörter markieren und im Gespräch wiederverwenden.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Umwelt"
+      ]
+    },
+    {
+      "id": "dlf_wirtschaft",
+      "name": "Deutschlandfunk · Wirtschaft",
+      "feedUrl": "https://www.deutschlandfunk.de/wirtschaft-106.rss",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf am 3.12.2026 geprüft.",
+      "roleDe": "Wirtschaft",
+      "sessionUseDe": "Zahlen, Branchen und Funktionsverbgefüge notieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "tagesschau_unternehmen",
+      "name": "tagesschau · Unternehmen",
+      "feedUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf am 3.12.2026 geprüft.",
+      "roleDe": "Unternehmen und Industrie",
+      "sessionUseDe": "Industrie- und Autothemen: Fachwortschatz und Kennzahlen sammeln.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "tagesschau_technologie",
+      "name": "tagesschau · Technologie",
+      "feedUrl": "https://www.tagesschau.de/wirtschaft/technologie/index~rss2.xml",
+      "allowedHosts": [
+        "tagesschau.de",
+        "www.tagesschau.de"
+      ],
+      "format": "ARTICLE",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Öffentlich-rechtlich, kostenfrei; Abruf am 3.12.2026 geprüft.",
+      "roleDe": "Technologie",
+      "sessionUseDe": "Technische Zusammenhänge erklären, Fachwortschatz sammeln.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "NEWS"
+      ],
+      "topics": [
+        "Technologie"
+      ]
+    },
+    {
+      "id": "lib_1001_nacht",
+      "name": "1001 Nacht",
+      "feedUrl": "https://www.deutschlandfunk.de/1001-nacht-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_acht_milliarden_der_auslands_podcast",
+      "name": "Acht Milliarden: Der Auslands-Podcast des SPIEGEL",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/454f27a0-f1b1-4d7a-99bd-abc000ffb02e/9edc8a83-e191-4bc7-8575-abc000ffb032/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_achtsam_deutschlandfunk_nova",
+      "name": "Achtsam - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/achtsam-mit-main-huong-und-diane",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_alles_geschichte_der_history_podcast",
+      "name": "Alles Geschichte - Der History-Podcast",
+      "feedUrl": "https://feeds.br.de/alles-geschichte-history-von-radiowissen/feed.xml",
+      "allowedHosts": [
+        "br.de",
+        "feeds.br.de",
+        "www.br.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · ARD",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_amerika_wir_muessen_reden",
+      "name": "Amerika, wir müssen reden!",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast4932.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_archivradio_geschichte_im_original",
+      "name": "Archivradio – Geschichte im Original",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/wissen/archivradio/archivradio-podcast-106.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SWR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_ard_hoerspiel",
+      "name": "ARD Hörspiel",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/hoerspiel-speicher/wdr_hoerspielspeicher150.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Hörspiel · ARD",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_ard_radiofeature",
+      "name": "ARD Radiofeature",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr/ard-radiofeature/radiofeature-110.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · Westdeutscher Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_aus_politik_und_zeitgeschichte_apuz",
+      "name": "Aus Politik und Zeitgeschichte (APuZ)",
+      "feedUrl": "https://www.bpb.de/rss-feed/342466.rss",
+      "allowedHosts": [
+        "bpb.de",
+        "www.bpb.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · bpb",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_buechersalon",
+      "name": "Büchersalon",
+      "feedUrl": "https://www.deutschlandfunk.de/buechermarkt-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_china_und_wir",
+      "name": "China und wir",
+      "feedUrl": "https://china-und-wir.podigee.io/feed/mp3",
+      "allowedHosts": [
+        "china-und-wir.podigee.io",
+        "sz.de",
+        "www.sz.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Süddeutsche Zeitung",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_crashkurs_wirtschaft_trifft_geschich",
+      "name": "Crashkurs - Wirtschaft trifft Geschichte",
+      "feedUrl": "https://www.deutschlandfunk.de/crashkurs-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur",
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "lib_das_hoerspiel_zu_babylon_berlin",
+      "name": "Das Hörspiel zu Babylon Berlin",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr/babylon-berlin/babylon-berlin-hoerspiel-102.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Hörspiel · ARD",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_das_kleingedruckte_im_essen_deutschl",
+      "name": "Das Kleingedruckte im Essen - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/das-kleingedruckte-im-essen",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_das_perfekte_buch_fuer_den_moment_de",
+      "name": "Das Perfekte Buch für den Moment - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/das-perfekte-buch-fuer-den-moment",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_das_politikteil",
+      "name": "Das Politikteil",
+      "feedUrl": "https://feeds.simplecast.com/yEFOt1A_",
+      "allowedHosts": [
+        "feeds.simplecast.com",
+        "www.zeit.de",
+        "zeit.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DIE ZEIT",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_das_thema",
+      "name": "Das Thema",
+      "feedUrl": "https://www.ndr.de/podcast/podcast2986.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_das_wissen_swr",
+      "name": "Das Wissen | SWR",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/programm/podcast-swr-das-wissen-102.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SWR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_das_taeglich_ein_interview",
+      "name": "DAS! - täglich ein Interview",
+      "feedUrl": "https://www.ndr.de/podcast/podcast4532.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · NDR Fernsehen",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_deep_science",
+      "name": "Deep Science",
+      "feedUrl": "https://www.deutschlandfunk.de/podcast-deep-science-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_deep_talk_deutschlandfunk_nova",
+      "name": "Deep Talk - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/deep-talk",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_der_politikpodcast",
+      "name": "Der Politikpodcast",
+      "feedUrl": "https://www.deutschlandfunk.de/podcast-106.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_der_rest_ist_geschichte",
+      "name": "Der Rest ist Geschichte",
+      "feedUrl": "https://www.deutschlandfunk.de/deutschlandfunk-der-rest-ist-geschichte-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_der_talentierte_mr_vossen",
+      "name": "Der talentierte Mr. Vossen",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast4322.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_deutschlandfunk_aktuell",
+      "name": "Deutschlandfunk aktuell",
+      "feedUrl": "https://www.deutschlandfunk.de/informationen-am-morgen-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_die_justizreporter_innen",
+      "name": "Die Justizreporter*innen",
+      "feedUrl": "https://www.swr.de/~podcast/justizreporterinnen/justizreporterinnen-podcast-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · ARD Rechtsredaktion",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_die_lage",
+      "name": "Die Lage",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/bb17ca27-51f4-4349-bc1e-abc00102c975/4c18e072-24d2-4d60-9a42-abc00102c97e/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_die_literaturagenten",
+      "name": "Die Literaturagenten",
+      "feedUrl": "https://www.radioeins.de/archiv/podcast/literaturagenten.feed.podcast.xml",
+      "allowedHosts": [
+        "radioeins.de",
+        "rbbmediapmdp-a.akamaihd.net",
+        "www.radioeins.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · radioeins (rbb)",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_die_loesung_der_psychologie_podcast",
+      "name": "Die Lösung - der Psychologie-Podcast",
+      "feedUrl": "https://feeds.br.de/die-loesung-der-psychologie-podcast-von-puls/feed.xml",
+      "allowedHosts": [
+        "br.de",
+        "feeds.br.de",
+        "www.br.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · ARD",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_die_nachrichten",
+      "name": "Die Nachrichten",
+      "feedUrl": "https://www.deutschlandfunk.de/nachrichten-108.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_die_openai_story",
+      "name": "Die OpenAI Story",
+      "feedUrl": "https://www.deutschlandfunk.de/die-peter-thiel-story-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_die_reportage_von_mdr_aktuell",
+      "name": "Die Reportage von MDR AKTUELL",
+      "feedUrl": "https://www.mdr.de/nachrichten/podcast/reportage/reportage-114.xml",
+      "allowedHosts": [
+        "mdr.de",
+        "www.mdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · Mitteldeutscher Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_dlf_doku_serien",
+      "name": "Dlf Doku Serien",
+      "feedUrl": "https://www.deutschlandfunk.de/doku-serie-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "hoerspielundfeature.de",
+        "www.deutschlandfunk.de",
+        "www.hoerspielundfeature.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_dokumentation_und_feature",
+      "name": "Dokumentation und Feature",
+      "feedUrl": "https://www.mdr.de/kultur/podcast/feature/audiogalerie-mdr-112.xml",
+      "allowedHosts": [
+        "mdr.de",
+        "www.mdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · Mitteldeutscher Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_echtzeit",
+      "name": "Echtzeit",
+      "feedUrl": "https://www.deutschlandfunkkultur.de/podcast-echtzeit-das-magazin-fuer-lebensart-100.xml",
+      "allowedHosts": [
+        "deutschlandfunkkultur.de",
+        "www.deutschlandfunkkultur.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Kultur",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_eine_stunde_film_deutschlandfunk_nov",
+      "name": "Eine Stunde Film - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/eine-stunde-film",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_eine_stunde_liebe_deutschlandfunk_no",
+      "name": "Eine Stunde Liebe - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/eine-stunde-liebe",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_einhundert_deutschlandfunk_nova",
+      "name": "Einhundert - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/einhundert",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_facts_feelings_deutschlandfunk_nova",
+      "name": "Facts & Feelings - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/ab-21",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_fazit",
+      "name": "Fazit",
+      "feedUrl": "https://www.deutschlandfunkkultur.de/podcast-fazit-kultur-vom-tage-100.xml",
+      "allowedHosts": [
+        "deutschlandfunkkultur.de",
+        "www.deutschlandfunkkultur.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Kultur",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_flurfunk_geschichte",
+      "name": "Flurfunk Geschichte",
+      "feedUrl": "https://letscast.fm/podcasts/flurfunk-geschichte-23088a2e/feed",
+      "allowedHosts": [
+        "flurfunk-geschichte.de",
+        "letscast.fm",
+        "www.flurfunk-geschichte.de",
+        "www.letscast.fm"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Daniel und Solveig",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_hintergrund_kultur",
+      "name": "Hintergrund Kultur",
+      "feedUrl": "https://www.deutschlandfunk.de/kulturfragen-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_hintergrund_medien",
+      "name": "Hintergrund Medien",
+      "feedUrl": "https://www.deutschlandfunk.de/mediasres-110.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_hintergrund_politik",
+      "name": "Hintergrund Politik",
+      "feedUrl": "https://www.deutschlandfunk.de/hintergrund-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_hintergrund_wirtschaft",
+      "name": "Hintergrund Wirtschaft",
+      "feedUrl": "https://www.deutschlandfunk.de/wirtschaft-und-gesellschaft-104.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "lib_hintergrund_wissen_und_bildung",
+      "name": "Hintergrund Wissen und Bildung",
+      "feedUrl": "https://www.deutschlandfunk.de/forschung-aktuell-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_hoersaal_deutschlandfunk_nova",
+      "name": "Hörsaal - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/hoersaal-der-podcast",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_hoerspiele_und_lesungen_bei_mdr_kult",
+      "name": "Hörspiele und Lesungen bei MDR KULTUR",
+      "feedUrl": "https://www.mdr.de/kultur/podcast/hoerspiele/audiogalerie-106.xml",
+      "allowedHosts": [
+        "mdr.de",
+        "www.mdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Hörspiel · Mitteldeutscher Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_im_dialog",
+      "name": "Im Dialog",
+      "feedUrl": "https://www.deutschlandfunk.de/kontrovers-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_im_verhoer",
+      "name": "Im Verhör",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/7108bec4-7c03-4d4a-8147-adfd00c882c4/795322c9-0bc1-4673-a37a-adfd00cbf476/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SPIEGEL TV",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_innenwelt_der_psychologie_podcast_vo",
+      "name": "Innenwelt – Der Psychologie-Podcast von WDR 5",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/innenwelt/innenwelt-das-psychologische-radio-102.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_inside_austria",
+      "name": "Inside Austria",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/0ea559a3-5648-4a90-becc-adbf00b8605e/22bdabd5-00a4-48a4-8622-adbf00ba4336/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_iq_wissenschaft_und_forschung",
+      "name": "IQ - Wissenschaft und Forschung",
+      "feedUrl": "https://feeds.br.de/iq-wissenschaft-und-forschung/feed.xml",
+      "allowedHosts": [
+        "br.de",
+        "feeds.br.de",
+        "www.br.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Bayerischer Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_karrierekiller_inside_deutsche_bank",
+      "name": "Karrierekiller: Inside Deutsche Bank",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/2a316725-d935-437a-849a-afcd01080c0d/8e752661-e41c-4d9f-ba6f-afcd011068e3/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_ki_verstehen",
+      "name": "KI verstehen",
+      "feedUrl": "https://www.deutschlandfunk.de/ki-verstehen-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_knallhart_ard_thriller_hoerspiele",
+      "name": "Knallhart - ARD Thriller-Hörspiele",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/1live/1live-krimi/krimi-podcast-102.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Hörspiel · ARD",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_kultur",
+      "name": "Kultur",
+      "feedUrl": "https://www.inforadio.de/podcast/feeds/kultur/kultur.xml/feed=podcast.xml",
+      "allowedHosts": [
+        "inforadio.de",
+        "www.inforadio.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · rbb24 Inforadio",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_kultur_aktuell",
+      "name": "Kultur aktuell",
+      "feedUrl": "https://www.deutschlandfunk.de/kultur-heute-104.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_kultur_heute",
+      "name": "Kultur heute",
+      "feedUrl": "https://www.deutschlandfunk.de/kultur-heute-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_kunstverbrechen_true_crime_meets_kul",
+      "name": "Kunstverbrechen - True Crime meets Kultur",
+      "feedUrl": "https://www.ndr.de/kultur/podcast5560.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_koepfe",
+      "name": "Köpfe",
+      "feedUrl": "https://www.deutschlandfunk.de/zeitzeugen-im-gespraech-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_lebenszeit",
+      "name": "Lebenszeit",
+      "feedUrl": "https://www.deutschlandfunk.de/lebenszeit-podcast-100.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_machtfragen_das_sicherheitspolitisch",
+      "name": "Machtfragen - Das sicherheitspolitische Update",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast5342.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_mad_kings_machtprobe_fuer_deutschlan",
+      "name": "MAD KINGS: Machtprobe für Deutschland",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/d041f8f0-cac9-4150-aabf-abc000ffb012/94a22b56-7c89-45bf-8e84-abc000ffb016/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_maushoerspiel_lang",
+      "name": "MausHörspiel lang",
+      "feedUrl": "https://kinder.wdr.de/radio/diemaus/audio/maushoerspiel-lang/kinderhoerspiel-podcast-108.podcast",
+      "allowedHosts": [
+        "kinder.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Hörspiel · Westdeutscher Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_mikado_der_kinder_podcast",
+      "name": "Mikado - der Kinder-Podcast",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast4223.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_ndr_feature_box",
+      "name": "NDR Feature Box",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast4292.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · NDR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_ndr_info_kindernachrichten_in_gebaer",
+      "name": "NDR Info - Kindernachrichten in Gebärdensprache",
+      "feedUrl": "https://www.ndr.de/podcast/videopodcast101.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_ndr_kultur_das_gespraech",
+      "name": "NDR Kultur - Das Gespräch",
+      "feedUrl": "https://www.ndr.de/podcast/podcast3020.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY",
+        "SPEAKING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · NDR Kultur",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_ndr_kultur_neue_buecher",
+      "name": "NDR Kultur - Neue Bücher",
+      "feedUrl": "https://www.ndr.de/podcast/podcast3036.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Kultur",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_nico_lange_das_geopolitik_briefing_d",
+      "name": "Nico Lange – Das Geopolitik-Briefing der F.A.Z.",
+      "feedUrl": "https://nico-lange-faz.podigee.io/feed/mp3",
+      "allowedHosts": [
+        "nico-lange-faz.podigee.io"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Frankfurter Allgemeine Zeitung",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_ohne_muell_deutschlandfunk_nova",
+      "name": "Ohne Müll - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/ohne-muell",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_organisiertes_verbrechen_recherchen_",
+      "name": "Organisiertes Verbrechen - Recherchen im Verborgenen",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast4992.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_plusminus_der_ard_wirtschaftspodcast",
+      "name": "Plusminus. Der ARD Wirtschaftspodcast",
+      "feedUrl": "https://www.swr.de/~podcast/plusminus/podcast-plusminus-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SWR, BR, WDR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "lib_politikum_der_meinungspodcast_von_wd",
+      "name": "Politikum – Der Meinungspodcast von WDR 5",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-politikum/politikum116.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_reportage_international",
+      "name": "Reportage International",
+      "feedUrl": "https://www.deutschlandfunk.de/eine-welt-104.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_sagte_im_deutschlandfunk",
+      "name": "Sagte im Deutschlandfunk",
+      "feedUrl": "https://www.deutschlandfunk.de/interviews-108.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_schabat_schalom_das_magazin",
+      "name": "Schabat Schalom - das Magazin",
+      "feedUrl": "https://www.ndr.de/podcast/podcast4076.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_shortcut_schneller_mehr_verstehen",
+      "name": "Shortcut – Schneller mehr verstehen",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/e45f739c-c25c-47b9-9529-b17000933a5c/7ddf018d-a2f5-47f4-8216-b1700095e4fc/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_smarter_leben",
+      "name": "Smarter leben",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/895a9f0b-6d87-4d20-aaba-abc000ffb087/913ea7fc-e0c6-4ba8-8360-abc000ffb08c/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_spiegel_live_das_gespraech",
+      "name": "SPIEGEL Live – Das Gespräch",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/317044c3-7b56-4d33-b4cf-abc000ffb07a/6eba838d-dcf9-4b8c-aa5b-abc000ffb07d/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_spitzengespraech",
+      "name": "Spitzengespräch",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/ffe26a7b-568b-4153-80ab-afaf00d2f7c4/8a2d23ea-031e-4348-a9db-afaf00d89637/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_sprechen_wir_ueber_mord_der_swr_kult",
+      "name": "Sprechen wir über Mord?! Der SWR Kultur True Crime Podcast",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/leben-und-gesellschaft/podcast-sprechen-wir-ueber-mord-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SWR Kultur",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_sprechstunde",
+      "name": "Sprechstunde",
+      "feedUrl": "https://www.deutschlandfunk.de/sprechstunde-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_standpunkte",
+      "name": "Standpunkte",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast4700.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_streitkultur",
+      "name": "Streitkultur",
+      "feedUrl": "https://www.deutschlandfunk.de/streitkultur-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_swr_kultur_feature",
+      "name": "SWR Kultur Feature",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/programm/podcast-feature-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · SWR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_swr_kultur_lesenswert_literatur",
+      "name": "SWR Kultur lesenswert - Literatur",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/programm/podcast-lesenswert-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SWR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_swr_kultur_zeitwort",
+      "name": "SWR Kultur Zeitwort",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/programm/podcast-zeitwort-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · SWR",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_synapsen_ein_wissenschaftspodcast",
+      "name": "Synapsen – ein Wissenschaftspodcast",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast2994.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_systemfragen",
+      "name": "Systemfragen",
+      "feedUrl": "https://www.deutschlandfunk.de/aus-kultur-und-sozialwissenschaften-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_talk_mit_thees",
+      "name": "Talk mit Thees",
+      "feedUrl": "https://www.swr3.de/~podcast/podcasts/promi-talk-mit-thees-102.xml",
+      "allowedHosts": [
+        "swr3.de",
+        "www.swr3.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · SWR3, Kristian Thees",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_tatort_geschichte_true_crime_meets_h",
+      "name": "Tatort Geschichte - True Crime meets History",
+      "feedUrl": "https://feeds.br.de/tatort-geschichte-true-crime-meets-history/feed.xml",
+      "allowedHosts": [
+        "br.de",
+        "feeds.br.de",
+        "www.br.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Bayerischer Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_tatort_kunst",
+      "name": "Tatort Kunst",
+      "feedUrl": "https://www.deutschlandfunk.de/tatort-kunst-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_tech_bro_topia",
+      "name": "Tech Bro Topia",
+      "feedUrl": "https://www.deutschlandfunk.de/tech-bro-topia-104.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_tiergespraech_deutschlandfunk_nova",
+      "name": "Tiergespräch - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/tiergespraech",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_trumps_amerika_der_usa_podcast_des_s",
+      "name": "Trumps Amerika: Der USA-Podcast des SPIEGEL ",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/5ac1e950-45c7-4eb7-87c0-aa0f018441b8/454f27a0-f1b1-4d7a-99bd-abc000ffb02e/842ae902-289e-4f5b-893f-b4e200c7bcd5/podcast.rss",
+      "allowedHosts": [
+        "omny.fm",
+        "omnycontent.com",
+        "www.omny.fm",
+        "www.omnycontent.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DER SPIEGEL",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_unboxing_news_deutschlandfunk_nova",
+      "name": "Unboxing News - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/update",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_unentdeckt_der_deep_talk_mit_sissy",
+      "name": "UNENTDECKT – Der Deep Talk mit Sissy",
+      "feedUrl": "https://www.swr.de/~podcast/nicht-witzig/podcast-nicht-witzig-100.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Interview · SWR, Sissy Hertneck",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_vertikal_horizontal_glaubens_und_gew",
+      "name": "vertikal horizontal. Glaubens- und Gewissensfragen",
+      "feedUrl": "https://www.ndr.de/podcast/podcast3014.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_was_jetzt_die_woche",
+      "name": "Was jetzt? – Die Woche",
+      "feedUrl": "https://feed.podbean.com/wasjetzt-diewoche/feed.xml",
+      "allowedHosts": [
+        "feed.podbean.com",
+        "wasjetzt-diewoche.podbean.com"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · ZEIT ONLINE",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_wdr_3_kulturfeature",
+      "name": "WDR 3 Kulturfeature",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr3/wdr3-kulturfeature/kulturfeature-106.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · Westdeutscher Rundfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Kultur"
+      ]
+    },
+    {
+      "id": "lib_wdr_5_das_philosophische_radio",
+      "name": "WDR 5 Das philosophische Radio",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-das-philosophische-radio/dasphilosophischeradio100.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_wdr_5_dok_5_das_feature",
+      "name": "WDR 5 Dok 5 - das Feature",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-dok5-das-feature/dokfuenf140.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_wdr_5_neugier_genuegt_das_feature",
+      "name": "WDR 5 Neugier genügt - Das Feature",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-neugier-genuegt-das-feature/neugier_genuegt100.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY",
+        "COLLOCATIONS"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Feature · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_wdr_5_satire_deluxe",
+      "name": "WDR 5 Satire Deluxe",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-satire-deluxe/satiredeluxe100.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_wdr_5_tiefenblick",
+      "name": "WDR 5 Tiefenblick",
+      "feedUrl": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-tiefenblick/tiefenblick-100.podcast",
+      "allowedHosts": [
+        "www1.wdr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · WDR 5",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_weltempfaenger_deutschlandfunk_nova",
+      "name": "Weltempfänger - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/weltempfaenger",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_weltspiegel_podcast",
+      "name": "Weltspiegel Podcast",
+      "feedUrl": "https://www.swr.de/~podcast/weltspiegel-thema/weltspiegel-podcast-102.xml",
+      "allowedHosts": [
+        "swr.de",
+        "www.swr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · ARD Weltspiegel",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_what_the_wirtschaft_deutschlandfunk_",
+      "name": "What the Wirtschaft?! - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/what-the-wirtschaft",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "lib_wie_wir_ticken_euer_psychologie_podc",
+      "name": "Wie wir ticken - Euer Psychologie Podcast",
+      "feedUrl": "https://feeds.br.de/wie-wir-ticken-euer-psychologie-podcast/feed.xml",
+      "allowedHosts": [
+        "br.de",
+        "feeds.br.de",
+        "www.br.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · ARD",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_wirtschaft_am_mittag",
+      "name": "Wirtschaft am Mittag",
+      "feedUrl": "https://www.deutschlandfunk.de/wirtschaft-am-mittag-104.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "lib_wissenschaft_im_brennpunkt",
+      "name": "Wissenschaft im Brennpunkt",
+      "feedUrl": "https://www.deutschlandfunk.de/wissenschaft-im-brennpunkt-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_zehn_minuten_wirtschaft",
+      "name": "Zehn Minuten Wirtschaft",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcasts/podcast5840.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft",
+        "Wirtschaft"
+      ]
+    },
+    {
+      "id": "lib_zeit_wissen_woher_weisst_du_das",
+      "name": "ZEIT WISSEN. Woher weißt Du das?",
+      "feedUrl": "https://feeds.simplecast.com/NM3_bR51",
+      "allowedHosts": [
+        "feeds.simplecast.com",
+        "premium.zeit.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · DIE ZEIT",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Wissenschaft"
+      ]
+    },
+    {
+      "id": "lib_zur_person",
+      "name": "Zur Person",
+      "feedUrl": "https://www.deutschlandfunk.de/zwischentoene-102.xml",
+      "allowedHosts": [
+        "deutschlandfunk.de",
+        "www.deutschlandfunk.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_zwischen_hamburg_und_haiti",
+      "name": "Zwischen Hamburg und Haiti",
+      "feedUrl": "https://www.ndr.de/nachrichten/info/podcast3012.xml",
+      "allowedHosts": [
+        "ndr.de",
+        "www.ndr.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · NDR Info",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    },
+    {
+      "id": "lib_ueber_schlafen_deutschlandfunk_nova",
+      "name": "Über Schlafen - Deutschlandfunk Nova",
+      "feedUrl": "https://www.deutschlandfunknova.de/podcast/ueber-schlafen",
+      "allowedHosts": [
+        "deutschlandfunknova.de",
+        "www.deutschlandfunknova.de"
+      ],
+      "format": "PODCAST",
+      "relatedSkills": [
+        "LISTENING",
+        "PRAGMATICS",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfrei beim Anbieter; Feed am 8.12.2026 geprüft (RSS, Audio, deutsch, aktuelle Folge).",
+      "roleDe": "Sendung · Deutschlandfunk Nova",
+      "sessionUseDe": "Zehn Minuten hören, Kernaussagen und neue Wendungen notieren, danach mit eigenen Worten wiedergeben.",
+      "sourceTags": [
+        "NATIVE_GERMAN"
+      ],
+      "topics": [
+        "Gesellschaft"
+      ]
+    }
+  ],
+  "curatedResources": [
+    {
+      "id": "dw-lernen",
+      "title": "DW Deutsch Lernen",
+      "url": "https://learngerman.dw.com/de/",
+      "format": "LEARNING_REFERENCE",
+      "summaryDe": "Kostenfreie strukturierte Deutschlernangebote und aktuelle Hör-/Lesetexte.",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Kostenfreie Ressourcen verfügbar",
+      "roleDe": "Gestufte Lernmedien",
+      "sessionUseDe": "Nach Niveau abgestufte Beiträge als Brücke zu ungefiltertem Material nutzen und gezielt Redemittel übernehmen."
+    },
+    {
+      "id": "grammis",
+      "title": "IDS grammis",
+      "url": "https://grammis.ids-mannheim.de/",
+      "format": "LEARNING_REFERENCE",
+      "summaryDe": "Wissenschaftlich fundierte Grammatikbeschreibungen des Deutschen.",
+      "relatedSkills": [
+        "GRAMMAR",
+        "WRITING"
+      ],
+      "accessNoteDe": "Kostenfreie Ressourcen verfügbar",
+      "roleDe": "Grammatik-Referenz",
+      "sessionUseDe": "Korpusbasierte Grammatikinformationen gezielt nachschlagen, wenn eine Struktur im Training unsicher bleibt."
+    },
+    {
+      "id": "duden",
+      "title": "Duden",
+      "url": "https://www.duden.de/",
+      "format": "LEARNING_REFERENCE",
+      "summaryDe": "Rechtschreibung, Wortbedeutungen und Gebrauchshinweise.",
+      "relatedSkills": [
+        "VOCABULARY",
+        "WRITING"
+      ],
+      "accessNoteDe": "Kostenfreie Ressourcen verfügbar",
+      "roleDe": "Wörterbuch-Referenz",
+      "sessionUseDe": "Bedeutung, Rechtschreibung und Gebrauch gezielt prüfen; Referenz, keine Lektion."
+    },
+    {
+      "id": "fluter",
+      "title": "fluter / bpb",
+      "url": "https://www.fluter.de/",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Kostenfreie junge Perspektiven auf Politik, Gesellschaft und Kultur.",
+      "relatedSkills": [
+        "READING",
+        "WRITING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfreie Ressourcen verfügbar",
+      "roleDe": "Gesellschaftliche Themen lesen",
+      "sessionUseDe": "Zugänglich aufbereitete Gesellschaftsthemen lesen, Positionen vergleichen und als Einstieg in Diskussionen nutzen."
+    },
+    {
+      "id": "nachrichtenleicht",
+      "title": "Nachrichtenleicht",
+      "url": "https://www.nachrichtenleicht.de/",
+      "format": "ARTICLE",
+      "summaryDe": "Nachrichten in vereinfachter Sprache als zusätzliche Hör-/Lese-Stütze.",
+      "relatedSkills": [
+        "READING",
+        "LISTENING"
+      ],
+      "accessNoteDe": "Kostenfreie Ressourcen verfügbar",
+      "roleDe": "Nachrichten in leichter Sprache",
+      "sessionUseDe": "Als Brücke zu ungefilterten Nachrichten lesen und denselben Inhalt anschließend in Standardsprache wiedergeben."
+    },
+    {
+      "id": "bpb-zahlen-fakten",
+      "title": "bpb · Zahlen und Fakten",
+      "url": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Muttersprachliches Deutsch: Infografiken, Tabellen und erklärende Texte zu Gesellschaft, Europa und Wirtschaft. Originalgrafiken statt textreduzierter Kopien.",
+      "relatedSkills": [
+        "READING",
+        "SPEAKING",
+        "WRITING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Original beim Anbieter öffnen. Lizenz pro Beitrag prüfen: z. B. CC BY-NC-ND 3.0 DE, keine pauschale Lizenz für alle Inhalte. Datum und Quellen der Grafik beachten; umfangreiche oder kommerzielle Nutzung kann Erlaubnis erfordern.",
+      "roleDe": "Grafiken lesen · Aussagen belegen",
+      "sessionUseDe": "Eine Originalgrafik mit zugehörigem Text lesen. Zwei Werte vergleichen, einen Trend vorsichtig erklären und eine Schlussfolgerung benennen, die aus den Daten allein nicht folgt.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "INFOGRAPHIC",
+        "DATA_LITERACY"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/europa/70673/nutzungsbedingungen/"
+    },
+    {
+      "id": "uba-infografiken",
+      "title": "Umweltbundesamt · Infografiken",
+      "url": "https://www.umweltbundesamt.de/presse/downloads/infografiken",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Muttersprachliches Deutsch: Schaubilder zu Produktlebenszyklen, Emissionen, Klima und Umwelt. Prozesse und Ursache-Wirkungs-Beziehungen anhand einer Grafik erklären.",
+      "relatedSkills": [
+        "READING",
+        "SPEAKING",
+        "WRITING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Originalgrafiken beim UBA öffnen. Für die Grafiken dieser Downloadsammlung erlaubt das UBA freie Verwendung unter Quellenangabe; keine pauschale Lizenz für alle UBA-Bilder. Datum und Datenstand je Grafik prüfen.",
+      "roleDe": "Visuelle Erklärung · Umwelt und Technik",
+      "sessionUseDe": "Eine Grafik auswählen, Systemgrenze und Einheit benennen, zwei Phasen vergleichen und eine Ursache-Wirkungs-Erklärung formulieren. Quellen- und Datenstand im Original mitlesen.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "INFOGRAPHIC",
+        "DATA_LITERACY",
+        "WORKPLACE_TECHNICAL"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.umweltbundesamt.de/presse/downloads/infografiken",
+      "companionUrl": "https://www.umweltbundesamt.de/datenschutz-haftung-urheberrecht"
+    },
+    {
+      "id": "bundesbank-infografiken",
+      "title": "Bundesbank · Geld in Grafiken",
+      "url": "https://www.bundesbank.de/de/service/schule-und-bildung/unterrichtsmaterialien/grafiken-fuer-den-unterricht/infografiken-614180",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Muttersprachliches Deutsch: Infografiken aus Geld und Geldpolitik und ergänzende Animationsfilme. Wirtschaftsbegriffe an Abläufen und Diagrammen verstehen; fachlicher Inhalt ist nicht automatisch sprachliches C1.",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Originalgrafiken und Erklärfilme beim Anbieter öffnen. Bild-/Videorechte gesondert prüfen: Downloadangebote bedeuten keine pauschale Nachnutzung. Quelle Deutsche Bundesbank und ggf. Urheber nennen, soweit Nutzung erlaubt ist. Keine allgemeine Untertitelgarantie.",
+      "roleDe": "Grafiken erklären · Wirtschaftsdeutsch",
+      "sessionUseDe": "Eine Infografik mit dem passenden Erklärfilm vergleichen. Einen Geld- oder Zahlungsprozess in eigenen Worten erklären und eine präzise Frage zu einer Annahme formulieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "INFOGRAPHIC",
+        "DATA_LITERACY",
+        "VISUAL_PROCESS"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.bundesbank.de/de/startseite/benutzerhinweise/nutzungsbedingungen-fuer-den-allgemeinen-gebrauch-der-website-763554",
+      "companionUrl": "https://www.bundesbank.de/de/service/schule-und-bildung/erklaerfilme/erklaerfilme-614042"
+    },
+    {
+      "id": "dlr-magazin",
+      "title": "DLRmagazin · Forschung sichtbar",
+      "url": "https://www.dlr.de/de/medien/publikationen/magazine",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Muttersprachliches Deutsch: Reich illustriertes Forschungsmagazin zu Luft- und Raumfahrt, Energie, Verkehr, Robotik und Digitalisierung. Deutsche Ausgabe wählen; Bilder stützen das technische Lesen.",
+      "relatedSkills": [
+        "READING",
+        "SPEAKING",
+        "WRITING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Originalausgabe beim DLR lesen. Rechte pro Text und Abbildung prüfen: gemischte Nachweise, teils alle Rechte vorbehalten. Ein CC-Hinweis an einem Bild lizenziert nicht das ganze Magazin. Keine eigene Bildkopie oder neue Transkriptzusage.",
+      "roleDe": "Beruf und Fachdeutsch · visuelle Forschung",
+      "sessionUseDe": "Eine technische Abbildung samt Text auswählen. Bauteile und Funktion beschreiben, ein Verfahren mit einer Alternative vergleichen und eine kurze sachliche Zusammenfassung schreiben.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "WORKPLACE_TECHNICAL",
+        "ILLUSTRATED_READING",
+        "VISUAL_PROCESS"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.dlr.de/de/medien/publikationen/magazine/alle-magazine-webversion/dlrmagazin-180",
+      "companionUrl": "https://www.dlr.de/de/medien/publikationen/magazine/alle-magazine-webversion/dlrmagazin-180"
+    },
+    {
+      "id": "dhm-lemo",
+      "title": "LeMO · Geschichte in Bildern",
+      "url": "https://www.dhm.de/lemo/",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Muttersprachliches Deutsch: Deutsche Geschichte über Zeitstrahl, Fotografien, Objekte, Dokumente und Zeitzeugen. Bild und historische Darstellung gegeneinander lesen, nicht nur Jahreszahlen lernen.",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "SPEAKING",
+        "WRITING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Originalobjekte mit Bildnachweisen ansehen. LeMO-Texte: nichtkommerzielle Nutzung mit Quellenverweis, zusätzliche CC-Hinweise pro Beitrag. DHM-Bildnutzung genehmigungspflichtig; keine pauschale freie Bildlizenz. Untertitel pro Medienobjekt prüfen.",
+      "roleDe": "Kultur und Immersion · historische Perspektiven",
+      "sessionUseDe": "Ein Foto oder Objekt und den Begleittext auswählen. Erst Beobachtung und Deutung trennen, dann die historische Perspektive erklären und eine offene Frage zur Quelle formulieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "CULTURE_IMMERSION",
+        "ILLUSTRATED_READING",
+        "PHOTO_DOCUMENTS"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.dhm.de/lemo/projekt",
+      "companionUrl": "https://www.dhm.de/anfragen-zur-nutzung-von-bildmaterial/"
+    },
+    {
+      "id": "scinexx-wissen",
+      "title": "scinexx · Wissenschaft erklärt",
+      "url": "https://www.scinexx.de/",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Muttersprachliches Deutsch: Wissenschaftsnachrichten und Dossiers aus Naturwissenschaft, Technik, Energie und Umwelt mit Abbildungen. Anspruchsvollen Sachtext mit der Originaldarstellung verbinden.",
+      "relatedSkills": [
+        "READING",
+        "WRITING",
+        "SPEAKING",
+        "VOCABULARY"
+      ],
+      "accessNoteDe": "Originalseite mit Abbildungen öffnen. Keine offene Gesamt-Lizenz oder Nachdruckerlaubnis bestätigt; Bildnachweise und Rechte pro Beitrag beachten. Kein geprüfter Audio-RSS oder universelles Transkriptangebot für diese Karte.",
+      "roleDe": "Lesen und Sprachgefühl · Wissenschaftssprache",
+      "sessionUseDe": "Ein Dossier mit Abbildung lesen. Befund, mögliche Erklärung und Unsicherheit unterscheiden, typische Wissenschaftsformulierungen sammeln und einen knappen eigenen Absatz dazu schreiben.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "ILLUSTRATED_READING",
+        "WORKPLACE_TECHNICAL"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.scinexx.de/impressum/",
+      "companionUrl": "https://www.scinexx.de/ueber-uns/"
+    },
+    {
+      "sourceTags": [
+        "LEARNER_ADAPTED",
+        "PROVIDER_ORIGINAL",
+        "ILLUSTRATED_LEARNING"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://unternehmen.zeit-sprachen.de/impressum",
+      "id": "deutsch-perfekt-lesen",
+      "title": "Deutsch perfekt · Lesen",
+      "url": "https://www.deutsch-perfekt.com/deutsch-lesen",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Illustrierte Reportagen, Alltag und Kultur mit Worterklärungen. Lerntexte in drei Stufen; für C1 eher Schwer wählen.",
+      "relatedSkills": [
+        "READING",
+        "VOCABULARY",
+        "WRITING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Ausgewählte Webtexte und Gratis-Angebote neben kostenpflichtigem Magazin und Digital-Abo; Zugang je Beitrag prüfen, Gratis-Downloads können eine Anmeldung verlangen. Speziell für Lernende geschrieben, keine ungefilterte muttersprachliche Presse. Bilder und Texte urheberrechtlich geschützt; nur das Original öffnen, nichts übernehmen.",
+      "roleDe": "Visuelle Lernlektüre · Reportage und Wortschatz",
+      "sessionUseDe": "Ein Bild als Einstieg beschreiben, einen schweren Text mit Worterklärungen lesen und die Kernaussage in eigenen Worten zusammenfassen. Danach die Perspektive kurz schriftlich wechseln.",
+      "companionUrl": "https://www.deutsch-perfekt.com/deutsch-hoeren"
+    },
+    {
+      "id": "rasenfunk",
+      "url": "https://rasenfunk.de/",
+      "relatedSkills": [
+        "LISTENING"
+      ],
+      "roleDe": "Kuratierte Hörquelle für den Sprachalltag",
+      "sessionUseDe": "Kuratierte Folge auswählen, zweimal hören und Kernaussagen mündlich zusammenfassen.",
+      "title": "Rasenfunk",
+      "format": "PODCAST",
+      "summaryDe": "RSS-Feed der Schlusskonferenz ist in der App hinterlegt. Taktikanalysen und lange Gesprächsfolgen; aktuelle Episoden werden im Player geladen."
+    },
+    {
+      "id": "ams_moove",
+      "url": "https://www.auto-motor-und-sport.de/podcast/",
+      "relatedSkills": [
+        "LISTENING"
+      ],
+      "roleDe": "Kuratierte Hörquelle für den Sprachalltag",
+      "sessionUseDe": "Kuratierte Folge auswählen, zweimal hören und Kernaussagen mündlich zusammenfassen.",
+      "title": "auto motor und sport Podcast",
+      "format": "PODCAST",
+      "summaryDe": "Der Moove-RSS-Feed ist in der App hinterlegt. Gespräche über Antrieb, E-Mobilität und Fahrzeugtechnik."
+    },
+    {
+      "id": "dwds-wortlexikon",
+      "title": "DWDS · Digitales Wörterbuch",
+      "url": "https://www.dwds.de/",
+      "format": "LEARNING_REFERENCE",
+      "summaryDe": "Akademisches Wortörterbuch mit Etymologie, Kollokationen, Frequenz und Zitaten aus aktuellen Medien; Genauigkeit statt Ratgeber-Niveau.",
+      "relatedSkills": [
+        "VOCABULARY",
+        "WRITING",
+        "GRAMMAR"
+      ],
+      "accessNoteDe": "Kostenfrei und werbefrei, betrieben von der Berlin-Brandenburgischen Akademie der Wissenschaften. Texte und Verweisschnipsel urheberrechtlich geschützt; nur zitieren und im Original verlinken, nichts übernehmen. Alle Angaben stammen aus der Lexikographie, keine lernfertigen Übersetzungen.",
+      "roleDe": "Präzisionsnachschlag · Register und Kollokationen",
+      "sessionUseDe": "Ein neurales Wort aus der Sitzung nachschlagen, eine typische Kollokation und ein Zitat aus der Presse extrahieren und damit einen eigenen Satz auf C1-Niveau bilden.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "ACADEMIC"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.dwds.de/impressum"
+    },
+    {
+      "id": "planet-wissen",
+      "title": "Planet Wissen",
+      "url": "https://www.planet-wissen.de/",
+      "format": "VISUAL_MAGAZINE",
+      "summaryDe": "Wissensmagazin von SWR und WDR mit bebilderten Dossiers, Clips und Quiz zu Alltag, Natur, Technik und Gesellschaft.",
+      "relatedSkills": [
+        "READING",
+        "LISTENING",
+        "VOCABULARY",
+        "WRITING"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliche Dossiers und Videos der öffentlich-rechtlichen Redaktionen. Bilder und Videorechte liegen bei SWR/WDR und Dritten; Dossiers öffnen sich im Original, keine Übernahme oder pauschale Lizenz. Umfang je Beitrag unterschiedlich, Quiz teils mit Anmeldung.",
+      "roleDe": "Visuelles Wissensdossier · Lesen mit Grafik",
+      "sessionUseDe": "Ein Dossier überfliegen, eine Grafik beschreiben und die Hauptaussage eines Clips mündlich referieren; danach fünf Fachbegriffe aus dem Dossier definieren.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL",
+        "ILLUSTRATED_LEARNING"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.planet-wissen.de/impressum102.html"
+    },
+    {
+      "id": "deutschland-de",
+      "title": "Deutschland.de",
+      "url": "https://www.deutschland.de/",
+      "format": "ARTICLE",
+      "summaryDe": "Auswärtiges Amt Magazin zu Gesellschaft, Arbeit, Wissenschaft und Kultur in Deutschland; mehrsprachig, Deutsch in professioneller Sachtextqualität.",
+      "relatedSkills": [
+        "READING",
+        "WRITING",
+        "PRAGMATICS"
+      ],
+      "accessNoteDe": "Kostenfrei zugängliches Magazin des Auswärtigen Amts; Sachtexte in gepflegtem offiziellem Deutsch. Alle Inhalte urheberrechtlich geschützt, nur das Original öffnen und zitieren; keine Übernahme, keine offene Lizenz zugesagt.",
+      "roleDe": "Amtlicher Sachtext · Gesellschaft und Arbeitswelt",
+      "sessionUseDe": "Einen Sachtext zur Arbeitswelt lesen, die zentrale These in drei Sätzen zusammenfassen und einen kurzen Kommentar im selben Register schreiben.",
+      "sourceTags": [
+        "NATIVE_GERMAN",
+        "PROVIDER_ORIGINAL"
+      ],
+      "practiceTier": "CORE",
+      "preferOriginal": true,
+      "licenceUrl": "https://www.deutschland.de/impressum"
+    }
+  ]
+}

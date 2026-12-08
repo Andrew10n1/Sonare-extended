@@ -1,0 +1,101 @@
+[
+ {
+  "work": "zweig_brennendes_geheimnis",
+  "section": 1,
+  "status": "ok",
+  "asrWords": 1639,
+  "goodSentences": 60,
+  "sentences": 89,
+  "clips": 4
+ },
+ {
+  "work": "zweig_brennendes_geheimnis",
+  "section": 2,
+  "status": "ok",
+  "asrWords": 1746,
+  "goodSentences": 94,
+  "sentences": 135,
+  "clips": 5
+ },
+ {
+  "work": "zweig_brennendes_geheimnis",
+  "section": 3,
+  "status": "ok",
+  "asrWords": 1287,
+  "goodSentences": 52,
+  "sentences": 85,
+  "clips": 3
+ },
+ {
+  "work": "freud_ueber_psychoanalyse",
+  "section": 1,
+  "status": "ok",
+  "asrWords": 3980,
+  "goodSentences": 139,
+  "sentences": 243,
+  "clips": 4
+ },
+ {
+  "work": "freud_ueber_psychoanalyse",
+  "section": 2,
+  "status": "ok",
+  "asrWords": 2709,
+  "goodSentences": 87,
+  "sentences": 111,
+  "clips": 4
+ },
+ {
+  "work": "freud_ueber_psychoanalyse",
+  "section": 3,
+  "status": "ok",
+  "asrWords": 3788,
+  "goodSentences": 119,
+  "sentences": 146,
+  "clips": 4
+ },
+ {
+  "work": "freud_ueber_psychoanalyse",
+  "section": 4,
+  "status": "ok",
+  "asrWords": 3106,
+  "goodSentences": 100,
+  "sentences": 135,
+  "clips": 4
+ },
+ {
+  "work": "wegener_kontinente",
+  "section": 1,
+  "status": "ok",
+  "asrWords": 2526,
+  "goodSentences": 1,
+  "sentences": 88,
+  "clips": 0
+ },
+ {
+  "work": "wegener_kontinente",
+  "section": 2,
+  "status": "ok",
+  "asrWords": 2145,
+  "goodSentences": 3,
+  "sentences": 539,
+  "clips": 0
+ },
+ {
+  "work": "kant_ewiger_frieden",
+  "section": 1,
+  "status": "ok",
+  "asrWords": 1771,
+  "goodSentences": 38,
+  "sentences": 55,
+  "clips": 1
+ },
+ {
+  "work": "kant_ewiger_frieden",
+  "section": 2,
+  "status": "ok",
+  "asrWords": 3004,
+  "goodSentences": 35,
+  "sentences": 62,
+  "clips": 2
+ }
+]

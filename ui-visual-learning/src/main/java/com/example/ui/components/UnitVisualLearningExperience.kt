@@ -1,0 +1,350 @@
+package com.example.ui.components
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.example.domain.model.ContextTrack
+import com.example.domain.model.ContextTransformPair
+import com.example.domain.model.UnitVisualDeck
+import com.example.ui.ds.DaylightExerciseCard
+import com.example.ui.ds.DaylightSkill
+import com.example.ui.ds.ExerciseRowState
+import com.example.ui.theme.LocalVibePalette
+import com.example.ui.theme.contentColorOnAccent
+
+/**
+ * A short lesson built from the actual unit deck. The stages deliberately separate
+ * explanation, contextual comparison and retrieval so that the answer is not sitting
+ * next to the recall question. Completion callbacks describe activity, not a score.
+ */
+@Composable
+fun UnitVisualLearningExperience(
+    deck: UnitVisualDeck,
+    activeContextTrack: ContextTrack,
+    accent: Color,
+    onSpeakLine: (String) -> Unit,
+    onVisualStoryCompleted: () -> Unit,
+    onRecallCompleted: () -> Unit,
+    onProceedToPractice: (() -> Unit)? = null,
+    // Scoreable first-attempt evidence: fires exactly once on the learner's first
+    // recall selection, correct or not. Retries after the explanation are not evidence.
+    onRecallFirstChoice: ((selectedIndex: Int, isCorrect: Boolean) -> Unit)? = null,
+    // Same for the register comparison: the first C1-vs-avoid pick is scoreable.
+    onContextFirstChoice: ((chosenText: String, correctText: String, sceneLabel: String, grammarHint: String, isCorrect: Boolean) -> Unit)? = null,
+    onPageChanged: () -> Unit = {},
+    modifier: Modifier = Modifier
+) {
+    val palette = LocalVibePalette.current
+    val ivory = palette
+    val steps = remember(deck) {
+        val validOrder = deck.motionSpec.revealOrder.filter { it in deck.steps.indices }.distinct()
+        (validOrder + deck.steps.indices.filterNot { it in validOrder }).map { deck.steps[it] }
+    }
+    var stage by rememberSaveable(deck.unitId) { mutableIntStateOf(0) }
+    var stepIndex by rememberSaveable(deck.unitId) { mutableIntStateOf(0) }
+    var storyRecorded by rememberSaveable(deck.unitId) { mutableStateOf(false) }
+    var branchChoice by rememberSaveable(deck.unitId, activeContextTrack.id) { mutableIntStateOf(-1) }
+    var recallChoice by rememberSaveable(deck.unitId) { mutableIntStateOf(-1) }
+    var recallRecorded by rememberSaveable(deck.unitId) { mutableStateOf(false) }
+    var showSurgery by rememberSaveable(deck.unitId) { mutableStateOf(false) }
+    var showInlinePuzzle by rememberSaveable(deck.unitId) { mutableStateOf(false) }
+    val context = deck.contextTransforms[activeContextTrack] ?: deck.contextTransforms.values.firstOrNull()
+    val targetIndex = remember(deck.unitId, activeContextTrack) {
+        (deck.unitId.hashCode() xor activeContextTrack.id.hashCode()) and 1
+    }
+
+    Column(modifier = modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        Text(
+            text = when (stage) { 0 -> deck.modelTitle; 1 -> "Vergleich"; else -> "Abruf" },
+            style = MaterialTheme.typography.titleMedium.copy(fontFamily = com.example.ui.ds.InstrumentSerifFamily),
+            color = ivory.textSecondary,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+
+        when (stage) {
+            0 -> {
+                if (steps.isEmpty()) {
+                    Text("Für diese Einheit sind keine Konzeptschritte verfügbar.", color = palette.textPrimary)
+                    com.example.ui.ds.DsButton(text = "Zum Beispiel", onClick = { stage = if (context == null) 2 else 1; onPageChanged() })
+                } else {
+                    val safeIndex = stepIndex.coerceIn(0, steps.lastIndex)
+                    val step = steps[safeIndex]
+                    val hi = deck.motionSpec.highlightSequence.getOrElse(safeIndex) { step.highlightIndex }
+                    ConceptStage(
+                        deck = deck,
+                        step = step,
+                        highlightIndex = hi,
+                        position = safeIndex,
+                        total = steps.size,
+                        ivory = ivory
+                    )
+                    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                        if (safeIndex > 0) {
+                            com.example.ui.ds.AppButton(
+                                text = "Zurück",
+                                onClick = { stepIndex = safeIndex - 1; onPageChanged() },
+                                modifier = Modifier.weight(1f),
+                                style = com.example.ui.ds.AppButtonStyle.Secondary
+                            )
+                        }
+                        com.example.ui.ds.AppButton(
+                            text = if (safeIndex < steps.lastIndex) "Nächste Idee" else "Zum Vergleich",
+                            tag = "visual_next_idea",
+                            modifier = Modifier.weight(1f),
+                            onClick = {
+                                if (safeIndex < steps.lastIndex) {
+                                    stepIndex = safeIndex + 1
+                                } else {
+                                    if (!storyRecorded) {
+                                        storyRecorded = true
+                                        onVisualStoryCompleted()
+                                    }
+                                    stage = if (context == null) 2 else 1
+                                }
+                                onPageChanged()
+                            }
+                        )
+                    }
+                }
+            }
+            1 -> if (context != null) {
+                ContextComparison(
+                    context = context,
+                    choice = branchChoice,
+                    targetIndex = targetIndex,
+                    onChoose = { choice ->
+                        if (branchChoice == -1) {
+                            onContextFirstChoice?.invoke(
+                                if (choice == targetIndex) context.c1Phrase else context.avoidPhrase,
+                                context.c1Phrase,
+                                context.sceneLabel,
+                                context.grammarHint,
+                                choice == targetIndex
+                            )
+                        }
+                        branchChoice = choice
+                        onSpeakLine(if (choice == targetIndex) context.c1Phrase else context.avoidPhrase)
+                    },
+                    onSpeakLine = onSpeakLine
+                )
+                if (branchChoice != -1) {
+                    com.example.ui.ds.DsButton(text = if (showSurgery) "Satzumbau ausblenden" else "Satzumbau genauer ansehen", onClick = { showSurgery = !showSurgery }, tone = com.example.ui.ds.DsButtonTone.Text)
+                    if (showSurgery) SentenceTransformation(surgery = deck.surgery)
+                }
+                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                    com.example.ui.ds.DsButton(text = "Zu den Ideen", onClick = { stage = 0; onPageChanged() }, tone = com.example.ui.ds.DsButtonTone.Text)
+                    if (branchChoice != -1) com.example.ui.ds.DsButton(text = "Zum Abruf", tag = "visual_to_recall", onClick = { stage = 2; onPageChanged() })
+                }
+            } else {
+                // A missing context must not prevent the learner accessing the check.
+                com.example.ui.ds.DsButton(text = "Zum Abruf", onClick = { stage = 2; onPageChanged() })
+            }
+            else -> {
+                val check = deck.microCheck
+                ConceptDrawing(
+                    diagramType = deck.diagramType,
+                    nodeCount = (deck.steps.lastOrNull()?.nodes?.size ?: 3).coerceAtLeast(2),
+                    highlightIndex = 0,
+                    accent = com.example.ui.ds.PaletteB.AccentVioletLight,
+                    ink = com.example.ui.ds.DaylightColors.Ivory,
+                    height = 150.dp
+                )
+                DaylightExerciseCard(
+                    skill = DaylightSkill.LESEN,
+                    kicker = "Abruf",
+                    prompt = check.prompt,
+                    options = check.options,
+                    rowStates = check.options.indices.map { i ->
+                        when {
+                            recallChoice == -1 -> ExerciseRowState.IDLE
+                            i != recallChoice -> ExerciseRowState.IDLE
+                            i == check.correctIndex -> ExerciseRowState.FITS
+                            else -> ExerciseRowState.RETRY
+                        }
+                    },
+                    onSelect = { index ->
+                        if (recallChoice == -1) {
+                            recallChoice = index
+                            onRecallFirstChoice?.invoke(index, index == check.correctIndex)
+                            if (index == check.correctIndex && !recallRecorded) {
+                                recallRecorded = true
+                                onRecallCompleted()
+                            }
+                        } else if (recallChoice != check.correctIndex) {
+                            // A second tap after "Noch einmal" starts the question again.
+                            recallChoice = -1
+                        }
+                    },
+                    answerTagPrefix = "visual_recall_"
+                )
+                if (recallChoice != -1) {
+                    Text(
+                        text = if (recallChoice == check.correctIndex) check.explanation else "Tippe eine andere Antwort.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = palette.textSecondary
+                    )
+                }
+                if (recallChoice == check.correctIndex) {
+                    LessonSummaryVisual(
+                        deck = deck,
+                        accent = accent,
+                        kicker = "KERNSTRUKTUR AUF EINEN BLICK"
+                    )
+                }
+                if (deck.clausePuzzle.tiles.isNotEmpty()) {
+                    com.example.ui.ds.DsButton(text = if (showInlinePuzzle) "Satzklammer-Übung ausblenden" else "Satzklammer direkt üben", tag = "visual_toggle_inline_puzzle", tone = com.example.ui.ds.DsButtonTone.Chip, onClick = { showInlinePuzzle = !showInlinePuzzle })
+                    if (showInlinePuzzle) {
+                        SentenceBuilder(
+                            puzzle = deck.clausePuzzle,
+                            onSolved = {}
+                        )
+                    }
+                }
+                com.example.ui.ds.DsButton(text = "Beispiel noch einmal ansehen", tone = com.example.ui.ds.DsButtonTone.Text, onClick = { stage = if (context == null) 0 else 1; onPageChanged() })
+                if (onProceedToPractice != null) {
+                    if (recallChoice != -1) com.example.ui.ds.DsButton(text = "Weiter zum Satzpuzzle", tag = "visual_to_puzzle", onClick = { onProceedToPractice(); onPageChanged() })
+                }
+            }
+        }
+    }
+}
+
+/** The two phrases are presented neutrally before feedback, rather than revealing the answer. */
+@Composable
+private fun ContextComparison(
+    context: ContextTransformPair,
+    choice: Int,
+    targetIndex: Int,
+    onChoose: (Int) -> Unit,
+    onSpeakLine: (String) -> Unit
+) {
+    val palette = LocalVibePalette.current
+    val phrases = if (targetIndex == 0) listOf(context.c1Phrase, context.avoidPhrase) else listOf(context.avoidPhrase, context.c1Phrase)
+    Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        Text(
+            context.sceneLabel.uppercase(),
+            style = com.example.ui.ds.DaylightLabel,
+            color = palette.textSecondary
+        )
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            phrases.forEachIndexed { i, phrase ->
+                val lit = choice != -1 && i == choice && i == targetIndex
+                val picked = choice != -1 && i == choice
+                val ember = com.example.ui.ds.PaletteB.AccentVioletLight
+                val ivoryC = com.example.ui.ds.DaylightColors.Ivory
+                val tileShape = RoundedCornerShape(16.dp)
+                Column(
+                    Modifier
+                        .weight(1f)
+                        .heightIn(min = 140.dp)
+                        .clip(tileShape)
+                        .background(if (lit) ember.copy(alpha = 0.14f) else androidx.compose.ui.graphics.Color.Transparent)
+                        .border(if (picked) 2.dp else 1.dp, if (picked) ember else ivoryC.copy(alpha = 0.14f), tileShape)
+                        .clickable { onChoose(i) }
+                        .padding(16.dp)
+                        .testTag("visual_comparison_$i"),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally
+                ) {
+                    Text("0${i + 1}", style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold), color = if (lit || picked) ember else ivoryC.copy(alpha = 0.6f))
+                    Text(
+                        phrase,
+                        style = MaterialTheme.typography.bodyLarge.copy(fontFamily = com.example.ui.ds.InstrumentSerifFamily),
+                        color = palette.textPrimary,
+                        maxLines = 5,
+                        overflow = TextOverflow.Ellipsis,
+                        textAlign = androidx.compose.ui.text.style.TextAlign.Center
+                    )
+                }
+            }
+        }
+        run {
+            if (choice != -1) {
+                Surface(shape = RoundedCornerShape(palette.visualStyle.chipRadiusDp.dp), color = palette.imprintStageSurface, modifier = Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Text(if (choice == targetIndex) "Diese Zeile trägt die Situation" else "Die andere Zeile trägt die Situation", style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold), color = palette.imprintStageText)
+                        Text("${context.avoidLabel}. ${context.grammarHint}", style = MaterialTheme.typography.bodyMedium, color = palette.imprintStageText)
+                    }
+                }
+                com.example.ui.ds.AppButton(
+                    text = "Passende Variante anhören",
+                    onClick = { onSpeakLine(context.c1Phrase) },
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+                    style = com.example.ui.ds.AppButtonStyle.Secondary,
+                    fullWidth = true
+                )
+            }
+        }
+    }
+}
+
+/**
+ * One idea per screen (Lane J, 3 Dec 2026 Berlin, Instinct): a big drawn diagram with the focused part
+ * lit, one focus word and one caption line. No text rows.
+ */
+@Composable
+private fun ConceptStage(
+    deck: UnitVisualDeck,
+    step: com.example.domain.model.VisualStepCard,
+    highlightIndex: Int,
+    position: Int,
+    total: Int,
+    ivory: com.example.ui.theme.VibePalette
+) {
+    Box(Modifier.fillMaxWidth().testTag("concept_stage")) {
+        Column(Modifier.fillMaxWidth().heightIn(min = 440.dp).padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(18.dp, androidx.compose.ui.Alignment.CenterVertically), horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally) {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                repeat(total) { i ->
+                    androidx.compose.foundation.layout.Box(
+                        Modifier.size(if (i == position) 22.dp else 8.dp, 8.dp)
+                            .clip(RoundedCornerShape(4.dp))
+                            .background(if (i == position) com.example.ui.ds.PaletteB.AccentVioletLight else ivory.textSecondary.copy(alpha = 0.3f))
+                    )
+                }
+            }
+            Text("${position + 1} / $total", style = MaterialTheme.typography.labelMedium, color = ivory.textSecondary)
+            ConceptDrawing(
+                diagramType = deck.diagramType,
+                nodeCount = step.nodes.size.coerceAtLeast(2),
+                highlightIndex = highlightIndex,
+                accent = com.example.ui.ds.PaletteB.AccentVioletLight,
+                ink = com.example.ui.ds.DaylightColors.Ivory,
+                height = 200.dp,
+                labels = step.nodes
+            )
+            Text(step.caption.substringBefore(";"), style = MaterialTheme.typography.bodyLarge, color = ivory.textSecondary, maxLines = 4, overflow = TextOverflow.Ellipsis, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+        }
+    }
+}

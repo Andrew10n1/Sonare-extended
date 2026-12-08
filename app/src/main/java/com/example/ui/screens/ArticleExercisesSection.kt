@@ -1,0 +1,252 @@
+package com.example.ui.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.domain.engine.ArticleExercise
+import com.example.domain.engine.ArticleExerciseExtractor
+import com.example.domain.engine.ArticleExerciseKind
+import com.example.domain.engine.ExerciseTypeSelector
+import com.example.data.settings.ErrorJournalStore
+import com.example.data.settings.errorJournalDataStore
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import com.example.domain.engine.TextLevelEstimator
+import androidx.compose.ui.graphics.Color
+import com.example.ui.ds.AppButton
+import com.example.ui.ds.AppButtonStyle
+import org.json.JSONObject
+
+/** Word-frequency ranks from the bundled list, parsed once per process and cached. */
+internal object FrequencyRanks {
+    @Volatile private var cached: Map<String, Int>? = null
+    fun load(context: android.content.Context): Map<String, Int> = cached ?: runCatching {
+        val json = JSONObject(context.assets.open("de_frequency_ranks.json").bufferedReader().use { it.readText() }).getJSONObject("ranks")
+        buildMap { json.keys().forEach { k -> put(k, json.getInt(k)) } }
+    }.getOrDefault(emptyMap()).also { if (it.isNotEmpty()) cached = it }
+}
+
+@Composable
+internal fun rememberFrequencyRanks(): Map<String, Int> {
+    val context = LocalContext.current
+    return remember { FrequencyRanks.load(context.applicationContext) }
+}
+
+/**
+ * "Niveau (Schätzung): C1.2" from [TextLevelEstimator]: rare-word share, sentence length and long words. The cut points are
+ * priors, not fitted to learners, so the label always says "Schätzung". Renders nothing for texts under 40 words.
+ */
+@Composable
+fun TextLevelLabel(text: String, modifier: Modifier = Modifier, color: Color = Color.Unspecified) {
+    val ranks = rememberFrequencyRanks()
+    val estimate = remember(text, ranks) { if (ranks.isEmpty()) null else TextLevelEstimator.estimate(text, ranks) } ?: return
+    Text(
+        "Niveau (Schätzung): ${estimate.band.labelDe}",
+        fontSize = 13.sp, color = color,
+        modifier = modifier.testTag("text_level_estimate")
+    )
+}
+
+/**
+ * "Übungen aus diesem Text" under a loaded article (8 Dec 2026): up to five exercises built by [ArticleExerciseExtractor] from the
+ * article's own sentences. Kinds: gap (content word), connector, preposition (all multiple choice) and word order (tap the clause
+ * chunks in order, with undo). [kinds] null = chosen by [ExerciseTypeSelector] from the Fehler-Journal and the learner's recent
+ * accuracy per kind (read once, only before the round starts; no data = gap only); pass a set to force kinds. The first exercise
+ * stays a gap exercise when one exists. Collapsed until the learner asks for them. [onAnswered] gets the exercise, the answer (the
+ * picked word, or the tapped chunks as a sentence) and whether it was right; the host journals wrong answers under
+ * `exercise.mistakeCategory`. Nothing here is AI-written; the label says so.
+ */
+@Composable
+fun ArticleExercisesSection(
+    paragraphs: List<String>,
+    seedKey: String,
+    modifier: Modifier = Modifier,
+    /** Text colour for hosts on a dark surface (Originaltexte); Unspecified keeps the theme colour. */
+    contentColor: Color = Color.Unspecified,
+    title: String = "Übungen aus diesem Text",
+    sourceNote: String = "Originalsätze aus dem Artikel.",
+    kinds: Set<ArticleExerciseKind>? = null,
+    onAnswered: ((ArticleExercise, String, Boolean) -> Unit)? = null
+) {
+    val ranks = rememberFrequencyRanks()
+    val appContext = LocalContext.current.applicationContext
+    var started by rememberSaveable(seedKey) { mutableStateOf(false) }
+    var autoKinds by remember(seedKey) { mutableStateOf(setOf(ArticleExerciseKind.GAP)) }
+    LaunchedEffect(seedKey, kinds) {
+        if (kinds != null) return@LaunchedEffect
+        val picked = withContext(Dispatchers.IO) {
+            runCatching {
+                val records = ErrorJournalStore.load(appContext.errorJournalDataStore)
+                ExerciseTypeSelector.pick(ExerciseTypeSelector.categoryCounts(records), ExerciseKindStatsStore.accuracies(appContext))
+            }.getOrDefault(listOf(ArticleExerciseKind.GAP))
+        }
+        if (!started) autoKinds = picked.toCollection(LinkedHashSet())
+    }
+    val effectiveKinds = kinds ?: autoKinds
+    val exercises = remember(paragraphs, ranks, seedKey, effectiveKinds) {
+        // Items the learner flagged "Unklar" are not offered again (8 Dec 2026); ask for a few more so the round stays full.
+        val headroom = minOf(com.example.domain.engine.ExerciseFeedbackStore.flaggedCount(), 10)
+        val list = ArticleExerciseExtractor.extract(paragraphs, ranks, effectiveKinds, max = 5 + headroom, seed = seedKey.hashCode().toLong())
+            .filterNot { com.example.domain.engine.ExerciseFeedbackStore.isFlagged(it.id) }
+            .take(5)
+        val g = list.indexOfFirst { it.kind == ArticleExerciseKind.GAP }
+        if (g > 0) listOf(list[g]) + list.filterIndexed { i, _ -> i != g } else list
+    }
+    if (exercises.isEmpty()) return
+    // Learner-relative calibration (8 Dec 2026): count each gap exercise once per composition under the article's estimated band.
+    val articleBand = remember(paragraphs, ranks) {
+        if (ranks.isEmpty()) null else TextLevelEstimator.estimate(paragraphs.joinToString("\n"), ranks)?.band
+    }
+    val countedExercises = remember(seedKey) { mutableSetOf<Int>() }
+    var index by rememberSaveable(seedKey) { mutableIntStateOf(0) }
+    var picked by rememberSaveable(seedKey, index) { mutableIntStateOf(-1) }
+    var tappedChunks by rememberSaveable(seedKey, index) { mutableStateOf("") }
+    var correctCount by rememberSaveable(seedKey) { mutableIntStateOf(0) }
+
+    fun report(e: ArticleExercise, answer: String, ok: Boolean) {
+        if (ok) correctCount++
+        if (e.kind == ArticleExerciseKind.GAP && articleBand != null && countedExercises.add(index)) {
+            LevelCalibrationStore.record(appContext, articleBand, ok)
+        }
+        ExerciseKindStatsStore.record(appContext, e.kind, ok)
+        onAnswered?.invoke(e, answer, ok)
+    }
+
+    Column(modifier = modifier.fillMaxWidth().testTag("article_exercises"), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(title, fontSize = 20.sp, color = contentColor, modifier = Modifier.testTag("article_exercises_title"))
+        Text(
+            "$sourceNote Lücken, Satzteile und Antworten sind regelbasiert gebildet, ohne KI; manchmal passt mehr als ein Wort.",
+            fontSize = 13.sp, color = contentColor, modifier = Modifier.testTag("article_exercises_note")
+        )
+        if (!started) {
+            AppButton(text = "${exercises.size} Übungen starten", onClick = { started = true }, tag = "article_exercises_start")
+            return@Column
+        }
+        if (index >= exercises.size) {
+            Text("Geschafft: $correctCount von ${exercises.size} richtig.", fontSize = 16.sp, color = contentColor, modifier = Modifier.testTag("article_exercises_done"))
+            AppButton(
+                text = "Nochmal",
+                onClick = { index = 0; correctCount = 0; picked = -1; tappedChunks = "" },
+                style = AppButtonStyle.Tertiary, tag = "article_exercises_again"
+            )
+            return@Column
+        }
+        val e = exercises[index]
+        val answered = picked >= 0
+        Text("Übung ${index + 1} von ${exercises.size}", fontSize = 13.sp, color = contentColor)
+        when (e.kind) {
+            ArticleExerciseKind.WORD_ORDER -> {
+                val order = tappedChunks.split(",").filter { it.isNotEmpty() }.map { it.toInt() }
+                val built = order.joinToString(" ") { e.options[it] }
+                Text(
+                    "Bringe die Satzteile in die richtige Reihenfolge: tippe sie nacheinander an.",
+                    fontSize = 13.sp, color = contentColor, modifier = Modifier.testTag("article_exercise_kind_label")
+                )
+                Text(
+                    when {
+                        order.isEmpty() -> "…"
+                        answered -> (if (built == e.sentence) "✓ " else "✗ ") + built
+                        else -> built
+                    },
+                    fontSize = 17.sp, color = contentColor, modifier = Modifier.testTag("article_exercise_built")
+                )
+                e.options.forEachIndexed { i, chunk ->
+                    AppButton(
+                        text = chunk,
+                        onClick = {
+                            if (!answered && i !in order) {
+                                val next = order + i
+                                tappedChunks = next.joinToString(",")
+                                if (next.size == e.options.size) {
+                                    val sentence = next.joinToString(" ") { e.options[it] }
+                                    val ok = sentence == e.sentence
+                                    picked = if (ok) 1 else 0
+                                    report(e, sentence, ok)
+                                }
+                            }
+                        },
+                        style = AppButtonStyle.Secondary,
+                        enabled = !answered && i !in order,
+                        tag = "article_exercise_chunk_$i"
+                    )
+                }
+                if (!answered) {
+                    AppButton(
+                        text = "Rückgängig",
+                        onClick = { tappedChunks = order.dropLast(1).joinToString(",") },
+                        style = AppButtonStyle.Tertiary,
+                        enabled = order.isNotEmpty(),
+                        tag = "article_exercise_undo"
+                    )
+                }
+            }
+            else -> {
+                if (e.kind == ArticleExerciseKind.CONNECTOR || e.kind == ArticleExerciseKind.PREPOSITION) {
+                    Text(
+                        if (e.kind == ArticleExerciseKind.CONNECTOR) "Welches Bindewort passt?" else "Welche Präposition passt?",
+                        fontSize = 13.sp, color = contentColor, modifier = Modifier.testTag("article_exercise_kind_label")
+                    )
+                }
+                Text(e.gapSentence, fontSize = 17.sp, color = contentColor, modifier = Modifier.testTag("article_exercise_sentence"))
+                e.options.forEachIndexed { i, option ->
+                    val label = when {
+                        !answered -> option
+                        i == e.answerIndex -> "✓ $option"
+                        i == picked -> "✗ $option"
+                        else -> option
+                    }
+                    AppButton(
+                        text = label,
+                        onClick = {
+                            if (!answered) {
+                                picked = i
+                                report(e, option, i == e.answerIndex)
+                            }
+                        },
+                        style = AppButtonStyle.Secondary,
+                        enabled = !answered,
+                        tag = "article_exercise_option_$i"
+                    )
+                }
+            }
+        }
+        if (answered) {
+            Text(e.sentence, fontSize = 15.sp, color = contentColor, modifier = Modifier.testTag("article_exercise_solution"))
+            ExerciseFeedbackRow(itemId = e.id, band = articleBand, contentColor = contentColor)
+            AppButton(
+                text = if (index + 1 < exercises.size) "Weiter" else "Fertig",
+                onClick = { index++ }, tag = "article_exercise_next"
+            )
+        }
+    }
+}
+
+/**
+ * Rule-made gap exercises from a podcast episode's publisher transcript (8 Dec 2026), for [com.example.ui.components.PodcastPlayerCard]'s
+ * transcript slot. The player never offers this slot for a local KI transcript.
+ */
+internal val podcastTranscriptExercises: @Composable (com.example.audio.PublishedTranscript) -> Unit = { t ->
+    // 8 Dec 2026: model-drafted questions, explicit tap, labelled "modellgeschätzt" (owner rule 1).
+    TranscriptQuestionsSection(transcriptText = t.text, seedKey = "transcript:" + t.sourceUrl)
+    ArticleExercisesSection(
+        paragraphs = listOf(t.cues.joinToString(" ") { it.text.trim() }),
+        seedKey = "transcript:" + t.sourceUrl,
+        modifier = Modifier.testTag("podcast_transcript_exercises"),
+        title = "Übungen aus dieser Folge",
+        sourceNote = "Originalsätze aus dem Transkript des Anbieters."
+    )
+}

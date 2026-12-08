@@ -1,0 +1,34 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+
+# Signing keystores must never be committed
+*.jks
+*.keystore
+
+# IDE and fetched/build-time native dependencies
+/.idea/
+/app/src/main/cpp/whisper.cpp/
+/app/src/main/cpp/whisper_build/
+*.jks
+keystore.properties
+agents.md
+
+__pycache__/
+*.pyc
+macrobenchmark/build/

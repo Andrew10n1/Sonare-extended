@@ -1,0 +1,15 @@
+{
+  "device_key": "manufacturer-model-api-buildFingerprint-benchmark",
+  "device": {
+    "manufacturer": "",
+    "model": "",
+    "android_release": "",
+    "api_level": "",
+    "build_fingerprint": "",
+    "cpu_abi": ""
+  },
+  "app_variant": "benchmark",
+  "baseline_run_count": 0,
+  "captured_commits": [],
+  "metrics": {}
+}

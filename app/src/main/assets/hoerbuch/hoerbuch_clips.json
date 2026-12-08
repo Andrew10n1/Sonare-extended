@@ -1,0 +1,1896 @@
+{
+ "format": "hoerbuch-v1",
+ "labels": {
+  "audioDe": "Echte Stimme: Freiwillige von LibriVox (gemeinfrei)",
+  "textDe": "Echter Text: Projekt Gutenberg (gemeinfrei) – nicht von uns geschrieben",
+  "alignDe": "Satzzeiten per Spracherkennung (Vosk, Apache 2.0) automatisch zugeordnet, nicht von Menschen angehört",
+  "textNoteDe": "Gelesen wurde evtl. eine andere Ausgabe: kleine Abweichungen zwischen Text und Stimme sind möglich."
+ },
+ "processing": "ASR (vosk-model-small-de) -> difflib alignment to book text -> sentence-boundary cuts (ffmpeg, mono 22.05 kHz, mp3 40 kbit/s)",
+ "audioChecked": "script only, not by ear",
+ "builtAt": "2026-12-07",
+ "works": [
+  {
+   "id": "zweig_brennendes_geheimnis",
+   "title": "Brennendes Geheimnis",
+   "author": "Stefan Zweig",
+   "year": 1911,
+   "register": "Erzählprosa",
+   "librivoxUrl": "https://librivox.org/brennendes-geheimnis-by-stefan-zweig/",
+   "archiveId": "brennendes_geheimnis_jn_librivox",
+   "gutenbergId": 24173,
+   "textSource": "https://www.gutenberg.org/ebooks/24173",
+   "note": "Erzählung; literarisches Hochdeutsch, lange Sätze.",
+   "sections": [
+    {
+     "no": 1,
+     "title": "Der Partner",
+     "playtimeSec": 683,
+     "sourceUrl": "https://www.archive.org/download/brennendes_geheimnis_jn_librivox/brennendesgeheimnis_01_zweig_64kb.mp3",
+     "reader": "Julia Niedermaier"
+    },
+    {
+     "no": 2,
+     "title": "Rasche Freundschaft",
+     "playtimeSec": 750,
+     "sourceUrl": "https://www.archive.org/download/brennendes_geheimnis_jn_librivox/brennendesgeheimnis_02_zweig_64kb.mp3",
+     "reader": "Julia Niedermaier"
+    },
+    {
+     "no": 3,
+     "title": "Terzett",
+     "playtimeSec": 541,
+     "sourceUrl": "https://www.archive.org/download/brennendes_geheimnis_jn_librivox/brennendesgeheimnis_03_zweig_64kb.mp3",
+     "reader": "Julia Niedermaier"
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse",
+   "title": "Über Psychoanalyse (fünf Vorlesungen)",
+   "author": "Sigmund Freud",
+   "year": 1910,
+   "register": "Vortrag / Sachprosa",
+   "librivoxUrl": "https://librivox.org/uber-psychoanalyse-by-sigmund-freud/",
+   "archiveId": "ueber_psychoanalyse_1109_librivox",
+   "gutenbergId": 20613,
+   "textSource": "https://www.gutenberg.org/ebooks/20613",
+   "note": "Wissenschaftlicher Vortrag; Argumentationsstruktur, Fachwortschatz.",
+   "sections": [
+    {
+     "no": 1,
+     "title": "Titelseite und I. Vorlesung",
+     "playtimeSec": 1894,
+     "sourceUrl": "https://www.archive.org/download/ueber_psychoanalyse_1109_librivox/ueberpsychoanalyse_1_freud_64kb.mp3",
+     "reader": "Karlsson"
+    },
+    {
+     "no": 2,
+     "title": "II. Vorlesung",
+     "playtimeSec": 1286,
+     "sourceUrl": "https://www.archive.org/download/ueber_psychoanalyse_1109_librivox/ueberpsychoanalyse_2_freud_64kb.mp3",
+     "reader": "Christina Lindgruen"
+    },
+    {
+     "no": 3,
+     "title": "III. Vorlesung",
+     "playtimeSec": 1909,
+     "sourceUrl": "https://www.archive.org/download/ueber_psychoanalyse_1109_librivox/ueberpsychoanalyse_3_freud_64kb.mp3",
+     "reader": "Hokuspokus"
+    },
+    {
+     "no": 4,
+     "title": "IV. Vorlesung",
+     "playtimeSec": 1230,
+     "sourceUrl": "https://www.archive.org/download/ueber_psychoanalyse_1109_librivox/ueberpsychoanalyse_4_freud_64kb.mp3",
+     "reader": "Knubbel"
+    }
+   ]
+  },
+  {
+   "id": "kant_ewiger_frieden",
+   "title": "Zum ewigen Frieden",
+   "author": "Immanuel Kant",
+   "year": 1795,
+   "register": "Philosophie / Abhandlung",
+   "librivoxUrl": "https://librivox.org/zum-ewigen-frieden-ein-philosophischer-entwurf-by-immanuel-kant/",
+   "archiveId": "zum_ewigen_frieden_ak_librivox",
+   "gutenbergId": 46873,
+   "textSource": "https://www.gutenberg.org/ebooks/46873",
+   "note": "Philosophischer Entwurf; historisches Deutsch (Rechtschreibung und Satzbau des 18. Jahrhunderts).",
+   "sections": [
+    {
+     "no": 1,
+     "title": "Erster Abschnitt, Präliminarartikel",
+     "playtimeSec": 925,
+     "sourceUrl": "https://www.archive.org/download/zum_ewigen_frieden_ak_librivox/zumewigenfrieden_1_kant_64kb.mp3",
+     "reader": "Christian Al-Kadi"
+    },
+    {
+     "no": 2,
+     "title": "Zweyter Abschnitt, Definitivartikel",
+     "playtimeSec": 1571,
+     "sourceUrl": "https://www.archive.org/download/zum_ewigen_frieden_ak_librivox/zumewigenfrieden_2_kant_64kb.mp3",
+     "reader": "Christian Al-Kadi"
+    }
+   ]
+  }
+ ],
+ "clips": [
+  {
+   "id": "zweig_brennendes_geheimnis_s01_01",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 1,
+   "sectionTitle": "Der Partner",
+   "reader": "Julia Niedermaier",
+   "startInSection": 19.59,
+   "endInSection": 102.88,
+   "durationSec": 83.3,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s01_01.mp3",
+   "matchCoverage": 0.875,
+   "words": 200,
+   "avgSentenceWords": 22.2,
+   "rareShare": 0.459,
+   "sentences": [
+    {
+     "text": "Der Partner",
+     "start": 0.0,
+     "end": 1.21,
+     "par": 7
+    },
+    {
+     "text": "Die Lokomotive schrie heiser auf: der Semmering war erreicht.",
+     "start": 2.64,
+     "end": 6.64,
+     "par": 8
+    },
+    {
+     "text": "Eine Minute rasteten die schwarzen Wagen im silbrigen Licht der Höhe, warfen paar bunte Menschen aus, schluckten andere ein, Stimmen gingen geärgert hin und her, dann schrie vorne wieder die heisere Maschine und riß die schwarze Kette rasselnd in die Höhle des Tunnels hinab.",
+     "start": 6.84,
+     "end": 22.75,
+     "par": 8
+    },
+    {
+     "text": "Rein ausgespannt, mit klaren, vom nassen Wind reingefegten Hintergründen lag wieder die hingebreitete Landschaft.",
+     "start": 23.37,
+     "end": 30.61,
+     "par": 8
+    },
+    {
+     "text": "Einer der Angekommenen, jung, durch gute Kleidung und eine natürliche Elastizität des Schrittes sympathisch auffallend, nahm den andern rasch voraus einen Fiaker zum Hotel.",
+     "start": 31.17,
+     "end": 41.41,
+     "par": 9
+    },
+    {
+     "text": "Ohne Hast trappten die Pferde den ansteigenden Weg.",
+     "start": 42.06,
+     "end": 45.22,
+     "par": 9
+    },
+    {
+     "text": "Es lag Frühling in der Luft.",
+     "start": 45.18,
+     "end": 46.87,
+     "par": 9
+    },
+    {
+     "text": "Jene weißen, unruhigen Wolken flatterten am Himmel, die nur der Mai und der Juni hat, jene weißen, selbst noch jungen und flattrigen Gesellen, die spielend über die blaue Bahn rennen, um sich plötzlich hinter hohen Bergen zu verstecken, die sich umarmen und fliehen, sich bald wie Taschentücher zerknüllen, bald in Streifen zerfasern und schließlich im Schabernack den Bergen weiße Mützen aufsetzen.",
+     "start": 46.95,
+     "end": 71.26,
+     "par": 9
+    },
+    {
+     "text": "Unruhe war auch oben im Wind, der die mageren, noch vom Regen feuchten Bäume so unbändig schüttelte, daß sie leise in den Gelenken krachten und tausend Tropfen wie Funken von sich wegsprühten.",
+     "start": 72.06,
+     "end": 83.29,
+     "par": 9
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s01_02",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 1,
+   "sectionTitle": "Der Partner",
+   "reader": "Julia Niedermaier",
+   "startInSection": 133.08,
+   "endInSection": 214.72,
+   "durationSec": 81.6,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s01_02.mp3",
+   "matchCoverage": 0.846,
+   "words": 208,
+   "avgSentenceWords": 20.8,
+   "rareShare": 0.261,
+   "sentences": [
+    {
+     "text": "»Wozu bin ich eigentlich hier«, begann es unruhig in ihm zu fragen.",
+     "start": 0.0,
+     "end": 4.03,
+     "par": 10
+    },
+    {
+     "text": "»Allein hier auf dem Berg zu sein, ohne Gesellschaft, ist ärger als das Bureau.",
+     "start": 4.32,
+     "end": 9.22,
+     "par": 10
+    },
+    {
+     "text": "Offenbar bin ich zu früh gekommen oder zu spät.",
+     "start": 9.93,
+     "end": 13.24,
+     "par": 10
+    },
+    {
+     "text": "Ich habe nie Glück mit meinem Urlaub.",
+     "start": 13.44,
+     "end": 15.49,
+     "par": 10
+    },
+    {
+     "text": "Keinen einzigen bekannten Namen finde ich unter all den Leuten.",
+     "start": 15.51,
+     "end": 18.82,
+     "par": 10
+    },
+    {
+     "text": "Wenn wenigstens ein paar Frauen da wären, irgendein kleiner, im Notfall sogar argloser Flirt, um diese Woche nicht gar zu trostlos zu verbringen.«",
+     "start": 19.11,
+     "end": 27.4,
+     "par": 10
+    },
+    {
+     "text": "Der junge Mann, ein Baron von nicht sehr klangvollem österreichischen Beamtenadel, in der Statthalterei angestellt, hatte sich diesen kleinen Urlaub ohne jegliches Bedürfnis genommen, eigentlich nur, weil sich alle seine Kollegen eine Frühjahrswoche durchgesetzt hatten und er die seine dem Dienst nicht schenken wollte.",
+     "start": 28.05,
+     "end": 46.12,
+     "par": 10
+    },
+    {
+     "text": "Er war, obwohl innerer Befähigung nicht entbehrend, eine durchaus gesellschaftliche Natur, als solche beliebt, in allen Kreisen gern gesehen und sich seiner Unfähigkeit zur Einsamkeit voll bewußt.",
+     "start": 47.07,
+     "end": 58.27,
+     "par": 10
+    },
+    {
+     "text": "In ihm war keine Neigung, sich selber allein gegenüberzustehen, und er vermied möglichst diese Begegnungen, weil er intimere Bekanntschaft mit sich selbst gar nicht wollte.",
+     "start": 58.74,
+     "end": 67.84,
+     "par": 10
+    },
+    {
+     "text": "Er wußte, daß er die Reibfläche von Menschen brauchte, um seine Talente, die Wärme und den Übermut seines Herzens aufflammen zu lassen, und er allein frostig und sich selber nutzlos war, wie ein Zündholz in der Schachtel.",
+     "start": 68.64,
+     "end": 81.64,
+     "par": 10
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s01_03",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 1,
+   "sectionTitle": "Der Partner",
+   "reader": "Julia Niedermaier",
+   "startInSection": 294.93,
+   "endInSection": 382.78,
+   "durationSec": 87.8,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s01_03.mp3",
+   "matchCoverage": 0.857,
+   "words": 223,
+   "avgSentenceWords": 27.9,
+   "rareShare": 0.372,
+   "sentences": [
+    {
+     "text": "Wenn man solche Menschen mit einer gewissen leichtfertigen Verächtlichkeit Frauenjäger nennt, so geschieht es, ohne zu wissen, wieviel beobachtende Wahrheit in dem Worte versteinert ist, denn tatsächlich, alle leidenschaftlichen Instinkte der Jagd, das Aufspüren, die Erregtheit und die seelische Grausamkeit flackern in dem rastlosen Wachsein solcher Menschen.",
+     "start": 0.0,
+     "end": 19.51,
+     "par": 12
+    },
+    {
+     "text": "Sie sind beständig auf dem Anstand, immer bereit und entschlossen, die Spur eines Abenteuers bis hart an den Abgrund zu verfolgen.",
+     "start": 19.89,
+     "end": 26.95,
+     "par": 12
+    },
+    {
+     "text": "Sie sind immer geladen mit Leidenschaft, aber nicht der des Liebenden, sondern der des Spielers, der kalten, berechnenden und gefährlichen.",
+     "start": 27.24,
+     "end": 35.74,
+     "par": 12
+    },
+    {
+     "text": "Es gibt unter ihnen Beharrliche, denen weit über die Jugend hinaus das ganze Leben durch diese Erwartung zum ewigen Abenteuer wird, denen sich der einzelne Tag in hundert kleine, sinnliche Erlebnisse auflöst -- ein Blick im Vorübergehen, ein weghuschendes Lächeln, ein im Gegenübersitzen gestreiftes Knie -- und das Jahr wieder in hundert solcher Tage, für die das sinnliche Erlebnis ewig fließende, nährende und anfeuernde Quelle des Lebens ist.",
+     "start": 36.24,
+     "end": 61.78,
+     "par": 12
+    },
+    {
+     "text": "Hier waren keine Partner zu einem Spiele, das übersah der Suchende sofort.",
+     "start": 63.06,
+     "end": 67.33,
+     "par": 13
+    },
+    {
+     "text": "Und keine Gereiztheit ist ärgerlicher als die des Spielers, der mit den Karten in der Hand im Bewußtsein seiner Überlegenheit vor dem grünen Tisch sitzt und vergeblich den Partner erwartet.",
+     "start": 67.56,
+     "end": 77.89,
+     "par": 13
+    },
+    {
+     "text": "Der Baron rief nach einer Zeitung.",
+     "start": 78.42,
+     "end": 80.68,
+     "par": 13
+    },
+    {
+     "text": "Mürrisch ließ er die Blicke über die Zeilen rinnen, aber seine Gedanken waren lahm und stolperten wie betrunken den Worten nach.",
+     "start": 80.67,
+     "end": 87.85,
+     "par": 13
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s01_04",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 1,
+   "sectionTitle": "Der Partner",
+   "reader": "Julia Niedermaier",
+   "startInSection": 439.36,
+   "endInSection": 508.51,
+   "durationSec": 69.2,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s01_04.mp3",
+   "matchCoverage": 0.873,
+   "words": 173,
+   "avgSentenceWords": 34.6,
+   "rareShare": 0.41,
+   "sentences": [
+    {
+     "text": "Er vermochte zunächst noch nicht in ihre Augen zu sehen und bewunderte nur die schön geschwungene Linie der Augenbrauen, rein über einer zarten Nase gerundet, die ihre Rasse zwar verriet, aber durch edle Form das Profil scharf und interessant machte.",
+     "start": 0.0,
+     "end": 14.55,
+     "par": 15
+    },
+    {
+     "text": "Die Haare waren, wie alles Weibliche an diesem vollen Körper, von einer auffallenden Üppigkeit, ihre Schönheit schien im sichern Selbstgefühl vieler Bewunderungen satt und prahlerisch geworden zu sein.",
+     "start": 15.62,
+     "end": 26.61,
+     "par": 15
+    },
+    {
+     "text": "Sie bestellte mit sehr leiser Stimme, wies den Buben, der mit der Gabel spielend klirrte, zurecht -- all dies mit anscheinender Gleichgültigkeit gegen den vorsichtig anschleichenden Blick des Barons, den sie nicht zu bemerken schien, während es doch in Wirklichkeit nur seine rege Wachsamkeit war, die ihr diese gebändigte Sorgfalt aufzwang.",
+     "start": 27.05,
+     "end": 46.35,
+     "par": 15
+    },
+    {
+     "text": "Das Dunkel im Gesichte des Barons war mit einem Male aufgehellt, unterirdisch belebend liefen die Nerven hin, strafften die Falten, rissen die Muskeln auf, daß seine Gestalt aufschnellte und Lichter in den Augen flackerten.",
+     "start": 47.63,
+     "end": 60.99,
+     "par": 16
+    },
+    {
+     "text": "Er war selber den Frauen nicht unähnlich, die erst die Gegenwart eines Mannes brauchen, um aus sich ihre ganze Gewalt herauszuholen.",
+     "start": 61.88,
+     "end": 69.15,
+     "par": 16
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s02_01",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 2,
+   "sectionTitle": "Rasche Freundschaft",
+   "reader": "Julia Niedermaier",
+   "startInSection": 311.88,
+   "endInSection": 372.49,
+   "durationSec": 60.6,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s02_01.mp3",
+   "matchCoverage": 0.868,
+   "words": 159,
+   "avgSentenceWords": 13.2,
+   "rareShare": 0.228,
+   "sentences": [
+    {
+     "text": "Es hätte gern etwas erwidert, aber all dies schien ihm zu frech, zu selbstbewußt vor diesem lieben fremden Herrn, der so freundlich mit ihm sprach.",
+     "start": 0.0,
+     "end": 8.17,
+     "par": 30
+    },
+    {
+     "text": "Vorlaut war er nie gewesen und immer leicht verlegen, und so kam er jetzt vor Glück und Scham in die ärgste Verwirrung.",
+     "start": 8.88,
+     "end": 16.24,
+     "par": 30
+    },
+    {
+     "text": "Er hätte so gern das Gespräch fortgesetzt, aber es fiel ihm nichts ein.",
+     "start": 16.8,
+     "end": 20.35,
+     "par": 30
+    },
+    {
+     "text": "Glücklicherweise kam gerade der große gelbe Bernhardiner des Hotels vorbei, schnüffelte sie beide an und ließ sich willig liebkosen.",
+     "start": 21.48,
+     "end": 29.26,
+     "par": 30
+    },
+    {
+     "text": "»Hast du Hunde gern?« fragte der Baron.",
+     "start": 30.66,
+     "end": 32.89,
+     "par": 31
+    },
+    {
+     "text": "»O sehr, meine Großmama hat einen in ihrer Villa in Baden, und wenn wir dort wohnen, ist er immer den ganzen Tag mit mir.",
+     "start": 33.75,
+     "end": 41.98,
+     "par": 32
+    },
+    {
+     "text": "Das ist aber nur im Sommer, wenn wir dort zu Besuch sind.«",
+     "start": 42.21,
+     "end": 45.31,
+     "par": 32
+    },
+    {
+     "text": "»Wir haben zu Hause, auf unserem Gut, ich glaube, zwei Dutzend.",
+     "start": 46.35,
+     "end": 49.99,
+     "par": 33
+    },
+    {
+     "text": "Wenn du hier brav bist, kriegst du einen von mir geschenkt.",
+     "start": 50.31,
+     "end": 53.44,
+     "par": 33
+    },
+    {
+     "text": "Einen braunen mit weißen Ohren, einen ganz jungen.",
+     "start": 53.58,
+     "end": 56.86,
+     "par": 33
+    },
+    {
+     "text": "Willst du?«",
+     "start": 56.82,
+     "end": 57.67,
+     "par": 33
+    },
+    {
+     "text": "Das Kind errötete vor Vergnügen.",
+     "start": 58.59,
+     "end": 60.61,
+     "par": 34
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s02_02",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 2,
+   "sectionTitle": "Rasche Freundschaft",
+   "reader": "Julia Niedermaier",
+   "startInSection": 432.3,
+   "endInSection": 514.99,
+   "durationSec": 82.7,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s02_02.mp3",
+   "matchCoverage": 0.868,
+   "words": 197,
+   "avgSentenceWords": 14.1,
+   "rareShare": 0.373,
+   "sentences": [
+    {
+     "text": "»Ja, er kann alles.«",
+     "start": 0.0,
+     "end": 1.81,
+     "par": 44
+    },
+    {
+     "text": "Der Baron mußte lächeln über die heißen Funken, die er so rasch aus den Augen des Kindes geschlagen hatte.",
+     "start": 2.19,
+     "end": 7.96,
+     "par": 44
+    },
+    {
+     "text": "Mit einem Male war die anfängliche Befangenheit gebrochen, und die von der Angst zurückgehaltene Leidenschaftlichkeit sprudelte über.",
+     "start": 8.34,
+     "end": 16.51,
+     "par": 44
+    },
+    {
+     "text": "In blitzschneller Verwandlung war das scheue verängstigte Kind von früher ein ausgelassener Bub.",
+     "start": 17.49,
+     "end": 22.9,
+     "par": 44
+    },
+    {
+     "text": "Wenn nur die Mutter auch so wäre, dachte unwillkürlich der Baron, so heiß hinter ihrer Angst!",
+     "start": 23.67,
+     "end": 29.26,
+     "par": 44
+    },
+    {
+     "text": "Aber schon sprang der Bub mit zwanzig Fragen an ihm hinauf:",
+     "start": 29.79,
+     "end": 33.19,
+     "par": 44
+    },
+    {
+     "text": "»Wie heißt der Hund?«",
+     "start": 34.23,
+     "end": 35.38,
+     "par": 45
+    },
+    {
+     "text": "»Karo.«",
+     "start": 35.58,
+     "end": 36.46,
+     "par": 46
+    },
+    {
+     "text": "»Karo«, jubelte das Kind.",
+     "start": 37.68,
+     "end": 39.04,
+     "par": 47
+    },
+    {
+     "text": "Es mußte irgendwie lachen und jubeln über jedes Wort, ganz trunken von dem unerwarteten Geschehen, daß sich jemand seiner in Freundlichkeit angenommen hatte.",
+     "start": 39.21,
+     "end": 48.73,
+     "par": 47
+    },
+    {
+     "text": "Der Baron staunte selbst über seinen raschen Erfolg und beschloß, das heiße Eisen zu schmieden.",
+     "start": 49.41,
+     "end": 55.12,
+     "par": 47
+    },
+    {
+     "text": "Er lud den Knaben ein, mit ihm ein wenig spazieren zu gehen, und der arme Bub, seit Wochen ausgehungert nach einem geselligen Beisammensein, war von diesem Vorschlag entzückt.",
+     "start": 55.95,
+     "end": 65.59,
+     "par": 47
+    },
+    {
+     "text": "Unbedacht plauderte er alles aus, was ihm sein neuer Freund mit kleinen, wie zufälligen Fragen entlocken wollte.",
+     "start": 65.85,
+     "end": 73.0,
+     "par": 47
+    },
+    {
+     "text": "Bald wußte der Baron alles über die Familie, vor allem, daß Edgar der einzige Sohn eines Wiener Advokaten sei, offenbar aus der vermögenden jüdischen Bourgeoisie.",
+     "start": 73.74,
+     "end": 82.69,
+     "par": 47
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s02_03",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 2,
+   "sectionTitle": "Rasche Freundschaft",
+   "reader": "Julia Niedermaier",
+   "startInSection": 516.69,
+   "endInSection": 602.41,
+   "durationSec": 85.7,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s02_03.mp3",
+   "matchCoverage": 0.78,
+   "words": 218,
+   "avgSentenceWords": 43.6,
+   "rareShare": 0.333,
+   "sentences": [
+    {
+     "text": "Und durch geschickte Umfragen erkundete er rasch, daß die Mutter sich über den Aufenthalt am Semmering durchaus nicht entzückt geäußert und den Mangel an sympathischer Gesellschaft beklagt habe, ja er glaubte sogar, aus der ausweichenden Art, mit der Edgar die Frage beantwortete, ob die Mama den Papa sehr gern habe, entnehmen zu können, daß hier nicht alles zum besten stünde.",
+     "start": 0.0,
+     "end": 20.71,
+     "par": 47
+    },
+    {
+     "text": "Beinahe schämte er sich, wie leicht es ihm wurde, dem arglosen Buben all diese kleinen Familiengeheimnisse zu entlocken, denn Edgar, ganz stolz, daß irgend etwas von dem, was er zu erzählen hatte, einen Erwachsenen interessieren konnte, drängte sein Vertrauen dem neuen Freunde geradezu auf.",
+     "start": 22.02,
+     "end": 38.74,
+     "par": 47
+    },
+    {
+     "text": "Sein kindisches Herz klopfte vor Stolz -- der Baron hatte im Spazierengehen ihm seinen Arm um die Schulter gelegt --, in solcher Intimität öffentlich mit einem Erwachsenen gesehen zu werden, und allmählich vergaß er seine eigene Kindheit, schnatterte frei und ungezwungen wie zu einem Gleichaltrigen.",
+     "start": 39.43,
+     "end": 56.74,
+     "par": 47
+    },
+    {
+     "text": "Edgar war, wie sein Gespräch zeigte, sehr klug, etwas frühreif wie die meisten kränklichen Kinder, die viel mit Erwachsenen beisammen waren, und von einer merkwürdig überreizten Leidenschaft der Zuneigung oder Feindlichkeit.",
+     "start": 57.51,
+     "end": 71.17,
+     "par": 47
+    },
+    {
+     "text": "Zu nichts schien er ein ruhiges Verhältnis zu haben, von jedem Menschen oder Ding sprach er entweder in Verzückung oder mit einem Hasse, der so heftig war, daß er sein Gesicht unangenehm verzerrte und es fast bösartig und häßlich machte.",
+     "start": 71.64,
+     "end": 85.72,
+     "par": 47
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s02_04",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 2,
+   "sectionTitle": "Rasche Freundschaft",
+   "reader": "Julia Niedermaier",
+   "startInSection": 603.36,
+   "endInSection": 692.52,
+   "durationSec": 89.2,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s02_04.mp3",
+   "matchCoverage": 0.808,
+   "words": 214,
+   "avgSentenceWords": 21.4,
+   "rareShare": 0.259,
+   "sentences": [
+    {
+     "text": "Etwas Wildes und Sprunghaftes, vielleicht noch bedingt durch die kürzlich überstandene Krankheit, gab seinen Reden fanatisches Feuer, und es schien, daß sein Linkischsein nur mühsam unterdrückte Angst vor der eigenen Leidenschaft war.",
+     "start": 0.0,
+     "end": 14.07,
+     "par": 47
+    },
+    {
+     "text": "Der Baron gewann mit Leichtigkeit sein Vertrauen.",
+     "start": 15.41,
+     "end": 18.21,
+     "par": 48
+    },
+    {
+     "text": "Eine halbe Stunde bloß, und er hatte dieses heiße und unruhig zuckende Herz in der Hand.",
+     "start": 18.23,
+     "end": 23.58,
+     "par": 48
+    },
+    {
+     "text": "Es ist ja so unsäglich leicht, Kinder zu betrügen, diese Arglosen, um deren Liebe so selten geworben wird.",
+     "start": 24.08,
+     "end": 30.6,
+     "par": 48
+    },
+    {
+     "text": "Er brauchte sich selbst nur in die Vergangenheit zu vergessen, und so natürlich, so ungezwungen wurde ihm das kindliche Gespräch, daß auch der Bub ihn ganz als seinesgleichen empfand und nach wenigen Minuten jedes Distanzgefühl verlor.",
+     "start": 31.04,
+     "end": 45.3,
+     "par": 48
+    },
+    {
+     "text": "Er war nur selig von Glück, hier in diesem einsamen Ort plötzlich einen Freund gefunden zu haben, und welch einen Freund!",
+     "start": 46.22,
+     "end": 53.58,
+     "par": 48
+    },
+    {
+     "text": "Vergessen waren sie alle in Wien, die kleinen Jungen mit ihren dünnen Stimmen, ihrem unerfahrenen Geschwätz, wie weggeschwemmt waren ihre Bilder von dieser einen neuen Stunde!",
+     "start": 53.9,
+     "end": 64.26,
+     "par": 48
+    },
+    {
+     "text": "Seine ganze schwärmerische Leidenschaft gehörte jetzt diesem neuen, seinem großen Freunde, und sein Herz dehnte sich vor Stolz, als dieser ihn jetzt zum Abschied nochmals einlud, morgen vormittags wiederzukommen, und der neue Freund ihm nun zuwinkte von der Ferne, ganz wie ein Bruder.",
+     "start": 65.78,
+     "end": 82.71,
+     "par": 48
+    },
+    {
+     "text": "Diese Minute war vielleicht die schönste seines Lebens.",
+     "start": 83.51,
+     "end": 86.1,
+     "par": 48
+    },
+    {
+     "text": "Es ist so leicht, Kinder zu betrügen.",
+     "start": 86.87,
+     "end": 89.16,
+     "par": 48
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s02_05",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 2,
+   "sectionTitle": "Rasche Freundschaft",
+   "reader": "Julia Niedermaier",
+   "startInSection": 693.02,
+   "endInSection": 739.65,
+   "durationSec": 46.6,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s02_05.mp3",
+   "matchCoverage": 0.824,
+   "words": 119,
+   "avgSentenceWords": 23.8,
+   "rareShare": 0.319,
+   "sentences": [
+    {
+     "text": "-- Der Baron lächelte dem Davonstürmenden nach.",
+     "start": 0.0,
+     "end": 3.07,
+     "par": 48
+    },
+    {
+     "text": "Der Vermittler war nun gewonnen.",
+     "start": 3.45,
+     "end": 5.29,
+     "par": 48
+    },
+    {
+     "text": "Der Bub würde jetzt, das wußte er, seine Mutter mit Erzählungen bis zur Erschöpfung quälen, jedes einzelne Wort wiederholen -- und dabei erinnerte er sich mit Vergnügen, wie geschickt er einige Komplimente an ihre Adresse eingeflochten, wie er immer nur von Edgars »schöner Mama« gesprochen hatte.",
+     "start": 5.4,
+     "end": 22.75,
+     "par": 48
+    },
+    {
+     "text": "Es war ausgemachte Sache für ihn, daß der mitteilsame Knabe nicht früher ruhen würde, ehe er seine Mama und ihn zusammengeführt hätte.",
+     "start": 23.4,
+     "end": 31.93,
+     "par": 48
+    },
+    {
+     "text": "Er selbst brauchte nun keinen Finger zu rühren, um die Distanz zwischen sich und der schönen Unbekannten zu verringern, konnte nun ruhig träumen und die Landschaft überschauen, denn er wußte, ein paar heiße Kinderhände bauten ihm die Brücke zu ihrem Herzen.",
+     "start": 32.63,
+     "end": 46.63,
+     "par": 48
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s03_01",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 3,
+   "sectionTitle": "Terzett",
+   "reader": "Julia Niedermaier",
+   "startInSection": 9.3,
+   "endInSection": 62.76,
+   "durationSec": 53.5,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s03_01.mp3",
+   "matchCoverage": 0.825,
+   "words": 126,
+   "avgSentenceWords": 21.0,
+   "rareShare": 0.438,
+   "sentences": [
+    {
+     "text": "Der Plan war, wie sich eine Stunde später erwies, vortrefflich und bis in die letzten Einzelheiten gelungen.",
+     "start": 0.0,
+     "end": 6.64,
+     "par": 50
+    },
+    {
+     "text": "Als der junge Baron, mit Absicht etwas verspätet, den Speisesaal betrat, zuckte Edgar vom Sessel auf, grüßte eifrig mit einem beglückten Lächeln und winkte ihm zu.",
+     "start": 7.05,
+     "end": 18.13,
+     "par": 50
+    },
+    {
+     "text": "Gleichzeitig zupfte er seine Mutter am Ärmel, sprach hastig und erregt auf sie ein, mit auffälligen Gesten gegen den Baron hindeutend.",
+     "start": 19.41,
+     "end": 27.61,
+     "par": 50
+    },
+    {
+     "text": "Sie verwies ihm geniert und errötend sein allzu reges Benehmen, konnte es aber doch nicht vermeiden, einmal hinüberzusehen, um dem Buben seinen Willen zu tun, was der Baron sofort zum Anlaß einer respektvollen Verbeugung nahm.",
+     "start": 28.71,
+     "end": 42.4,
+     "par": 50
+    },
+    {
+     "text": "Die Bekanntschaft war gemacht.",
+     "start": 42.99,
+     "end": 44.8,
+     "par": 50
+    },
+    {
+     "text": "Sie mußte danken, beugte aber von nun ab das Gesicht tiefer über den Teller und vermied sorgfältig während des ganzen Diners nochmals hinüberzublicken.",
+     "start": 45.15,
+     "end": 53.46,
+     "par": 50
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s03_02",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 3,
+   "sectionTitle": "Terzett",
+   "reader": "Julia Niedermaier",
+   "startInSection": 64.92,
+   "endInSection": 150.55,
+   "durationSec": 85.6,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s03_02.mp3",
+   "matchCoverage": 0.836,
+   "words": 213,
+   "avgSentenceWords": 30.4,
+   "rareShare": 0.399,
+   "sentences": [
+    {
+     "text": "Anders Edgar, der unablässig hinguckte, einmal sogar versuchte hinüberzusprechen, eine Unstatthaftigkeit, die ihm sofort von seiner Mutter energisch verwiesen wurde.",
+     "start": 0.0,
+     "end": 9.94,
+     "par": 50
+    },
+    {
+     "text": "Nach Tisch wurde ihm bedeutet, daß er schlafen zu gehen habe, und ein emsiges Wispern begann zwischen ihm und seiner Mama, dessen Endresultat war, daß es seinen heißen Bitten verstattet wurde, zum andern Tisch hinüberzugehen und sich bei seinem Freund zu empfehlen.",
+     "start": 10.92,
+     "end": 25.09,
+     "par": 50
+    },
+    {
+     "text": "Der Baron sagte ihm ein paar herzliche Worte, die wieder die Augen des Kindes zum Flackern brachten, plauderte mit ihm ein paar Minuten.",
+     "start": 25.38,
+     "end": 32.89,
+     "par": 50
+    },
+    {
+     "text": "Plötzlich aber, mit einer geschickten Wendung, drehte er sich, aufstehend, zum andern Tisch hinüber, beglückwünschte die etwas verwirrte Nachbarin zu ihrem klugen, aufgeweckten Sohn, rühmte den Vormittag, den er so vortrefflich mit ihm verbracht hatte -- Edgar stand dabei, rot vor Freude und Stolz --, und erkundigte sich schließlich nach seiner Gesundheit so ausführlich und mit so viel Einzelfragen, daß die Mutter zur Antwort gezwungen war.",
+     "start": 33.75,
+     "end": 59.29,
+     "par": 50
+    },
+    {
+     "text": "Und so gerieten sie unaufhaltsam in ein längeres Gespräch, dem der Bub beglückt und mit einer Art Ehrfurcht lauschte.",
+     "start": 60.04,
+     "end": 66.82,
+     "par": 50
+    },
+    {
+     "text": "Der Baron stellte sich vor und glaubte zu bemerken, daß sein klingender Name auf die Eitle einen gewissen Eindruck machte.",
+     "start": 67.71,
+     "end": 74.77,
+     "par": 50
+    },
+    {
+     "text": "Jedenfalls war sie von außerordentlicher Zuvorkommenheit gegen ihn, wiewohl sie sich nichts vergab und sogar frühen Abschied nahm, des Buben halber, wie sie entschuldigend beifügte.",
+     "start": 75.15,
+     "end": 85.63,
+     "par": 50
+    }
+   ]
+  },
+  {
+   "id": "zweig_brennendes_geheimnis_s03_03",
+   "workId": "zweig_brennendes_geheimnis",
+   "sectionNo": 3,
+   "sectionTitle": "Terzett",
+   "reader": "Julia Niedermaier",
+   "startInSection": 245.7,
+   "endInSection": 329.74,
+   "durationSec": 84.0,
+   "audioFile": "clips/zweig_brennendes_geheimnis_s03_03.mp3",
+   "matchCoverage": 0.863,
+   "words": 219,
+   "avgSentenceWords": 27.4,
+   "rareShare": 0.276,
+   "sentences": [
+    {
+     "text": "Aber er war doch klug genug, um durch das Unerwartete und Eigenartige dieser neuen Freundschaft nicht bedrängt zu sein.",
+     "start": 0.0,
+     "end": 6.88,
+     "par": 53
+    },
+    {
+     "text": "Was ihn so sehr verwirrte, war das Gefühl seiner Unwertigkeit, seiner Nichtigkeit.",
+     "start": 7.2,
+     "end": 12.25,
+     "par": 53
+    },
+    {
+     "text": "»Passe ich denn zu ihm, ich, ein kleiner Bub, zwölf Jahre alt, der noch die Schule vor sich hat, der abends vor allen andern ins Bett geschickt wird?« quälte er sich ab.",
+     "start": 12.75,
+     "end": 22.75,
+     "par": 53
+    },
+    {
+     "text": "»Was kann ich ihm sein, was kann ich ihm bieten?«",
+     "start": 23.22,
+     "end": 26.23,
+     "par": 53
+    },
+    {
+     "text": "Gerade dieses qualvoll empfundene Unvermögen, irgendwie sein Gefühl zeigen zu können, machte ihn unglücklich.",
+     "start": 26.7,
+     "end": 33.22,
+     "par": 53
+    },
+    {
+     "text": "Sonst, wenn er einen Kameraden liebgewonnen hatte, war es sein Erstes, die paar kleinen Kostbarkeiten seines Pultes, Briefmarken und Steine, den kindischen Besitz der Kindheit, mit ihm zu teilen, aber all diese Dinge, die ihm gestern noch von hoher Bedeutung und seltenem Reiz waren, schienen ihm mit einem Male entwertet, läppisch und verächtlich.",
+     "start": 33.96,
+     "end": 54.55,
+     "par": 53
+    },
+    {
+     "text": "Denn wie konnte er derlei diesem neuen Freunde bieten, dem er nicht einmal wagen durfte, das Du zu erwidern; wo war ein Weg, eine Möglichkeit, seine Gefühle zu verraten?",
+     "start": 55.14,
+     "end": 64.93,
+     "par": 53
+    },
+    {
+     "text": "Immer mehr und mehr empfand er die Qual, klein zu sein, etwas Halbes, Unreifes, ein Kind von zwölf Jahren, und noch nie hatte er so stürmisch das Kindsein verflucht, so herzlich sich gesehnt, anders aufzuwachen, so wie er sich träumte: groß und stark, ein Mann, ein Erwachsener wie die andern.",
+     "start": 65.01,
+     "end": 84.04,
+     "par": 53
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s01_01",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 1,
+   "sectionTitle": "Titelseite und I. Vorlesung",
+   "reader": "Karlsson",
+   "startInSection": 77.34,
+   "endInSection": 123.04,
+   "durationSec": 45.7,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s01_01.mp3",
+   "matchCoverage": 0.99,
+   "words": 100,
+   "avgSentenceWords": 16.7,
+   "rareShare": 0.31,
+   "sentences": [
+    {
+     "text": "Meine Damen und Herren!",
+     "start": 0.0,
+     "end": 1.57,
+     "par": 36
+    },
+    {
+     "text": "Es ist mir ein neuartiges und verwirrendes Gefühl, als Vortragender vor Wißbegierigen der Neuen Welt zu stehen.",
+     "start": 1.62,
+     "end": 9.52,
+     "par": 36
+    },
+    {
+     "text": "Ich nehme an, daß ich diese Ehre nur der Verknüpfung meines Namens mit dem Thema der Psychoanalyse verdanke, und beabsichtige daher, Ihnen von Psychoanalyse zu sprechen.",
+     "start": 9.78,
+     "end": 21.31,
+     "par": 36
+    },
+    {
+     "text": "Ich will es versuchen, Ihnen in gedrängtester Kürze einen Überblick über die Geschichte der Entstehung und weiteren Fortbildung dieser neuen Untersuchungs- und Heilmethode zu geben.",
+     "start": 21.72,
+     "end": 33.7,
+     "par": 36
+    },
+    {
+     "text": "Wenn es ein Verdienst ist, die Psychoanalyse ins Leben gerufen zu haben, so ist es nicht mein Verdienst.",
+     "start": 34.26,
+     "end": 41.41,
+     "par": 37
+    },
+    {
+     "text": "Ich bin an den ersten Anfängen derselben nicht beteiligt gewesen.",
+     "start": 41.52,
+     "end": 45.7,
+     "par": 37
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s01_02",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 1,
+   "sectionTitle": "Titelseite und I. Vorlesung",
+   "reader": "Karlsson",
+   "startInSection": 529.38,
+   "endInSection": 613.46,
+   "durationSec": 84.1,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s01_02.mp3",
+   "matchCoverage": 0.978,
+   "words": 181,
+   "avgSentenceWords": 30.2,
+   "rareShare": 0.449,
+   "sentences": [
+    {
+     "text": "Die Hysterischen gehen also seiner Sympathie verlustig; er betrachtet sie wie Personen, welche die Gesetze seiner Wissenschaft übertreten, wie die Rechtgläubigen die Ketzer ansehen; er traut ihnen alles mögliche Böse zu, beschuldigt sie der Übertreibung und der absichtlichen Täuschung, Simulation; und er bestraft sie durch die Entziehung seines Interesses.",
+     "start": 0.0,
+     "end": 24.16,
+     "par": 45
+    },
+    {
+     "text": "Diesen Vorwurf hat nun Dr. Breuer bei seiner Patientin nicht verdient; er schenkte ihr Sympathie und Interesse, obwohl er ihr anfangs nicht zu helfen verstand.",
+     "start": 24.57,
+     "end": 35.68,
+     "par": 46
+    },
+    {
+     "text": "Wahrscheinlich erleichterte sie es ihm auch durch die vorzüglichen Geistes- und Charaktereigenschaften, für die er in der von ihm abgefaßten Krankengeschichte Zeugnis ablegt.",
+     "start": 36.12,
+     "end": 46.96,
+     "par": 46
+    },
+    {
+     "text": "Seine liebevolle Beobachtung fand auch bald den Weg, der die erste Hilfeleistung ermöglichte.",
+     "start": 47.1,
+     "end": 53.41,
+     "par": 46
+    },
+    {
+     "text": "Es war bemerkt worden, daß die Kranke in ihren Zuständen von Absenz, psychischer Alteration mit Verworrenheit, einige Worte vor sich hin zu murmeln pflegte, welche den Eindruck machten, als stammten sie aus einem Zusammenhange, der ihr Denken beschäftige.",
+     "start": 53.73,
+     "end": 70.3,
+     "par": 47
+    },
+    {
+     "text": "Der Arzt, der sich diese Worte berichten ließ, versetzte sie nun in eine Art von Hypnose und sagte ihr jedesmal diese Worte wieder vor, um sie zu veranlassen, daß sie an dieselben anknüpfe.",
+     "start": 70.74,
+     "end": 84.08,
+     "par": 47
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s01_03",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 1,
+   "sectionTitle": "Titelseite und I. Vorlesung",
+   "reader": "Karlsson",
+   "startInSection": 869.41,
+   "endInSection": 919.94,
+   "durationSec": 50.5,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s01_03.mp3",
+   "matchCoverage": 0.982,
+   "words": 109,
+   "avgSentenceWords": 27.2,
+   "rareShare": 0.37,
+   "sentences": [
+    {
+     "text": "Es war nicht immer ein einziges Erlebnis, welches das Symptom zurückließ, sondern meist waren zahlreiche, oft sehr viele ähnliche, wiederholte Traumen zu dieser Wirkung zusammengetreten.",
+     "start": 0.0,
+     "end": 12.34,
+     "par": 50
+    },
+    {
+     "text": "Diese ganze Kette von pathogenen Erinnerungen mußte dann in chronologischer Reihenfolge reproduziert werden, und zwar umgekehrt, die letzte zuerst und die erste zuletzt, und es war ganz unmöglich, zum ersten und oft wirksamsten Trauma mit Überspringung der später erfolgten vorzudringen.",
+     "start": 12.69,
+     "end": 33.01,
+     "par": 50
+    },
+    {
+     "text": "Sie werden nun gewiß noch andere Beispiele von Verursachung hysterischer Symptome als das der Wasserscheu durch den Ekel vor dem aus dem Glas trinkenden Hund von mir hören wollen.",
+     "start": 33.93,
+     "end": 44.86,
+     "par": 51
+    },
+    {
+     "text": "Ich muß mich aber, wenn ich mein Programm einhalten will, auf sehr wenige Proben beschränken.",
+     "start": 45.09,
+     "end": 50.53,
+     "par": 51
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s01_04",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 1,
+   "sectionTitle": "Titelseite und I. Vorlesung",
+   "reader": "Karlsson",
+   "startInSection": 1487.61,
+   "endInSection": 1573.45,
+   "durationSec": 85.8,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s01_04.mp3",
+   "matchCoverage": 0.928,
+   "words": 166,
+   "avgSentenceWords": 27.7,
+   "rareShare": 0.514,
+   "sentences": [
+    {
+     "text": "Anderseits konnte man die Erfahrung machen, daß das Erinnern der Szene beim Arzte wirkungslos blieb, wenn es aus irgend einem Grunde einmal ohne Affektentwicklung ablief.",
+     "start": 0.0,
+     "end": 11.8,
+     "par": 60
+    },
+    {
+     "text": "Die Schicksale dieser Affekte, die man sich als verschiebbare Größen vorstellen konnte, waren also das Maßgebende für die Erkrankung wie für die Wiederherstellung.",
+     "start": 12.27,
+     "end": 23.71,
+     "par": 60
+    },
+    {
+     "text": "Man sah sich zur Annahme gedrängt, daß die Erkrankung darum zu stande kam, weil den in den pathogenen Situationen entwickelten Affekten ein normaler Ausweg versperrt war, und daß das Wesen der Erkrankung darin bestand, daß nun diese »eingeklemmten« Affekte einer abnormen Verwendung unterlagen.",
+     "start": 24.15,
+     "end": 45.55,
+     "par": 60
+    },
+    {
+     "text": "Zum Teil blieben sie als dauernde Belastungen des Seelenlebens und Quellen beständiger Erregung für dasselbe bestehen; zum Teil erfuhren sie eine Umsetzung in ungewöhnliche körperliche Innervationen und Hemmungen, die sich als die körperlichen Symptome des Falles darstellten.",
+     "start": 46.29,
+     "end": 65.23,
+     "par": 60
+    },
+    {
+     "text": "Wir haben für diesen letzteren Vorgang den Namen der »hysterischen Konversion« geprägt.",
+     "start": 65.64,
+     "end": 71.83,
+     "par": 60
+    },
+    {
+     "text": "Ein gewisser Anteil unserer seelischen Erregung wird ohnedies normalerweise auf die Wege der körperlichen Innervation geleitet und ergibt das, was wir als »Ausdruck der Gemütsbewegungen« kennen.",
+     "start": 72.24,
+     "end": 85.84,
+     "par": 60
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s02_01",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 2,
+   "sectionTitle": "II. Vorlesung",
+   "reader": "Christina Lindgruen",
+   "startInSection": 27.78,
+   "endInSection": 100.24,
+   "durationSec": 72.5,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s02_01.mp3",
+   "matchCoverage": 0.873,
+   "words": 134,
+   "avgSentenceWords": 26.8,
+   "rareShare": 0.51,
+   "sentences": [
+    {
+     "text": "Meine Damen und Herren!",
+     "start": 0.0,
+     "end": 1.66,
+     "par": 64
+    },
+    {
+     "text": "Etwa gleichzeitig, während Breuer mit seiner Patientin die Talking cure übte, hatte Meister Charcot in Paris jene Untersuchungen über die Hysterischen der Salpêtrière begonnen, von denen ein neues Verständnis der Krankheit ausgehen sollte.",
+     "start": 2.4,
+     "end": 18.73,
+     "par": 64
+    },
+    {
+     "text": "Diese Resultate konnten damals in Wien noch nicht bekannt sein.",
+     "start": 19.41,
+     "end": 23.92,
+     "par": 64
+    },
+    {
+     "text": "Als aber etwa ein Dezennium später Breuer und ich die vorläufige Mitteilung über den psychischen Mechanismus hysterischer Phänomene veröffentlichten, welche an die kathartische Behandlung bei Breuers erster Patientin anknüpfte, da befanden wir uns ganz im Banne der Charcotschen Forschungen.",
+     "start": 24.48,
+     "end": 44.68,
+     "par": 64
+    },
+    {
+     "text": "Wir stellten die pathogenen Erlebnisse unserer Kranken als psychische Traumen jenen körperlichen Traumen gleich, deren Einfluß auf hysterische Lähmungen Charcot festgestellt hatte, und Breuers Aufstellung der hypnoiden Zustände ist selbst nichts anderes als ein Reflex der Tatsache, daß Charcot jene traumatischen Lähmungen in der Hypnose künstlich reproduziert hatte.",
+     "start": 45.39,
+     "end": 72.46,
+     "par": 64
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s02_02",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 2,
+   "sectionTitle": "II. Vorlesung",
+   "reader": "Christina Lindgruen",
+   "startInSection": 251.46,
+   "endInSection": 340.21,
+   "durationSec": 88.7,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s02_02.mp3",
+   "matchCoverage": 0.952,
+   "words": 187,
+   "avgSentenceWords": 26.7,
+   "rareShare": 0.378,
+   "sentences": [
+    {
+     "text": "Eine solche, für alles weitere entscheidende, Divergenz mußte sich notwendigerweise ergeben, da ich nicht wie Janet von Laboratoriumsversuchen, sondern von therapeutischen Bemühungen ausging.",
+     "start": 0.0,
+     "end": 13.6,
+     "par": 66
+    },
+    {
+     "text": "Mich trieb vor allem das praktische Bedürfnis.",
+     "start": 14.34,
+     "end": 17.35,
+     "par": 67
+    },
+    {
+     "text": "Die kathartische Behandlung, wie sie Breuer geübt hatte, setzte voraus, daß man den Kranken in tiefe Hypnose bringe, denn nur im hypnotischen Zustand fand er die Kenntnis jener pathogenen Zusammenhänge, die ihm in seinem Normalzustand abging.",
+     "start": 18.03,
+     "end": 34.81,
+     "par": 67
+    },
+    {
+     "text": "Nun war mir die Hypnose als ein launenhaftes und sozusagen mystisches Hilfsmittel bald unliebsam geworden; als ich aber die Erfahrung machte, daß es mir trotz aller Bemühungen nicht gelingen wollte, mehr als einen Bruchteil meiner Kranken in den hypnotischen Zustand zu versetzen, beschloß ich, die Hypnose aufzugeben und die kathartische Behandlung von ihr unabhängig zu machen.",
+     "start": 35.4,
+     "end": 60.22,
+     "par": 67
+    },
+    {
+     "text": "Weil ich den psychischen Zustand meiner meisten Patienten nicht nach meinem Belieben verändern konnte, richtete ich mich darauf ein, mit ihrem Normalzustand zu arbeiten.",
+     "start": 60.87,
+     "end": 70.66,
+     "par": 67
+    },
+    {
+     "text": "Das schien allerdings vorerst ein sinn- und aussichtsloses Unternehmen zu sein.",
+     "start": 71.28,
+     "end": 76.15,
+     "par": 67
+    },
+    {
+     "text": "Es war die Aufgabe gestellt, etwas vom Kranken zu erfahren, was man nicht wußte und was er selbst nicht wußte; wie konnte man hoffen, dies doch in Erfahrung zu bringen?",
+     "start": 77.1,
+     "end": 88.75,
+     "par": 67
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s02_03",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 2,
+   "sectionTitle": "II. Vorlesung",
+   "reader": "Christina Lindgruen",
+   "startInSection": 539.22,
+   "endInSection": 616.14,
+   "durationSec": 76.9,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s02_03.mp3",
+   "matchCoverage": 0.962,
+   "words": 156,
+   "avgSentenceWords": 31.2,
+   "rareShare": 0.448,
+   "sentences": [
+    {
+     "text": "Man konnte sich aber auch die Frage vorlegen, welches diese Kräfte und welche die Bedingungen der Verdrängung seien, in der wir nun den pathogenen Mechanismus der Hysterie erkennen.",
+     "start": 0.0,
+     "end": 11.2,
+     "par": 71
+    },
+    {
+     "text": "Eine vergleichende Untersuchung der pathogenen Situationen, die man durch die kathartische Behandlung kennen gelernt hatte, gestattete hierauf Antwort zu geben.",
+     "start": 12.24,
+     "end": 22.72,
+     "par": 71
+    },
+    {
+     "text": "Bei all diesen Erlebnissen hatte es sich darum gehandelt, daß eine Wunschregung aufgetaucht war, welche in scharfem Gegensatze zu den sonstigen Wünschen des Individuums stand, sich als unverträglich mit den ethischen und ästhetischen Ansprüchen der Persönlichkeit erwies.",
+     "start": 23.67,
+     "end": 41.77,
+     "par": 71
+    },
+    {
+     "text": "Es hatte einen kurzen Konflikt gegeben, und das Ende dieses inneren Kampfes war, daß die Vorstellung, welche als der Träger jenes unvereinbaren Wunsches vor dem Bewußtsein auftrat, der Verdrängung anheimfiel und mit den zu ihr gehörigen Erinnerungen aus dem Bewußtsein gedrängt und vergessen wurde.",
+     "start": 41.82,
+     "end": 61.66,
+     "par": 71
+    },
+    {
+     "text": "Die Unverträglichkeit der betreffenden Vorstellung mit dem Ich des Kranken war also das Motiv der Verdrängung; die ethischen und anderen Anforderungen des Individuums waren die verdrängenden Kräfte.",
+     "start": 62.66,
+     "end": 76.92,
+     "par": 71
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s02_04",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 2,
+   "sectionTitle": "II. Vorlesung",
+   "reader": "Christina Lindgruen",
+   "startInSection": 794.87,
+   "endInSection": 883.86,
+   "durationSec": 89.0,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s02_04.mp3",
+   "matchCoverage": 0.973,
+   "words": 186,
+   "avgSentenceWords": 26.6,
+   "rareShare": 0.437,
+   "sentences": [
+    {
+     "text": "Damit aber die Störung sich nicht wiederhole, wenn der Herausgeworfene versucht, wieder in den Saal einzudringen, rücken die Herren, welche meinen Willen zur Ausführung gebracht haben, ihre Stühle an die Türe an und etablieren sich so als »Widerstand« nach vollzogener Verdrängung.",
+     "start": 0.0,
+     "end": 17.56,
+     "par": 73
+    },
+    {
+     "text": "Wenn Sie nun noch die beiden Lokalitäten hier als das »Bewußte« und das »Unbewußte« aufs Psychische übertragen, so haben Sie eine ziemlich gute Nachbildung des Vorgangs der Verdrängung vor sich.",
+     "start": 18.54,
+     "end": 30.46,
+     "par": 73
+    },
+    {
+     "text": "Sie sehen nun, worin der Unterschied unserer Auffassung von der Janetschen gelegen ist.",
+     "start": 30.72,
+     "end": 36.58,
+     "par": 74
+    },
+    {
+     "text": "Wir leiten die psychische Spaltung nicht von einer angeborenen Unzulänglichkeit zur Synthese des seelischen Apparats ab, sondern erklären sie dynamisch durch den Konflikt widerstreitender Seelenkräfte, erkennen in ihr das Ergebnis eines aktiven Sträubens der beiden psychischen Gruppierungen gegeneinander.",
+     "start": 37.68,
+     "end": 57.79,
+     "par": 74
+    },
+    {
+     "text": "Aus unserer Auffassung erheben sich nun neue Fragestellungen in großer Anzahl.",
+     "start": 58.5,
+     "end": 64.36,
+     "par": 74
+    },
+    {
+     "text": "Die Situation des psychischen Konflikts ist ja eine überaus häufige, ein Bestreben des Ichs, sich peinlicher Erinnerung zu erwehren, wird ganz regelmäßig beobachtet, ohne daß es zum Ergebnis einer seelischen Spaltung führt.",
+     "start": 64.95,
+     "end": 78.43,
+     "par": 74
+    },
+    {
+     "text": "Man kann den Gedanken nicht abweisen, daß es noch anderer Bedingungen bedarf, wenn der Konflikt die Dissoziation zur Folge haben soll.",
+     "start": 79.5,
+     "end": 88.99,
+     "par": 74
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s03_01",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 3,
+   "sectionTitle": "III. Vorlesung",
+   "reader": "Hokuspokus",
+   "startInSection": 72.24,
+   "endInSection": 133.45,
+   "durationSec": 61.2,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s03_01.mp3",
+   "matchCoverage": 0.984,
+   "words": 122,
+   "avgSentenceWords": 20.3,
+   "rareShare": 0.329,
+   "sentences": [
+    {
+     "text": "Nun, das ist nicht allgemein richtig; ich habe es nur der Abkürzung halber so einfach dargestellt.",
+     "start": 0.0,
+     "end": 8.08,
+     "par": 80
+    },
+    {
+     "text": "In Wirklichkeit traf es nur die ersten Male zu, daß sich das richtige Vergessene durch einfaches Drängen von meiner Seite einstellte.",
+     "start": 8.46,
+     "end": 17.83,
+     "par": 80
+    },
+    {
+     "text": "Setzte man das Verfahren fort, so kamen jedesmal Einfälle, die nicht die richtigen sein konnten, weil sie nicht passend waren, und die die Kranken selbst als unrichtig verwarfen.",
+     "start": 18.69,
+     "end": 31.93,
+     "par": 80
+    },
+    {
+     "text": "Das Drängen brachte hier keine weitere Hilfe, und man konnte wieder bedauern, die Hypnose aufgegeben zu haben.",
+     "start": 32.64,
+     "end": 40.51,
+     "par": 80
+    },
+    {
+     "text": "In diesem Stadium der Ratlosigkeit klammerte ich mich an ein Vorurteil, dessen wissenschaftliche Berechtigung Jahre später durch meinen Freund C. G. Jung in Zürich und seine Schüler erwiesen wurde.",
+     "start": 41.28,
+     "end": 55.27,
+     "par": 81
+    },
+    {
+     "text": "Ich muß behaupten, es ist manchmal recht nützlich, Vorurteile zu haben.",
+     "start": 55.98,
+     "end": 61.21,
+     "par": 81
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s03_02",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 3,
+   "sectionTitle": "III. Vorlesung",
+   "reader": "Hokuspokus",
+   "startInSection": 477.87,
+   "endInSection": 564.97,
+   "durationSec": 87.1,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s03_02.mp3",
+   "matchCoverage": 0.961,
+   "words": 179,
+   "avgSentenceWords": 25.6,
+   "rareShare": 0.339,
+   "sentences": [
+    {
+     "text": "Meine Damen und Herren!",
+     "start": 0.0,
+     "end": 1.69,
+     "par": 85
+    },
+    {
+     "text": "Es ist recht zweckmäßig, eine Gruppe von zusammengehörigen, mit Affekt besetzten Vorstellungselementen nach dem Vorgang der Züricher Schule (Bleuler, Jung u. a.) als einen »Komplex« zu bezeichnen.",
+     "start": 1.89,
+     "end": 17.26,
+     "par": 85
+    },
+    {
+     "text": "Wir sehen also, wenn wir bei einem Kranken, von dem letzten, was er noch erinnert, ausgehen, um einen verdrängten Komplex zu suchen, so haben wir alle Aussicht, diesen zu erraten, wenn uns der Kranke eine genügende Anzahl seiner freien Einfälle zur Verfügung stellt.",
+     "start": 18.09,
+     "end": 36.61,
+     "par": 85
+    },
+    {
+     "text": "Wir lassen also den Kranken reden, was er will, und halten an der Voraussetzung fest, daß ihm nichts anderes einfallen kann, als was in indirekter Weise von dem gesuchten Komplex abhängt.",
+     "start": 37.35,
+     "end": 50.32,
+     "par": 85
+    },
+    {
+     "text": "Erscheint Ihnen dieser Weg, das Verdrängte aufzufinden, allzu umständlich, so kann ich Ihnen wenigstens die Versicherung geben, daß er der einzig gangbare ist.",
+     "start": 50.97,
+     "end": 62.41,
+     "par": 85
+    },
+    {
+     "text": "Wenn wir diese Technik ausüben, so werden wir noch durch die Tatsache gestört, daß der Kranke häufig inne hält, in Stockungen gerät und behauptet, er wisse nichts zu sagen, es falle ihm überhaupt nichts ein.",
+     "start": 63.99,
+     "end": 79.0,
+     "par": 86
+    },
+    {
+     "text": "Träfe dies zu und hätte der Kranke recht, so wäre unser Verfahren wiederum als unzulänglich erwiesen.",
+     "start": 79.44,
+     "end": 87.1,
+     "par": 86
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s03_03",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 3,
+   "sectionTitle": "III. Vorlesung",
+   "reader": "Hokuspokus",
+   "startInSection": 873.17,
+   "endInSection": 957.06,
+   "durationSec": 83.9,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s03_03.mp3",
+   "matchCoverage": 0.971,
+   "words": 171,
+   "avgSentenceWords": 24.4,
+   "rareShare": 0.394,
+   "sentences": [
+    {
+     "text": "Wir pflegen, wenn wir erwacht sind, die Träume so verächtlich zu behandeln, wie der Patient die Einfälle, die der Psychoanalytiker von ihm fordert.",
+     "start": 0.0,
+     "end": 10.06,
+     "par": 93
+    },
+    {
+     "text": "Wir weisen sie aber auch von uns ab, indem wir sie in der Regel rasch und vollständig vergessen.",
+     "start": 10.65,
+     "end": 17.02,
+     "par": 93
+    },
+    {
+     "text": "Unsere Geringschätzung gründet sich auf den fremdartigen Charakter selbst jener Träume, die nicht verworren und unsinnig sind, und auf die evidente Absurdität und Sinnlosigkeit anderer Träume; unsere Abweisung beruft sich auf die ungehemmt schamlosen und unmoralischen Strebungen, die in manchen Träumen offen zu Tage treten.",
+     "start": 17.76,
+     "end": 42.52,
+     "par": 93
+    },
+    {
+     "text": "Das Altertum hat diese Geringschätzung der Träume bekanntlich nicht geteilt.",
+     "start": 43.26,
+     "end": 48.1,
+     "par": 93
+    },
+    {
+     "text": "Die niederen Schichten unseres Volkes lassen sich in der Wertschätzung der Träume auch heute nicht irre machen; sie erwarten von ihnen wie die Alten die Enthüllung der Zukunft.",
+     "start": 48.51,
+     "end": 60.64,
+     "par": 93
+    },
+    {
+     "text": "Ich bekenne, daß ich kein Bedürfnis nach mystischen Annahmen zur Ausfüllung der Lücken unserer gegenwärtigen Erkenntnis habe, und darum habe ich auch nie etwas finden können, was eine prophetische Natur der Träume bestätigte.",
+     "start": 61.62,
+     "end": 76.66,
+     "par": 94
+    },
+    {
+     "text": "Es läßt sich viel andersartiges, was auch wunderbar genug ist, über die Träume sagen.",
+     "start": 77.52,
+     "end": 83.89,
+     "par": 94
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s03_04",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 3,
+   "sectionTitle": "III. Vorlesung",
+   "reader": "Hokuspokus",
+   "startInSection": 1285.76,
+   "endInSection": 1372.35,
+   "durationSec": 86.6,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s03_04.mp3",
+   "matchCoverage": 0.964,
+   "words": 169,
+   "avgSentenceWords": 33.8,
+   "rareShare": 0.42,
+   "sentences": [
+    {
+     "text": "Sie werden ferner bei der Analyse der Träume, am überzeugendsten Ihrer eigenen, mit Verwunderung die ungeahnt große Rolle entdecken, welche Eindrücke und Erlebnisse früher Jahre der Kindheit auf die Entwicklung des Menschen nehmen.",
+     "start": 0.0,
+     "end": 15.7,
+     "par": 99
+    },
+    {
+     "text": "Im Traumleben setzt das Kind im Menschen gleichsam seine Existenz mit Erhaltung all seiner Eigentümlichkeiten und Wunschregungen, auch der im späteren Leben unbrauchbar gewordenen, fort.",
+     "start": 16.05,
+     "end": 28.72,
+     "par": 99
+    },
+    {
+     "text": "Mit unabweislicher Macht drängt sich Ihnen auf, durch welche Entwicklungen, Verdrängungen, Sublimierungen und Reaktionsbildungen aus dem ganz anders beanlagten Kind der sogenannt normale Mensch, der Träger und zum Teil das Opfer der mühsam errungenen Kultur, hervorgeht.",
+     "start": 29.67,
+     "end": 50.41,
+     "par": 99
+    },
+    {
+     "text": "Auch darauf will ich sie aufmerksam machen, daß wir bei der Analyse der Träume gefunden haben, das Unbewußte bediene sich, insbesondere für die Darstellung sexueller Komplexe, einer gewissen Symbolik, die zum Teil individuell variabel, zum anderen Teil aber typisch festgelegt ist, und die sich mit der Symbolik zu decken scheint, die wir hinter unseren Mythen und Märchen vermuten.",
+     "start": 51.75,
+     "end": 78.55,
+     "par": 100
+    },
+    {
+     "text": "Es wäre nicht unmöglich, daß die letzteren Schöpfungen der Völker ihre Aufklärung vom Traume her empfangen könnten.",
+     "start": 79.08,
+     "end": 86.59,
+     "par": 100
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s04_01",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 4,
+   "sectionTitle": "IV. Vorlesung",
+   "reader": "Knubbel",
+   "startInSection": 24.12,
+   "endInSection": 98.65,
+   "durationSec": 74.5,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s04_01.mp3",
+   "matchCoverage": 0.952,
+   "words": 189,
+   "avgSentenceWords": 31.5,
+   "rareShare": 0.362,
+   "sentences": [
+    {
+     "text": "Meine Damen und Herren!",
+     "start": 0.0,
+     "end": 1.54,
+     "par": 109
+    },
+    {
+     "text": "Sie werden nun zu wissen verlangen, was wir mit Hilfe der beschriebenen technischen Mittel über die pathogenen Komplexe und verdrängten Wunschregungen der Neurotiker in Erfahrung gebracht haben.",
+     "start": 1.59,
+     "end": 11.35,
+     "par": 109
+    },
+    {
+     "text": "Nun vor allem eines: Die psychoanalytische Forschung führt mit wirklich überraschender Regelmäßigkeit die Leidenssymptome der Kranken auf Eindrücke aus ihrem Liebesleben zurück, zeigt uns, daß die pathogenen Wunschregungen von der Natur erotischer Triebkomponenten sind, und nötigt uns anzunehmen, daß Störungen der Erotik die größte Bedeutung unter den zur Erkrankung führenden Einflüssen zugesprochen werden muß, und dies zwar bei beiden Geschlechtern.",
+     "start": 11.73,
+     "end": 37.27,
+     "par": 110
+    },
+    {
+     "text": "Ich weiß, diese Behauptung wird mir nicht gerne geglaubt.",
+     "start": 37.29,
+     "end": 40.75,
+     "par": 111
+    },
+    {
+     "text": "Selbst solche Forscher, die meinen psychologischen Arbeiten bereitwillig folgen, sind geneigt zu meinen, daß ich den ätiologischen Anteil der sexuellen Momente überschätze, und wenden sich an mich mit der Frage, warum denn nicht auch andere seelische Erregungen zu den beschriebenen Phänomenen der Verdrängung und Ersatzbildung Anlaß geben sollen.",
+     "start": 40.68,
+     "end": 59.32,
+     "par": 111
+    },
+    {
+     "text": "Nun ich kann antworten: Ich weiß nicht, warum sie es nicht sollten, habe auch nichts dagegen, aber die Erfahrung zeigt, daß sie solche Bedeutung nicht haben, daß sie höchstens die Wirkung der sexuellen Momente unterstützen, nie aber die letzteren ersetzen können.",
+     "start": 59.91,
+     "end": 74.53,
+     "par": 111
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s04_02",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 4,
+   "sectionTitle": "IV. Vorlesung",
+   "reader": "Knubbel",
+   "startInSection": 294.84,
+   "endInSection": 340.99,
+   "durationSec": 46.1,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s04_02.mp3",
+   "matchCoverage": 0.897,
+   "words": 126,
+   "avgSentenceWords": 25.2,
+   "rareShare": 0.364,
+   "sentences": [
+    {
+     "text": "Nein, meine Herren, es ist gewiß nicht so, daß der Sexualtrieb zur Pubertätszeit in die Kinder fährt, wie im Evangelium der Teufel in die Säue.",
+     "start": 0.0,
+     "end": 7.42,
+     "par": 114
+    },
+    {
+     "text": "Das Kind hat seine sexuellen Triebe und Betätigungen von Anfang an, es bringt sie mit auf die Welt, und aus ihnen geht durch eine bedeutungsvolle, an Etappen reiche Entwicklung die sogenannte normale Sexualität des Erwachsenen hervor.",
+     "start": 7.83,
+     "end": 20.65,
+     "par": 114
+    },
+    {
+     "text": "Es ist nicht einmal schwer, die Äußerungen dieser kindlichen Sexualbetätigung zu beobachten; es gehört vielmehr eine gewisse Kunst dazu, sie zu übersehen oder wegzudeuten.",
+     "start": 21.18,
+     "end": 30.13,
+     "par": 114
+    },
+    {
+     "text": "Durch die Gunst des Schicksals bin ich in die Lage versetzt, einen Zeugen für meine Behauptungen aus Ihrer Mitte selbst anzurufen.",
+     "start": 31.11,
+     "end": 37.75,
+     "par": 115
+    },
+    {
+     "text": "Ich zeige Ihnen hier die Arbeit eines Dr. Sanford Bell, die 1902 im »American Journal of Psychology« abgedruckt worden ist.",
+     "start": 37.98,
+     "end": 46.15,
+     "par": 115
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s04_03",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 4,
+   "sectionTitle": "IV. Vorlesung",
+   "reader": "Knubbel",
+   "startInSection": 679.76,
+   "endInSection": 765.33,
+   "durationSec": 85.6,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s04_03.mp3",
+   "matchCoverage": 0.901,
+   "words": 192,
+   "avgSentenceWords": 32.0,
+   "rareShare": 0.562,
+   "sentences": [
+    {
+     "text": "Dies zerfahrene, reichhaltige, aber dissoziierte Sexualleben des Kindes, in welchem der einzelne Trieb unabhängig von jedem anderen dem Lusterwerbe nachgeht, erfährt nun eine Zusammenfassung und Organisation nach zwei Hauptrichtungen, so daß mit Abschluß der Pubertätszeit der definitive Sexualcharakter des Individuums meist fertig ausgebildet ist.",
+     "start": 0.0,
+     "end": 20.14,
+     "par": 123
+    },
+    {
+     "text": "Einerseits unterordnen sich die einzelnen Triebe der Oberherrschaft der Genitalzone, wodurch das ganze Sexualleben in den Dienst der Fortpflanzung tritt, und ihre Befriedigung nur noch als Vorbereitung und Begünstigung des eigentlichen Sexualaktes von Bedeutung bleibt.",
+     "start": 20.16,
+     "end": 34.93,
+     "par": 123
+    },
+    {
+     "text": "Anderseits drängt die Objektwahl den Autoerotismus zurück, so daß nun im Liebesleben alle Komponenten des Sexualtriebes an der geliebten Person befriedigt werden wollen.",
+     "start": 35.28,
+     "end": 44.86,
+     "par": 123
+    },
+    {
+     "text": "Aber nicht alle ursprünglichen Triebkomponenten werden zu einem Anteil an dieser endgültigen Feststellung des Sexuallebens zugelassen.",
+     "start": 45.12,
+     "end": 52.42,
+     "par": 123
+    },
+    {
+     "text": "Noch vor der Pubertätszeit sind unter dem Einfluß der Erziehung äußerst energische Verdrängungen gewisser Triebe durchgesetzt und seelische Mächte wie Scham, Ekel, Moral hergestellt worden, welche diese Verdrängungen wie Wächter unterhalten.",
+     "start": 53.46,
+     "end": 67.33,
+     "par": 123
+    },
+    {
+     "text": "Kommt dann im Pubertätsalter die Hochflut der sexuellen Bedürftigkeit, so findet sie an den genannten seelischen Reaktions- oder Widerstandsbildungen Dämme, welche ihr den Ablauf in die sogenannten normalen Wege vorschreiben und es ihr unmöglich machen, die der Verdrängung unterlegenen Triebe neu zu beleben.",
+     "start": 68.25,
+     "end": 85.57,
+     "par": 123
+    }
+   ]
+  },
+  {
+   "id": "freud_ueber_psychoanalyse_s04_04",
+   "workId": "freud_ueber_psychoanalyse",
+   "sectionNo": 4,
+   "sectionTitle": "IV. Vorlesung",
+   "reader": "Knubbel",
+   "startInSection": 927.41,
+   "endInSection": 1011.84,
+   "durationSec": 84.4,
+   "audioFile": "clips/freud_ueber_psychoanalyse_s04_04.mp3",
+   "matchCoverage": 0.903,
+   "words": 195,
+   "avgSentenceWords": 21.7,
+   "rareShare": 0.441,
+   "sentences": [
+    {
+     "text": "Sie opfern dabei das Verständnis der Perversionen, den Zusammenhang zwischen Perversion, Neurose und normalem Sexualleben, und setzen sich außer stande, die leicht zu beobachtenden Anfänge des somatischen und seelischen Liebeslebens der Kinder nach ihrer wahren Bedeutung zu erkennen.",
+     "start": 0.0,
+     "end": 17.05,
+     "par": 126
+    },
+    {
+     "text": "Wie immer Sie aber über den Wortgebrauch entscheiden wollen, halten Sie daran fest, daß der Psychoanalytiker die Sexualität in jenem vollen Sinne erfaßt, zu dem man durch die Würdigung der infantilen Sexualität geleitet wird.",
+     "start": 17.07,
+     "end": 29.65,
+     "par": 126
+    },
+    {
+     "text": "Kehren wir nun nochmals zur Sexualentwicklung des Kindes zurück.",
+     "start": 30.72,
+     "end": 34.54,
+     "par": 127
+    },
+    {
+     "text": "Wir haben hier manches nachzuholen, weil wir unsere Aufmerksamkeit mehr den somatischen als den seelischen Äußerungen des Sexuallebens geschenkt haben.",
+     "start": 34.86,
+     "end": 42.73,
+     "par": 127
+    },
+    {
+     "text": "Die primitive Objektwahl des Kindes, die sich von seiner Hilfsbedürftigkeit ableitet, fordert unser weiteres Interesse heraus.",
+     "start": 43.41,
+     "end": 50.5,
+     "par": 127
+    },
+    {
+     "text": "Sie wendet sich zunächst allen Pflegepersonen zu, die aber bald hinter den Eltern zurücktreten.",
+     "start": 50.49,
+     "end": 55.3,
+     "par": 127
+    },
+    {
+     "text": "Die Beziehung der Kinder zu ihren Eltern ist, wie direkte Beobachtung des Kindes und spätere analytische Erforschung des Erwachsenen übereinstimmend dartun, keineswegs frei von Elementen sexueller Miterregung.",
+     "start": 56.85,
+     "end": 68.23,
+     "par": 127
+    },
+    {
+     "text": "Das Kind nimmt beide Elternteile und einen Teil besonders zum Objekt seiner erotischen Wünsche.",
+     "start": 68.97,
+     "end": 74.14,
+     "par": 127
+    },
+    {
+     "text": "Gewöhnlich folgt es dabei selbst einer Anregung der Eltern, deren Zärtlichkeit die deutlichsten Charaktere einer, wenn auch in ihren Zielen gehemmten, Sexualbetätigung hat.",
+     "start": 74.88,
+     "end": 84.43,
+     "par": 127
+    }
+   ]
+  },
+  {
+   "id": "kant_ewiger_frieden_s01_01",
+   "workId": "kant_ewiger_frieden",
+   "sectionNo": 1,
+   "sectionTitle": "Erster Abschnitt, Präliminarartikel",
+   "reader": "Christian Al-Kadi",
+   "startInSection": 571.71,
+   "endInSection": 634.18,
+   "durationSec": 62.5,
+   "audioFile": "clips/kant_ewiger_frieden_s01_01.mp3",
+   "matchCoverage": 0.938,
+   "words": 130,
+   "avgSentenceWords": 26.0,
+   "rareShare": 0.413,
+   "sentences": [
+    {
+     "text": "5. »Kein Staat soll sich in die Verfassung und Regierung eines andern Staats gewaltthätig einmischen.«",
+     "start": 0.0,
+     "end": 6.94,
+     "par": 21
+    },
+    {
+     "text": "Denn was kann ihn dazu berechtigen?",
+     "start": 8.19,
+     "end": 10.45,
+     "par": 22
+    },
+    {
+     "text": "Etwa das Skandal, was er den Unterthanen eines andern Staats giebt?",
+     "start": 10.92,
+     "end": 15.73,
+     "par": 22
+    },
+    {
+     "text": "Es kann dieser vielmehr, durch das Beyspiel der großen Uebel, die sich ein Volk durch seine Gesetzlosigkeit zugezogen hat, zur Warnung dienen; und überhaupt ist das böse Beyspiel, was eine freye Person der andern giebt, (als scandalum acceptum) keine Läsion derselben.",
+     "start": 16.62,
+     "end": 35.89,
+     "par": 22
+    },
+    {
+     "text": "-- Dahin würde zwar nicht zu ziehen seyn, wenn ein Staat sich durch innere Veruneinigung in zwey Theile spaltete, deren jeder für sich einen besondern Staat vorstellt, der auf das Ganze Anspruch macht; wo einem derselben Beystand zu leisten einem äußern Staat nicht für Einmischung in die Verfassung des andern (denn es ist alsdann Anarchie) angerechnet werden könnte.",
+     "start": 37.17,
+     "end": 62.47,
+     "par": 22
+    }
+   ]
+  },
+  {
+   "id": "kant_ewiger_frieden_s02_01",
+   "workId": "kant_ewiger_frieden",
+   "sectionNo": 2,
+   "sectionTitle": "Zweyter Abschnitt, Definitivartikel",
+   "reader": "Christian Al-Kadi",
+   "startInSection": 473.1,
+   "endInSection": 541.72,
+   "durationSec": 68.6,
+   "audioFile": "clips/kant_ewiger_frieden_s02_01.mp3",
+   "matchCoverage": 0.917,
+   "words": 132,
+   "avgSentenceWords": 33.0,
+   "rareShare": 0.36,
+   "sentences": [
+    {
+     "text": "Aus diesem Grunde ist es in der Aristokratie schon schwerer, als in der Monarchie, in der Demokratie aber unmöglich anders, als durch gewaltsame Revolution zu dieser einzigen vollkommen rechtlichen Verfassung zu gelangen.",
+     "start": 0.0,
+     "end": 15.88,
+     "par": 45
+    },
+    {
+     "text": "Es ist aber an der Regierungsart[6] dem Volk ohne alle Vergleichung mehr gelegen, als an der Staatsform (wiewohl auch auf dieser ihre mehrere oder mindere Angemessenheit zu jenem Zwecke sehr viel ankommt).",
+     "start": 17.4,
+     "end": 32.38,
+     "par": 45
+    },
+    {
+     "text": "Zu jener aber, wenn sie dem Rechtsbegriffe gemäß seyn soll, gehört das repräsentative System, in welchem allein eine republikanische Regierungsart möglich, ohne welches sie (die Verfassung mag seyn welche sie wolle) despotisch und gewaltthätig ist.",
+     "start": 33.33,
+     "end": 52.03,
+     "par": 45
+    },
+    {
+     "text": "-- Keine der alten so genannten Republiken hat dieses gekannt, und sie mußten sich darüber auch schlechterdings in den Despotism auflösen, der unter der Obergewalt eines Einzigen noch der erträglichste unter allen ist.",
+     "start": 53.52,
+     "end": 68.62,
+     "par": 45
+    }
+   ]
+  },
+  {
+   "id": "kant_ewiger_frieden_s02_02",
+   "workId": "kant_ewiger_frieden",
+   "sectionNo": 2,
+   "sectionTitle": "Zweyter Abschnitt, Definitivartikel",
+   "reader": "Christian Al-Kadi",
+   "startInSection": 1360.36,
+   "endInSection": 1414.22,
+   "durationSec": 53.9,
+   "audioFile": "clips/kant_ewiger_frieden_s02_02.mp3",
+   "matchCoverage": 0.874,
+   "words": 95,
+   "avgSentenceWords": 31.7,
+   "rareShare": 0.45,
+   "sentences": [
+    {
+     "text": "-- Auf diese Art können entfernte Welttheile mit einander friedlich in Verhältnisse kommen, die zuletzt öffentlich gesetzlich werden, und so das menschliche Geschlecht endlich einer weltbürgerlichen Verfassung immer näher bringen können.",
+     "start": 0.0,
+     "end": 15.94,
+     "par": 59
+    },
+    {
+     "text": "Vergleicht man hiemit das =inhospitale= Betragen der gesitteten, vornehmlich handeltreibenden Staaten unseres Welttheils, so geht die Ungerechtigkeit, die sie in dem =Besuche= fremder Länder und Völker (welches ihnen mit dem =Erobern= derselben für einerley gilt) beweisen, bis zum Erschrecken weit.",
+     "start": 17.43,
+     "end": 38.2,
+     "par": 60
+    },
+    {
+     "text": "Amerika, die Negerländer, die Gewürzinseln, das Kap &c. waren, bey ihrer Entdeckung, für sie Länder, die keinem angehörten; denn die Einwohner rechneten sie für nichts.",
+     "start": 39.36,
+     "end": 53.86,
+     "par": 60
+    }
+   ]
+  }
+ ]
+}

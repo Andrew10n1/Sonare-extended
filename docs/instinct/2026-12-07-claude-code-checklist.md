@@ -1,0 +1,241 @@
+# Running checklist — Claude Code takeover (7 Dec 2026)
+
+Legend: DONE = merged to main with gate evidence · VERIFIED = compiled and tested in CI on the exact commit,
+not yet merged · WRITTEN = code exists, not yet compiled/verified · TODO.
+
+Rollback note: the authoring sandbox cannot push tags (git "remote end hung up", refs API 403). Owner decision
+(7 Dec): use branches per milestone, `rollback/pre-<name>`, at the pre-merge main SHA. Pre-merge SHAs: `b76115b4` (M0),
+`789387f1` (M1), `8b0de0d1` (merge 2), `9493d32e` (merge 3), `15bee989` (merge 4), `fea98dd1` (merge 6, branch
+`rollback/pre-merge6` to be created at merge time).
+
+## Status 8 Dec 2026 — merge 6 candidate (not yet merged)
+Branch `claude/brave-albattani-hqmrnd`, gated SHA `5945daae`. Contents: design system (tokens, editorial primitives,
+SkillDot), Heute/Fortschritt/Welcome/Studio/Bibliothek/Entdecken redesign, audio transport + Hörbuch player +
+Nachsprechen result UI + flashcard grades + reader typography, adaptive placement (CAT, 176 items), local profile +
+one-file backup, Hören üben pool 39 passages / 364 questions (labelled modellgeschätzt), Podcasts (22 catalogue entries),
+Jan Brandner persona, orphan photo removal (lint).
+Gate evidence so far: compile #427 green on `5945daae`; earlier head `6e71fa75`: CI #2729 all unit shards, script checks,
+R8 gate green; lint app 26 errors / 71 warnings (3 over baseline: orphaned `photo_disc_*` jpgs — removed in `5945daae`),
+audio-app 7 / 6; RC smoke #65 green. Still needed on `5945daae`: Android CI full dispatch (lint at <=68 app
+warnings, errors only StreamingAsrService.kt:432), RC smoke #66 verdict. Then: `rollback/pre-merge6`, fast-forward by exact SHA.
+
+## M0 — handover on main
+- DONE: exams hidden, 4-tab dock, FSRS slices, rc_walk fix. RC smoke PASS 36 checks; lint at exact baseline.
+
+## M1 — real listening
+- DONE: Hörbuch (LibriVox voices + Gutenberg text, ASR-aligned sentence times, labelled "nicht von Menschen angehört"):
+  Zweig 12 clips, Freud 16, Kant 3. Library/player, Diktat on real sentences, Studio + Fortschritt tile.
+- DONE: Originaltexte — 9 non-Wikipedia reading texts with source + licence, tap-a-word, genre filter.
+- WRITTEN (branch, ungated): Originaltexte reading comfort (text size, "gelesen" state; cleared with all learner data,
+  kept out of backup).
+- Open, owner decisions: ASR transcripts for podcasts without published text (Forschergeist, Logbuch; Uni Innsbruck dropped 8 Dec),
+  share-alike sources, Bundestag Mediathek terms (reports podcast-sources.md / reading-sources.md).
+- TODO: link/embed cards for Tier-2 sources. Hören üben (Spoken-Wikipedia audio, model-drafted questions labelled
+  "modellgeschätzt"): owner approved on 7 Dec on condition that the label stays. Revised and extended to 364 questions over
+  39 passages, per-question label + "Frage melden" (see 2026-12-07-hoeren-uebung-questions-review.md). Unverified until CI + emulator.
+
+## M2 — real speaking
+- DONE: Hörbuch-Nachsprechen (real voice model, recording, ShadowingSessionEngine, "modellgeschätzt" acoustic note),
+  result into the FSRS log; Nachsprechen is its own Studio tile.
+
+## M3 — FSRS
+- DONE: learner-visible status + rollback in Profil, pronunciation reviews logged, store lock + atomic writes,
+  "Alle Lerndaten löschen" removes fsrs/diagnostics/prefs.
+- TODO: visual acceptance of the Profil FSRS group; investigate `FsrsPersonalizerTest.mismatchedLearnerImprovesAtFullStage`
+  (passes in CI).
+
+## M4 — bug sweep / gap audit (report: audit-m4.md)
+- DONE: fake "record" button replaced, placement retake keeps history, backup rules, essay survives recreation,
+  "modellgeschätzt" on writing feedback and Hören üben, writing evaluator sees the full task, Hören free response wired,
+  exam routes guarded, placement option shuffle, back handling in Hörbuch/Originaltexte, offline article state,
+  placement copy, Story player labelled "Synthetische Stimme (KI)", Whisper download without fixed deadline.
+- DONE: paywall and billing removed completely (private distribution); no exam is sold or gated.
+- TODO / owner decisions: exam-formatted practice policy, placement CAT / score range, backup export/import,
+  resumable (range) Whisper download.
+
+## M5 — design and language polish
+- DONE: accessibility pass (sheet back/scrim/pane titles, selectable chips, progress semantics, labelled flashcard
+  actions), Schreibaufgaben/Nachsprechen/Placement/Session back-confirm flows, Studio tiles (Nachsprechen, merged
+  Vokabelkarten), typography system (real Inter Regular, serif normal weight, hyphenation, kicker tracking),
+  violet-family skill accents, German copy pass 1 (spec refs, typos, English leftovers, du-form, plain-German
+  reasons), honest labels ("KI-entworfen (modellgeschätzt)").
+- VERIFIED on branch: Heute cover streak/minutes row (gold = semantic highlight only).
+- Visual verification: `visual-preview.yml` renders Robolectric shots into `docs/preview/` (not a gate).
+- TODO: tokens file + doc (A1), shared loading/empty/error states (A3), audio transport (A7), feedback haptics (A8),
+  Heute rebuild, Studio equal tiles, shadowing UX, flashcard 4-grade buttons + summary, large-font/tablet QA,
+  onboarding goal card; German copy pass 2 (terminology, plurals, generic errors, curriculum data Sie→du).
+
+Exams stay hidden (`ExamFeature.enabled = false`). No exam content is built.
+
+## 8 Dec 2026 — after merge 6 (main = 5945daae, rollback/pre-merge6 = fea98dd1)
+- Gate evidence for merge 6: RC smoke #66 green on 5945daae; CI #2731 (b3810ab5, docs-only on top) unit shards,
+  script checks and R8 green; lint (attempt 3, after Maven 429 reruns) app 68 warnings / 26 errors, audio-app 6/7,
+  only StreamingAsrService.kt:432 as a file-level error.
+- Branch `work/batch1-studio-tidy`: (1) Studio odd last tile spans full width; (2) Vokabelkarten "Leicht" real
+  fourth grade (owner-decisions #10); (3) Whisper model download resumable with HTTP Range (kept partial, 206
+  append, 200/416 restart, 4 retries). Not device-tested: a dropped-connection resume needs a phone.
+- FSRS test investigation: `FsrsPersonalizerTest.mismatchedLearnerImprovesAtFullStage` is seeded (`Random(7)`),
+  the personalizer has no randomness or clock, so the test is deterministic. A pass in CI is a real pass. No change.
+- Podcast sources: see owner-decisions #11 (blocked network; stays link-only).
+- Not faked: empirical calibration of the 176 placement items needs real learner responses (none exist), so the
+  bands stay priors labelled "Schätzung". WebM/Ogg playback on API 24 needs a device or emulator run.
+
+### Decisions and deferrals, 8 Dec 2026 (Claude, on owner delegation; nothing here is marked done that was not run)
+- German copy pass 2, DONE in code: Session -> Sitzung and Drill -> Uebung in 25 user-visible lines, English kicker
+  "SESSION DEBRIEF" -> "RUECKBLICK"; rc_walk.py / session_walk.py accept both spellings. Retry labels were already
+  consistent ("Erneut versuchen/bewerten/laden", context-specific), so unchanged.
+- Sie -> du in curriculum data: NOT converted. About 700 hits in c1_year_*, c1_assessment_bank, c1_field_*: exam-style
+  task instructions ("Schreiben Sie ...") and formal-register roleplay lines, which are legitimate C1 content; a blind
+  rewrite would damage the formal-register practice. Needs a per-file human decision, not a script.
+- DiagnosticDecisionNarrative jargon: the class named in the handover does not exist in the repository (progression
+  report strings are in ProgressionReportEngine and contain none of the technical terms searched for). Nothing changed.
+- SpeakHomeScreen "Kuratiertes Training, kein KI-Inhalt." is already an honest label; left as is.
+- Lint: removed 7 ContentDescription (decorative widget ribbon) and 3 UseKtx warnings. The other app warnings are
+  dependency-version and unused-launcher-resource entries; deleting resources is irreversible-adjacent and version
+  bumps can break the build, so they stay at the baseline.
+- Placement: the Lesen proto is Goethe Teil-4 style matching (exam format; exams are dropped) and the Hoeren proto
+  is audio dictation that cannot be verified without a device. Not wired. A response log for later calibration was
+  not added: a single private user will never produce the few hundred runs a Rasch/2PL fit needs, so the bands stay
+  priors labelled "Schaetzung".
+- Design: SkillDot adoption on remaining screens, true drop cap, B6 photo/perf and B7 tablet/large-font QA are
+  open; they need a visual review pass (visual-preview.yml renders PNGs to docs/preview/), not a blind edit.
+- Podcast ASR for Forschergeist/LNP and the link cards already exist in the app (PodcastsScreen). The five
+  unverified sources stay link-only (owner-decisions #11).
+
+## 8 Dec 2026, evening: merges 8 and 9, content expansion status
+
+Merged (gated on the exact SHA, rollback branches pushed):
+- merge 8 `d7be25ed` (batch 2b copy), rollback `rollback/pre-merge8`.
+- merge 9 `b67012ed`: Entdecken tab scroll, 25 verified Commons videos with in-app playback (`videoUrl`), 131-feed podcast library
+  with skill/interest based fetch selection, licence chips removed (owner decision 14). CI green except expected lint baseline
+  (26/58 and 7/6, entries identical to d7be25ed), RC smoke PASS 48 checks, screenshots red only on "Compare baselines".
+  Rollback `rollback/pre-merge9` = d7be25ed.
+
+Known defect shipped in merge 9, fixed on `work/library-hosts` (not merged): the 127 library feeds in `c1_content_sources.json` had
+`allowedHosts` built from the feed host and one enclosure host only. The app drops items whose `<link>` host is not listed, so most
+library items would not have shown in Entdecken. `scripts/fix_feed_hosts.py` recomputes hosts from live redirects and item links and
+removes feeds without item links (9 feeds stay in `PodcastFeedLibrary` only). Also on that branch: `TextLevelEstimator` (pure, tested,
+not wired). Next gate: CI + lint + RC smoke + screenshots on the exact tip, then merge 10.
+
+Not done, in this order (one slice per merge; nothing below is emulator-verified):
+1. Video feeds with direct MP4 (DW Video-Thema, SWR Aktuell, Panorama, extra 3; hosts tvdownloaddw-a.akamaihd.net,
+   ndr-progressive.ard-mcdn.de, swr-dl.ard-mcdn.de, wdrmedien-a.akamaihd.net). Discovery ignores `<enclosure>` for video items, so the
+   resource needs a direct-media field and `VideoSourcePolicy` needs the CDN hosts.
+2. Level estimate wired into Entdecken cards and `selectFeedsToFetch`.
+3. Transcripts: scan feeds for `<podcast:transcript>`; offer on-device Whisper for the rest.
+4. Comprehension questions from transcripts ("modellgeschätzt", wrong answers into `ErrorJournalEngine`); check how the existing AI
+   feedback calls the model and that it stays free.
+5. Rule-generated cloze/vocabulary tasks from live article text.
+6. Speaking retell after a listening beat (existing ASR + feedback).
+7. Playback probe on the emulator: one Commons WebM, one feed MP4.
+Daily-session wiring: reuse `VisualMediaBeat`/`VisualSessionBeat`; a new `DailyBeatType` breaks `SessionInterruptionTest` and the
+`rc_walk.py`/`session_walk.py` strings, so avoid one.
+
+## 8 Dec 2026, late: exercises verified on the emulator, level estimate wired, video feeds
+
+Branch `claude/stoic-archimedes-vfgym2` (on top of main `04bfc12`):
+- `e7665522` Originaltexte: the rule-made gap exercises (`ArticleExercisesSection`, same composable as under web articles)
+  now run under every bundled text; `TextLevelEstimator` is shown as "Niveau (Schätzung): …" in the Originaltexte reader and
+  the article reader. `rc_walk.py` opens a text, checks the level label, starts the exercises, answers one and requires the
+  ✓ solution mark and "Weiter"/"Fertig". All 9 bundled texts produce exercises (checked offline with a port of the extractor).
+- Podcasts screen "Sendungen im Bild": 8 live video feeds (tagesschau in 100 Sekunden, tagesschau 20 Uhr, tagesthemen, heute journal, SWR Aktuell BW, Panorama, Terra X Lesch & Co, DW Video-Thema; first three listed in detail:
+  tagesthemen; MP4 on tagesschau-progressive.ard-mcdn.de, already permitted by `VideoSourcePolicy`), episode list fetched at
+  open time, tap plays in `VideoLearningPlayer`. `PodcastRssClient` keeps a video enclosure as `videoUrl` only for feeds marked
+  `video`; audio feeds unchanged. `rc_walk.py` playback probe: plays one feed MP4 and one Commons WebM and requires the clock
+  to move off 0:00. Added CDN hosts tvdownloaddw-a.akamaihd.net and podfileszdf-a.akamaihd.net to VideoSourcePolicy (exact hosts).
+- Transcript scan (8 Dec): 8 of 143 audio feeds publish `<podcast:transcript>` (VTT, some JSON): Lage der Nation, LNP,
+  bpb APuZ, China und wir, Moove, Nico Lange, Schlusskonferenz, Flurfunk Geschichte. The RSS parser already reads them.
+
+Still open: comprehension questions from transcripts (needs the free model path + "modellgeschätzt" label), speaking retell
+after a listening beat, on-device Whisper for feeds without transcripts, level estimate on Entdecken cards (feed summaries
+are under the 40-word minimum, so this needs the fetched article text).
+
+### Merge 11 (8 Dec 2026) and what follows
+- merge 11 = `e7665522` (Originaltexte exercises + level estimate). Gate: CI #48076924846 unit shards, script checks, R8 green;
+  lint app 26/58, audio-app 7/6 (baseline); RC smoke #48076931244 PASS, 52 checks: the walk answered an exercise online and
+  offline ("Übung 1 von 5", gap sentence, option tapped, ✓ + Weiter). Rollback `rollback/pre-merge11` = `04bfc125`.
+  (`rollback/pre-merge10` = `b67012ed`; it was moved by mistake for a minute and restored.)
+- On the branch, not merged yet: `70a4b01` video feeds + playback probe (gate running), `HoerbuchRetellScreen`
+  (Nacherzählen: rule-based key-word count, no AI, no grade), rule-made exercises under a publisher podcast transcript
+  (`PodcastPlayerCard.transcriptExtras`; never under a local KI transcript).
+
+### Level calibration (8 Dec 2026, branch `claude/level-calibration`) - UNVERIFIED, written not compiled
+- `LevelCalibration` (domain-engine) + `LevelCalibrationStore` (prefs file `sonare_level_calibration`, excluded from backup): per-band counters from the article gap exercises only (Fehler-Journal and vocabulary are not read). Hint "für dich: eher leicht / passend / eher schwer" on Entdecken cards only after 15 answered exercises; "Niveau (Schätzung)" always stays.
+- Unverified: compile of all touched files; `LevelCalibrationTest`, `ExploreFitSortTest`; chip `explore_sort_fit` ("Für mich passend") layout next to Filter on a 390dp screen; sort effect on device; counters written under Entdecken-opened and Lesetexte readers; rc_walk strings untouched but the walk has not been run.
+- Not done: podcasts list sort (no cached text there, so no band); hint in the reader header.
+## 8 Dec 2026: real media in the daily session (branch `claude/session-real-media-wire`), UNVERIFIED list
+
+What was built (read from source, nothing compiled or run): the video route of `docs/instinct/2026-12-08-session-real-media-design.md`
+(branch `claude/session-real-media`). On listening-focus days (Tue, Sat; `WeeklyRhythm`) the existing "Authentisches Hören" beat can carry a
+collapsed "Originalvideo" card: a direct publisher MP4 from `VideoFeedLibrary`, kept only if `VideoSourcePolicy.isPermittedDirectMedia`.
+No new `DailyBeatType`, beat id, title or count changes; `DailySessionBeat.realVideo` is nullable (default null). Pool: `LiveVideoPool`
+(domain-engine), filled by `MainViewModel.warmLiveVideoPool()` (one video feed per day via `PodcastRssClient.fetchFeed`, 6 h disk cache);
+offline or on any error the pool stays empty and the session is exactly as before. Not done: Hörbuch and Originaltexte in the session
+(still blocked on the owner's probe-type decision in the design note, section C); they stay in Studio.
+
+Unverified, with what would verify each:
+1. Compiles: `./gradlew :app:compilePersonalDebugKotlin`. Risks: `RealVideoAttachment` import in `LiveVideoPool` (same module, other package),
+   `DsGhostAction` resolving to the ui-components one in `VisualSessionBeat.kt`, `PodcastRssClient.fetchFeed(getApplication(), feed)` types.
+2. Unit: `:app:testPersonalDebugUnitTest --tests 'com.example.data.resource.LiveVideoPoolTest' --tests 'com.example.ui.screens.RealVideoAttachmentCardTest'`.
+   No optimizer-level test was written (fixtures too heavy to write blind): that `buildOptimalStint(realVideo = X)` stamps X on the listening beat
+   and nothing else is unproven. Existing session tests should be unchanged because `realVideo` defaults to null; confirm
+   `SessionJourneyAuditTest`, `SevenPhaseJourneyTest`, `SourceConnectedSessionIntegrationTest`, `AuthenticContentSessionLoopTest`.
+3. Emulator, online, on a Tuesday/Saturday (or clock set): Heute > session reaches "Authentisches Hören", card "Originalvideo einblenden" shows with
+   "Quelle: ...", tap plays in `VideoLearningPlayer`, "Weiter zum nächsten Schritt" still works afterwards.
+4. Emulator, wifi off after a cold start with no feed cache: no card, beat unchanged, session completes.
+5. `rc_walk.py`: only a NOTE was added ("Originalvideo offered"); the walk never taps it, so Weiter/Prüfung starten flows are untouched.
+   Whether the first-launch race matters (session built before the warm-up finishes, so day-one has no video) is unobserved.
+6. Whether the video counts as listening evidence: it does not (no comprehension check); the audio mission's probes are unchanged.
+7. Wikimedia/Commons catalogue videos and ZDF embed pages are not in this pool (direct feed MP4s only).
+
+## 8 Dec 2026: Text des Tages + exercise feedback (branch `claude/daily-intake-feedback`), UNVERIFIED list
+
+What was built (written, nothing compiled or run): (a) `LiveTextPool` (domain-engine) holds real texts from LOCAL data only: the newest 60
+cached Entdecken articles (`cached_article_bodies`) and the bundled Originaltexte, filled by `MainViewModel.warmLiveTextPool()`; if the learner is
+calibrated (`LevelCalibration.comfortBand`) the nearest estimator bands come first, otherwise any text. `DiagnosticController` passes
+`LiveTextPool.attachmentFor(todayEpochDay)` to `buildOptimalStint(realText = ...)`, which stamps it on ONE existing beat (reading beat, else first
+media beat, else first beat; `StintSequenceOptimizer.chooseTextBeatIndex`). No new `DailyBeatType`, no beat added or reordered; `DailySessionBeat.realText`
+is nullable. `VisualSessionBeat` renders a collapsed "TEXT DES TAGES" card (`session_real_text*`, title + "Quelle: ..." + "Niveau (Schätzung)"); a tap
+opens 3 gap exercises. Empty pool / no ranks / all items flagged: no card, session unchanged.
+(b) The seam: `fun interface SessionExercisePicker { fun pick(text: String, max: Int): List<ArticleExercise> }` (domain-engine,
+`SessionExercisePicker.kt`); default = `DefaultSessionExercisePicker(ranks)` which calls `ArticleExerciseExtractor.gapExercises(paragraphs, ranks, max, seed)`
+(the base has no `extract(text)`; `gapExercises` is the existing entry point). The card takes an optional `picker` parameter; `LiveTextPool.exercisesFor(text, picker, max)`
+is the only caller and drops flagged ids.
+(c) Feedback: `ExerciseFeedbackRow` (tags `exercise_feedback`, `exercise_feedback_easy|fit|hard|unclear`, `_label`, `_done`) under the solution sentence in
+`ArticleExercisesSection` (articles, Originaltexte, podcast transcripts) and in the session card, above "Weiter". Stored by `ExerciseFeedbackPrefs`
+(file `sonare_exercise_feedback`: tallies per band + flagged ids, FIFO 500). EASY adds one correct and HARD one incorrect answer to `LevelCalibrationStore`
+for the text's band; FIT/UNCLEAR do not. UNCLEAR flags the item id; `ExerciseFeedbackStore.isFlagged(id)` (domain-engine, in-memory, pure) is loaded at startup.
+`ArticleExercisesSection` now asks the extractor for 5 + flagged headroom, filters flagged ids and takes 5.
+(d) Backup decision: the file is NOT in the snapshot scope (`BackupScope.SHARED_PREFS`): it is a derived calibration signal like `sonare_level_calibration`, and
+`BackupPayload` requires every SHARED_PREFS entry, so adding one would make existing snapshots unrestorable without a schema bump. It is excluded in
+`backup_rules.xml` and both `data_extraction_rules.xml` sections, and "Alle Lerndaten löschen" now clears it and `sonare_level_calibration` (the latter was not cleared before).
+
+Unverified, with what would verify each:
+1. Compiles: `./gradlew :app:compilePersonalDebugKotlin`. Risks: `return@runCatching` inside the suspend `warmLiveTextPool`; `text.band!!` smart cast in `SessionTextOfDay.kt`;
+   `AppButton(modifier = Modifier.weight(1f))` inside a `Row` with default `fullWidth`; `viewModel(viewModelStoreOwner = it)` in the beat renderer (same pattern as `TranscriptQuestionsSection`);
+   `StintSequenceOptimizer.chooseTextBeatIndex` placed inside the `object`; `LiveTextPool` using `LevelCalibration.orderByFit` generics.
+2. Unit: `:app:testPersonalDebugUnitTest --tests 'com.example.ExerciseFeedbackTest' --tests 'com.example.data.resource.LiveTextPoolTest' --tests 'com.example.ui.screens.ExerciseFeedbackPrefsTest'`
+   and the existing `LevelCalibrationTest`, `LearnerDataBackupTest`, `BackupScopeDriftTest`.
+3. No optimizer-level test that `buildOptimalStint(realText = X)` stamps X on exactly one beat (fixtures too heavy blind); only the index choice is tested.
+4. Emulator, online with at least one cached article (open one in Entdecken first) or any day (Originaltexte are bundled): Heute > session shows the collapsed card on the reading beat;
+   "N Übungen zum Text" opens it; answer, feedback row appears, one tap gives "Danke, gemerkt.", "Weiter" still works. First-launch race: the pool is filled after startup, so a plan built
+   before the warm-up has no card until it is rebuilt.
+5. `rc_walk.py` not run and not changed. Its exercise walk now sees the feedback row between the solution and "Weiter" (labels "Passend"/"Unklar" are single words but only appear after answering);
+   the walk already scrolls to find Weiter/Fertig. The card's own "Weiter" is only on screen after the toggle is opened, which the walk never does.
+6. Layout of four weighted tertiary buttons on a 360 dp screen ("Zu schwer" may wrap); feedback row on the dark Originaltexte surface (contentColor White).
+7. `ArticleExercisesSection.kt` is likely also edited by the `claude/exercise-types` branch: expect a small merge conflict at the `exercises` remember block and above the "Weiter" button.
+8. Whether the nudge is statistically sensible (one tap = one extra answer) is a prior, not fitted; the calibration needs 15 answers before any hint shows.
+
+## 8 Dec 2026: rule-made exercise kinds (branch `claude/exercise-types`), UNVERIFIED list
+
+Built: `ArticleExerciseKind` {GAP, CONNECTOR, WORD_ORDER, PREPOSITION}; `ArticleExerciseExtractor.extract(paragraphs|text, ranks, kinds, max, seed)` (gapExercises unchanged);
+`ClauseExerciseGenerators` (closed lists and ambiguity rules documented in its header); `ExerciseTypeSelector.pick(...)`; tap-the-chunks UI with undo in
+`ArticleExercisesSection`; `DefaultSessionExercisePicker(ranks, kinds)` so "Text des Tages" gets the picked choice kinds (WORD_ORDER is not rendered there);
+per-kind accuracy store `sonare_exercise_kind_stats` (not in the backup include list, so never backed up). No exam, no AI text, nothing generated.
+Ran: `:app:compileDebugKotlin`, `:app:compileDebugUnitTestKotlin` (green); `ArticleExerciseKindsTest`, `ExerciseTypeSelectorTest`, `ArticleExerciseExtractorTest` via JUnitCore (20 pass).
+Unverified:
+1. Robolectric tests (`ArticleExercisesSectionTest` incl. the new word-order test, `LesetexteReaderTest`, `LiveTextPoolTest`, `SessionTextOfDay` tests): Maven 429 on robolectric nativeruntime; run `:app:testDebugUnitTest --tests '*ArticleExercisesSectionTest'`.
+2. Emulator: exercise 1 is kept a gap exercise on purpose (rc_walk expects "_____" and "Übung 1 von"); a word-order item appears from item 2 only when the Fehler-Journal holds WORD_ORDER errors. rc_walk has not been run.
+3. German quality of generated items is unreviewed: connector distractors (same syntax, other class) can still allow a second reading; preposition items test case government only (distractors are the other case); word-order accepts only the original order and uses 2-3 chunks (4 rejected on purpose).
+4. Journal mapping is an assumption: GRAMMAR -> CONNECTOR, CASE_ENDING/GENDER_ARTICLE -> PREPOSITION; wrong answers now journal under `exercise.mistakeCategory` (GRAMMAR / CASE_ENDING / WORD_ORDER / WORD_CHOICE) at the three MainActivity sites and in the session card.
+5. Kind selection is read once, asynchronously, before "Übungen starten"; whether it lands before a fast tap on a real device is unobserved.
