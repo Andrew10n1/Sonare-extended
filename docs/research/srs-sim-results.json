@@ -1,0 +1,162 @@
+{
+ "A1": {
+  "ladder": {
+   "recall": 0.531,
+   "reviews_per_card": 4.51,
+   "overdue_share": 0.861
+  },
+  "expand2.0": {
+   "recall": 0.545,
+   "reviews_per_card": 4.62,
+   "overdue_share": 0.879
+  },
+  "expand2.5": {
+   "recall": 0.53,
+   "reviews_per_card": 4.55,
+   "overdue_share": 0.848
+  },
+  "target0.9": {
+   "recall": 0.569,
+   "reviews_per_card": 4.77,
+   "overdue_share": 0.907
+  },
+  "target0.8": {
+   "recall": 0.551,
+   "reviews_per_card": 4.61,
+   "overdue_share": 0.86
+  },
+  "target0.7": {
+   "recall": 0.53,
+   "reviews_per_card": 4.45,
+   "overdue_share": 0.802
+  }
+ },
+ "A2": {
+  "ladder": {
+   "recall": 0.686,
+   "reviews_per_card": 4.44,
+   "overdue_share": 0.737
+  },
+  "expand2.0": {
+   "recall": 0.702,
+   "reviews_per_card": 4.59,
+   "overdue_share": 0.77
+  },
+  "expand2.5": {
+   "recall": 0.682,
+   "reviews_per_card": 4.48,
+   "overdue_share": 0.714
+  },
+  "target0.9": {
+   "recall": 0.712,
+   "reviews_per_card": 4.7,
+   "overdue_share": 0.804
+  },
+  "target0.8": {
+   "recall": 0.696,
+   "reviews_per_card": 4.47,
+   "overdue_share": 0.696
+  },
+  "target0.7": {
+   "recall": 0.674,
+   "reviews_per_card": 4.23,
+   "overdue_share": 0.598
+  }
+ },
+ "B1": {
+  "ladder": {
+   "recall": 0.804,
+   "reviews_per_card": 4.39,
+   "overdue_share": 0.594
+  },
+  "expand2.0": {
+   "recall": 0.811,
+   "reviews_per_card": 4.56,
+   "overdue_share": 0.665
+  },
+  "expand2.5": {
+   "recall": 0.794,
+   "reviews_per_card": 4.43,
+   "overdue_share": 0.568
+  },
+  "target0.9": {
+   "recall": 0.816,
+   "reviews_per_card": 4.6,
+   "overdue_share": 0.679
+  },
+  "target0.8": {
+   "recall": 0.804,
+   "reviews_per_card": 4.26,
+   "overdue_share": 0.492
+  },
+  "target0.7": {
+   "recall": 0.775,
+   "reviews_per_card": 3.95,
+   "overdue_share": 0.369
+  }
+ },
+ "B2": {
+  "ladder": {
+   "recall": 0.865,
+   "reviews_per_card": 4.35,
+   "overdue_share": 0.496
+  },
+  "expand2.0": {
+   "recall": 0.872,
+   "reviews_per_card": 4.53,
+   "overdue_share": 0.584
+  },
+  "expand2.5": {
+   "recall": 0.855,
+   "reviews_per_card": 4.39,
+   "overdue_share": 0.444
+  },
+  "target0.9": {
+   "recall": 0.876,
+   "reviews_per_card": 4.51,
+   "overdue_share": 0.547
+  },
+  "target0.8": {
+   "recall": 0.858,
+   "reviews_per_card": 4.06,
+   "overdue_share": 0.33
+  },
+  "target0.7": {
+   "recall": 0.822,
+   "reviews_per_card": 3.65,
+   "overdue_share": 0.203
+  }
+ },
+ "C1": {
+  "ladder": {
+   "recall": 0.918,
+   "reviews_per_card": 4.74,
+   "overdue_share": 0.243
+  },
+  "expand2.0": {
+   "recall": 0.93,
+   "reviews_per_card": 5.13,
+   "overdue_share": 0.326
+  },
+  "expand2.5": {
+   "recall": 0.904,
+   "reviews_per_card": 4.73,
+   "overdue_share": 0.188
+  },
+  "target0.9": {
+   "recall": 0.935,
+   "reviews_per_card": 4.92,
+   "overdue_share": 0.249
+  },
+  "target0.8": {
+   "recall": 0.898,
+   "reviews_per_card": 3.96,
+   "overdue_share": 0.074
+  },
+  "target0.7": {
+   "recall": 0.846,
+   "reviews_per_card": 3.27,
+   "overdue_share": 0.058
+  }
+ }
+}

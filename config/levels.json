@@ -1,0 +1,60 @@
+{
+  "_note": "Per-level engine config. evidence: S# refs in docs/research/LEVEL-NEEDS.md; DESIGN = our decision, weak or no direct evidence. Tune with real app logs.",
+  "levels": {
+    "A1": {
+      "vocabTargetLemmas": [0, 1500], "vocabEvidence": "S2 moderate (English), Italian weak",
+      "newItemsPerDay": 8, "newItemsEvidence": "DESIGN",
+      "textKnownCoverage": 0.98, "readingWords": [40, 150], "coverageEvidence": "S1,S3 moderate; lengths DESIGN",
+      "srs": {"targetRecall": 0.9, "firstReviewsMinutes": [10, 60, 1440], "evidence": "S4,S5 strong for spacing/testing; values DESIGN"},
+      "feedback": {"style": "explicit_with_rule", "evidence": "S7,S8 moderate; level split weak"},
+      "grammar": {"mode": "structured_input_then_chunks", "evidence": "S9,S10 moderate"},
+      "scaffolding": {"glossL1": true, "audioSupport": true, "images": true, "workedExamples": true, "evidence": "S12 moderate"},
+      "listening": {"speed": "slow", "repeats": 3, "textAfter": true, "evidence": "S13 weak for level split"},
+      "output": {"mode": "frames_and_shadowing", "evidence": "S15 weak"}
+    },
+    "A2": {
+      "vocabTargetLemmas": [1500, 2500], "vocabEvidence": "S2",
+      "newItemsPerDay": 10, "newItemsEvidence": "DESIGN",
+      "textKnownCoverage": 0.98, "readingWords": [120, 350], "coverageEvidence": "S1,S3; lengths DESIGN",
+      "srs": {"targetRecall": 0.9, "firstReviewsMinutes": [10, 60, 1440], "evidence": "S4,S5; DESIGN"},
+      "feedback": {"style": "explicit_with_rule", "evidence": "S7,S8"},
+      "grammar": {"mode": "structured_input_then_short_production", "evidence": "S9,S10"},
+      "scaffolding": {"glossL1": true, "audioSupport": true, "images": true, "workedExamples": true, "evidence": "S12"},
+      "listening": {"speed": "slow_to_medium", "repeats": 2, "textAfter": true, "evidence": "S13 weak"},
+      "output": {"mode": "guided_short_answers", "evidence": "S15 weak"}
+    },
+    "B1": {
+      "vocabTargetLemmas": [2750, 3250], "vocabEvidence": "S2",
+      "newItemsPerDay": 12, "newItemsEvidence": "DESIGN",
+      "textKnownCoverage": 0.97, "readingWords": [300, 600], "coverageEvidence": "S1,S3; DESIGN",
+      "srs": {"targetRecall": 0.9, "firstReviewsMinutes": [30, 1440], "evidence": "S4,S5; DESIGN"},
+      "feedback": {"style": "prompt_then_answer", "evidence": "S8 moderate"},
+      "grammar": {"mode": "error_driven_practice", "evidence": "S9 moderate"},
+      "scaffolding": {"glossL1": false, "glossTarget": true, "audioSupport": true, "images": true, "workedExamples": false, "evidence": "S12"},
+      "listening": {"speed": "natural_slowed_option", "repeats": 1, "textAfter": true, "evidence": "S13 weak"},
+      "output": {"mode": "free_short_production", "evidence": "S15 weak"}
+    },
+    "B2": {
+      "vocabTargetLemmas": [3250, 3750], "vocabEvidence": "S2",
+      "newItemsPerDay": 12, "newItemsEvidence": "DESIGN",
+      "textKnownCoverage": 0.96, "readingWords": [450, 900], "coverageEvidence": "S1,S3; DESIGN",
+      "srs": {"targetRecall": 0.85, "firstReviewsMinutes": [1440], "evidence": "S4,S5; simulation lower target saves reviews, assumption-based"},
+      "feedback": {"style": "prompt_then_answer", "evidence": "S8"},
+      "grammar": {"mode": "error_driven_practice", "evidence": "S9"},
+      "scaffolding": {"glossL1": false, "glossTarget": true, "audioSupport": false, "images": false, "workedExamples": false, "evidence": "S12"},
+      "listening": {"speed": "natural", "repeats": 1, "textAfter": false, "evidence": "S13 weak"},
+      "output": {"mode": "free_production_with_feedback", "evidence": "S15 weak"}
+    },
+    "C1": {
+      "vocabTargetLemmas": [3750, 4500], "vocabEvidence": "S2",
+      "newItemsPerDay": 10, "newItemsEvidence": "DESIGN",
+      "textKnownCoverage": 0.95, "readingWords": [600, 1250], "coverageEvidence": "Sonare C1 gate 600-1250; coverage DESIGN",
+      "srs": {"targetRecall": 0.85, "firstReviewsMinutes": [1440], "evidence": "S4,S5; simulation"},
+      "feedback": {"style": "prompt_then_answer", "evidence": "S8"},
+      "grammar": {"mode": "error_driven_practice", "evidence": "S9"},
+      "scaffolding": {"glossL1": false, "glossTarget": false, "audioSupport": false, "images": false, "workedExamples": false, "evidence": "S12"},
+      "listening": {"speed": "natural", "repeats": 1, "textAfter": false, "evidence": "S13 weak"},
+      "output": {"mode": "free_production_with_feedback", "evidence": "S15 weak"}
+    }
+  }
+}
