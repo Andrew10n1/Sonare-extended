@@ -154,7 +154,7 @@ class ExampleRobolectricTest {
     fun `authentic repo curriculum book bridges visual decks and situations are loaded`() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val appName = context.getString(R.string.app_name)
-        assertEquals("Sonare", appName)
+        assertEquals("Sonare Extended", appName)
 
         // Seven communicative stages, with original units and new lessons.
         assertEquals(7, curriculum.getStages().size)
