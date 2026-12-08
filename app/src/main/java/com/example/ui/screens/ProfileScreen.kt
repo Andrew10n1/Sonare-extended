@@ -512,6 +512,30 @@ fun ProfileScreen(
                 )
             }
 
+            SettingsGroup(title = "Language and level", accent = SkillAccent.Lesen) {
+                var currentTrack by remember { mutableStateOf(LearningTrackStore.load(context)) }
+                Text(
+                    text = "Choose what you learn. Progress is kept per language and level.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = palette.textSecondary
+                )
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(DsSpace.xs),
+                    verticalArrangement = Arrangement.spacedBy(DsSpace.xs)
+                ) {
+                    LearningTrackStore.available().forEach { option ->
+                        SelectablePill(
+                            label = "${option.language.code.uppercase()} ${option.level.code}",
+                            selected = option == currentTrack,
+                            palette = palette,
+                            onClick = {
+                                if (LearningTrackStore.save(context, option)) currentTrack = option
+                            }
+                        )
+                    }
+                }
+            }
+
             SettingsGroup(title = "Deine Zeit", accent = SkillAccent.Lesen) {
                 Text(
                     text = "Wie viel Zeit soll eine adaptive Sitzung ungefähr dauern?",
