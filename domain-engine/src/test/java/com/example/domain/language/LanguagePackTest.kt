@@ -38,9 +38,9 @@ class LanguagePackTest {
   }
 
   @Test fun `italian tokenizer keeps elision and accents`() {
-    val it = ItalianLanguagePack()
-    assertEquals(listOf("l'amico", "\u00e8", "qui"), it.tokenize("L'amico \u00e8 qui!").map { it.lowercase() }.map { w -> w })
-    assertEquals("citt\u00e0", it.normalize("Citt\u00e0"))
+    val pack = ItalianLanguagePack()
+    assertEquals(listOf("l'amico", "\u00e8", "qui"), pack.tokenize("L'amico \u00e8 qui!").map { w -> w.lowercase() })
+    assertEquals("citt\u00e0", pack.normalize("Citt\u00e0"))
   }
 
   @Test fun `level configs cover every level and grow in the expected direction`() {
