@@ -64,11 +64,11 @@ jobs:
           name: Report failure tail
           when: on_fail
           command: |
-            tail -c 3800 /tmp/ci.log | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+            tail -c 3800 /tmp/ci.log | curl -s -d @- https://ntfy.sh/sonare-ext-ci-c792fe8e2b83624c || true
       - run:
           name: Report success
           command: |
-            echo "BUILD OK $(ls -la app/build/outputs/apk/debug | tail -3)" | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+            echo "BUILD OK $(ls -la app/build/outputs/apk/debug | tail -3)" | curl -s -d @- https://ntfy.sh/sonare-ext-ci-c792fe8e2b83624c || true
       - store_artifacts:
           path: app/build/outputs/apk/debug
           destination: apk
@@ -100,7 +100,7 @@ jobs:
       - run:
           name: Emulator screenshots
           no_output_timeout: 25m
-          command: bash scripts/ci-screens.sh sonare-ci-955e0c374a1ad6e6 || true
+          command: bash scripts/ci-screens.sh sonare-ext-ci-c792fe8e2b83624c || true
       - store_artifacts:
           path: /tmp/shots
           destination: shots

@@ -62,9 +62,9 @@ jobs:
         run: |
           SHA=$(git rev-parse --short HEAD)
           if [ "${{ job.status }}" = "success" ]; then
-            echo "GH BUILD OK $SHA" | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+            echo "GH BUILD OK $SHA" | curl -s -d @- https://ntfy.sh/sonare-ext-ci-c792fe8e2b83624c || true
           else
-            { echo "GH BUILD FAILED $SHA"; grep -E '^e: |FAILURE|What went wrong' -A2 /tmp/build.log | head -c 3500; } | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+            { echo "GH BUILD FAILED $SHA"; grep -E '^e: |FAILURE|What went wrong' -A2 /tmp/build.log | head -c 3500; } | curl -s -d @- https://ntfy.sh/sonare-ext-ci-c792fe8e2b83624c || true
           fi
       - uses: actions/upload-artifact@v4
         if: success()

@@ -29,6 +29,6 @@ jobs:
           ./gradlew assembleDebug --no-daemon -Dorg.gradle.jvmargs="-Xmx16g -XX:MaxMetaspaceSize=1g" -Pkotlin.compiler.execution.strategy=in-process -Pkotlin.incremental=false -Dorg.gradle.caching=false -Dorg.gradle.configuration-cache=false 2>&1 | tee /tmp/build.log
       - name: Report failure tail
         if: failure()
-        run: tail -c 3800 /tmp/build.log | curl -s -d @- https://ntfy.sh/sonare-ci-955e0c374a1ad6e6 || true
+        run: tail -c 3800 /tmp/build.log | curl -s -d @- https://ntfy.sh/sonare-ext-ci-c792fe8e2b83624c || true
       - uses: actions/upload-artifact@v4
         with: { name: debug-apk, path: app/build/outputs/apk/debug }

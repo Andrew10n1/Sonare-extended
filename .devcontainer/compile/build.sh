@@ -2,7 +2,7 @@
 # Compile check inside a free-allowance GitHub Codespace (30 Nov 2026, Instinct).
 # Posts a result line to the private ntfy topic. Unverified until it reports.
 set -u
-TOPIC=sonare-ci-955e0c374a1ad6e6
+TOPIC=sonare-ext-ci-c792fe8e2b83624c
 SHA=$(git rev-parse --short HEAD 2>/dev/null || echo nosha)
 LOG=/tmp/gradle.log
 post() { curl -s -d "$1" "https://ntfy.sh/$TOPIC" >/dev/null || true; }

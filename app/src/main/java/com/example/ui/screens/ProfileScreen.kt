@@ -110,6 +110,7 @@ private val interestTopics = listOf(
  * revealed — journey + saved words open; collection + settings start
  * closed and reveal on tap (move 11).
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ProfileScreen(
     dailyGoalMinutes: Int,

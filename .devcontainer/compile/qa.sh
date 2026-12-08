@@ -6,7 +6,7 @@
 # accessible notification service. ntfy carries text status lines only.
 # Prerequisite: build.sh has already installed the SDK in this codespace.
 set -u
-TOPIC=sonare-ci-955e0c374a1ad6e6
+TOPIC=sonare-ext-ci-c792fe8e2b83624c
 SHA=$(git rev-parse --short HEAD)
 post() { curl -s -d "$1" "https://ntfy.sh/$TOPIC" >/dev/null || true; }
 export ANDROID_HOME=$HOME/android-sdk ANDROID_SDK_ROOT=$HOME/android-sdk
