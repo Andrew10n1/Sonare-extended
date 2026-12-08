@@ -1,0 +1,14 @@
+{
+  "id": "it-a1-u01",
+  "level": "A1",
+  "language": "it",
+  "title": "Saluti (stub)",
+  "items": [
+    {
+      "type": "vocab",
+      "target": "ciao",
+      "gloss": "hello"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "it",
+  "displayName": "Italian",
+  "nativeName": "Italiano",
+  "ttsLocale": "it-IT",
+  "sttLocale": "it-IT",
+  "enabledLevels": [
+    "A1"
+  ],
+  "script": "latin",
+  "direction": "ltr"
+}

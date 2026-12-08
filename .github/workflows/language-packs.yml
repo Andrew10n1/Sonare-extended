@@ -1,0 +1,21 @@
+name: Language packs
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  language-packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint every language pack
+        run: python3 tools/content_lint.py .
+      - name: Stub language scaffolds and lints (adding a language works)
+        run: |
+          set -e
+          tmp=$(mktemp -d)
+          mkdir -p "$tmp/languages"
+          python3 tools/new_language.py zz "Stub Language" "Stub" zz-ZZ --root "$tmp"
+          python3 tools/content_lint.py "$tmp"
+          test -f "$tmp/core-model/src/main/java/com/example/domain/language/StubLanguageLanguagePack.kt"
