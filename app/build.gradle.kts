@@ -19,7 +19,7 @@ android {
   }
 
   defaultConfig {
-    applicationId = "com.aistudio.germanc1.vxmqpl"
+    applicationId = "com.sonare.extended"
     minSdk = 24
     targetSdk = 36
     versionCode = 8
