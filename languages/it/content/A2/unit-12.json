@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u12",
+  "language": "it",
+  "level": "A2",
+  "title": "Ripasso A2: una storia",
+  "canDo": "Consolidate A2: short stories and messages",
+  "vocab": [
+    {
+      "it": "all'improvviso",
+      "en": "suddenly"
+    },
+    {
+      "it": "mentre",
+      "en": "while"
+    },
+    {
+      "it": "quando",
+      "en": "when"
+    },
+    {
+      "it": "allora",
+      "en": "then, so"
+    },
+    {
+      "it": "dopo",
+      "en": "after"
+    },
+    {
+      "it": "prima",
+      "en": "before"
+    },
+    {
+      "it": "finalmente",
+      "en": "finally"
+    },
+    {
+      "it": "di nuovo",
+      "en": "again"
+    },
+    {
+      "it": "d'un tratto",
+      "en": "all of a sudden"
+    },
+    {
+      "it": "accorgersi",
+      "en": "to notice"
+    },
+    {
+      "it": "dimenticare",
+      "en": "to forget"
+    },
+    {
+      "it": "trovare",
+      "en": "to find"
+    },
+    {
+      "it": "perdere",
+      "en": "to lose"
+    },
+    {
+      "it": "ricordarsi",
+      "en": "to remember"
+    },
+    {
+      "it": "raccontare",
+      "en": "to tell a story"
+    },
+    {
+      "it": "è successo",
+      "en": "it happened"
+    },
+    {
+      "it": "la sorpresa",
+      "en": "surprise"
+    },
+    {
+      "it": "il portafoglio",
+      "en": "wallet"
+    },
+    {
+      "it": "la polizia",
+      "en": "police"
+    },
+    {
+      "it": "per fortuna",
+      "en": "luckily"
+    }
+  ],
+  "reading": {
+    "title": "Ripasso A2: una storia",
+    "text": "Ieri mattina stavo tornando a casa dal lavoro. Pioveva e io avevo molta fretta. Mentre aspettavo l'autobus, mi sono accorta di non avere più il portafoglio. Ero sicura di averlo messo nella borsa, ma non c'era! Mi sono ricordata di essere entrata in un negozio un'ora prima. Allora sono tornata subito indietro. Il negoziante mi ha guardata e ha detto: Cerca questo? Aveva il mio portafoglio in mano. L'avevo dimenticato sul bancone! Dentro c'erano ancora i documenti e i soldi. Ero così contenta che gli ho comprato un caffè per ringraziarlo. Per fortuna non ho dovuto chiamare la polizia. Quando sono arrivata a casa, ho raccontato tutto a mia madre e lei ha riso: Succede sempre a te! Ho promesso di fare più attenzione, ma intanto sono felice.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Passato prossimo vs imperfetto: the imperfetto sets the scene (pioveva, avevo fretta, stavo tornando); the passato prossimo tells the events (mi sono accorta, sono tornata). Mentre + imperfetto = background action.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Pioveva.' Quando ha perso il portafoglio...",
+        "options": [
+          "c'era la pioggia",
+          "c'era il sole"
+        ],
+        "answer": "c'era la pioggia"
+      },
+      {
+        "prompt": "Il testo dice: 'L'avevo dimenticato sul bancone.' Il portafoglio era...",
+        "options": [
+          "nel negozio",
+          "in autobus"
+        ],
+        "answer": "nel negozio"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Which verb sets the scene?",
+      "options": [
+        "Pioveva.",
+        "È piovuto.",
+        "Pioverà."
+      ],
+      "answer": "Pioveva."
+    },
+    {
+      "type": "gap",
+      "prompt": "Mentre ____ l'autobus, ho visto un amico.",
+      "options": [
+        "aspettavo",
+        "ho aspettato",
+        "aspetterò"
+      ],
+      "answer": "aspettavo"
+    },
+    {
+      "type": "gap",
+      "prompt": "All'improvviso ____ che il portafoglio non c'era.",
+      "options": [
+        "mi sono accorta",
+        "mi accorgevo",
+        "mi accorgerò"
+      ],
+      "answer": "mi sono accorta"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quando ero piccola, ____ spesso dai nonni.",
+      "options": [
+        "andavo",
+        "sono andata",
+        "andrò"
+      ],
+      "answer": "andavo"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Per fortuna' means...",
+      "options": [
+        "luckily",
+        "unfortunately",
+        "suddenly"
+      ],
+      "answer": "luckily"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Allora' in a story often means...",
+      "options": [
+        "then, so",
+        "never",
+        "yesterday"
+      ],
+      "answer": "then, so"
+    }
+  ]
+}

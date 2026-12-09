@@ -10,8 +10,8 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class LanguageUnitParserTest {
-    private fun unitFiles(): List<File> {
-        val dir = listOf(File("../languages/it/content/A1"), File("languages/it/content/A1")).first { it.exists() }
+    private fun unitFiles(level: String = "A1"): List<File> {
+        val dir = listOf(File("../languages/it/content/$level"), File("languages/it/content/$level")).first { it.exists() }
         return dir.listFiles { f -> f.name.endsWith(".json") }!!.sortedBy { it.name }
     }
 
@@ -30,6 +30,19 @@ class LanguageUnitParserTest {
                 if (e is UnitExercise.Choice) assertTrue(e.answer in e.options)
                 if (e is UnitExercise.Gap) assertTrue(e.answer in e.options)
             }
+        }
+    }
+
+    @Test fun `every shipped Italian A2 unit parses at level A2 with a longer reading`() {
+        val files = unitFiles("A2")
+        assertEquals(12, files.size)
+        for (f in files) {
+            val u = LanguageUnitParser.parse(f.readText())
+            assertNotNull("${f.name} must parse", u)
+            u!!
+            assertEquals(CefrLevel.A2, u.track.level)
+            assertTrue("${f.name} reading >= 120 words", u.reading!!.text.split(Regex("\\s+")).size >= 120)
+            assertTrue("${f.name} exercises", u.exercises.size >= 5)
         }
     }
 

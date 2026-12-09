@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u11",
+  "language": "it",
+  "level": "A2",
+  "title": "Tempo libero",
+  "canDo": "Talk about free time and media",
+  "vocab": [
+    {
+      "it": "il tempo libero",
+      "en": "free time"
+    },
+    {
+      "it": "l'hobby",
+      "en": "hobby"
+    },
+    {
+      "it": "il film",
+      "en": "film"
+    },
+    {
+      "it": "la serie",
+      "en": "series"
+    },
+    {
+      "it": "il libro",
+      "en": "book"
+    },
+    {
+      "it": "la musica",
+      "en": "music"
+    },
+    {
+      "it": "suonare",
+      "en": "to play (instrument)"
+    },
+    {
+      "it": "la chitarra",
+      "en": "guitar"
+    },
+    {
+      "it": "il concerto",
+      "en": "concert"
+    },
+    {
+      "it": "la partita",
+      "en": "match"
+    },
+    {
+      "it": "fare sport",
+      "en": "to do sport"
+    },
+    {
+      "it": "mi piacciono",
+      "en": "I like (plural)"
+    },
+    {
+      "it": "mi sono divertito/a",
+      "en": "I had fun"
+    },
+    {
+      "it": "mi sono annoiato/a",
+      "en": "I got bored"
+    },
+    {
+      "it": "mi sono alzato/a",
+      "en": "I got up"
+    },
+    {
+      "it": "ci siamo visti",
+      "en": "we met"
+    },
+    {
+      "it": "appassionato di",
+      "en": "passionate about"
+    },
+    {
+      "it": "un po' di tutto",
+      "en": "a bit of everything"
+    },
+    {
+      "it": "ultimamente",
+      "en": "lately"
+    },
+    {
+      "it": "preferire",
+      "en": "to prefer"
+    }
+  ],
+  "reading": {
+    "title": "Tempo libero",
+    "text": "Nel tempo libero mi piacciono molte cose. Durante la settimana lavoro tanto, quindi la sera guardo una serie o leggo un libro. Ultimamente sono appassionata di gialli: ne ho letti tre in un mese! Il sabato mi alzo tardi, faccio colazione con calma e poi vado a correre al parco. Ogni giovedì suono la chitarra con due amici e il mese scorso ci siamo esibiti in un piccolo locale. Mi sono divertita moltissimo e il pubblico si è divertito con noi. La domenica, invece, preferisco restare a casa e cucinare qualcosa di buono. Una volta al mese vado al cinema con mia sorella: l'ultima volta abbiamo visto una commedia, ma io mi sono annoiata un po'. Preferisco i film drammatici. Mi piacciono anche i concerti, soprattutto quelli di musica classica, e sogno di andare a Verona per l'opera.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Reflexive verbs in the passato prossimo take essere and agree with the subject: mi sono divertita, ci siamo visti, si è alzato. Piacere agrees with the thing liked: mi piace il film, mi piacciono i film.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Ogni giovedì suono la chitarra.' Quando suona?",
+        "options": [
+          "il giovedì",
+          "la domenica"
+        ],
+        "answer": "il giovedì"
+      },
+      {
+        "prompt": "Il testo dice: 'Mi sono annoiata un po'.' Al cinema l'autrice...",
+        "options": [
+          "si è annoiata",
+          "si è divertita molto"
+        ],
+        "answer": "si è annoiata"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Mi piacciono i film' uses piacciono because...",
+      "options": [
+        "films is plural",
+        "I am plural",
+        "it is past"
+      ],
+      "answer": "films is plural"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ieri sera noi ____ divertiti.",
+      "options": [
+        "ci siamo",
+        "abbiamo",
+        "siamo"
+      ],
+      "answer": "ci siamo"
+    },
+    {
+      "type": "gap",
+      "prompt": "Lei ____ alzata alle sette.",
+      "options": [
+        "si è",
+        "ha",
+        "è"
+      ],
+      "answer": "si è"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi ____ la musica classica.",
+      "options": [
+        "piace",
+        "piacciono",
+        "piaci"
+      ],
+      "answer": "piace"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Ultimamente' means...",
+      "options": [
+        "lately",
+        "tomorrow",
+        "never"
+      ],
+      "answer": "lately"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Suonare la chitarra' means...",
+      "options": [
+        "to play the guitar",
+        "to sing",
+        "to buy a guitar"
+      ],
+      "answer": "to play the guitar"
+    }
+  ]
+}

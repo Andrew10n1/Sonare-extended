@@ -5,7 +5,8 @@
   "ttsLocale": "it-IT",
   "sttLocale": "it-IT",
   "enabledLevels": [
-    "A1"
+    "A1",
+    "A2"
   ],
   "script": "latin",
   "direction": "ltr"

@@ -13,7 +13,7 @@ class GermanLanguagePack : BaseLanguagePack() {
 class ItalianLanguagePack : BaseLanguagePack() {
   override val info = LanguageInfo(
     id = LanguageId("it"), displayName = "Italian", nativeName = "Italiano",
-    ttsLocale = "it-IT", sttLocale = "it-IT", enabledLevels = setOf(CefrLevel.A1),
+    ttsLocale = "it-IT", sttLocale = "it-IT", enabledLevels = setOf(CefrLevel.A1, CefrLevel.A2),
   )
 
   /** Italian elision: l'amico -> l + amico is kept as one token; lower-case with accents preserved. */
