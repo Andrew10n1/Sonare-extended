@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u11",
+  "language": "it",
+  "level": "A1",
+  "title": "Il fine settimana",
+  "canDo": "Say what you did at the weekend",
+  "vocab": [
+    {
+      "it": "il fine settimana",
+      "en": "weekend"
+    },
+    {
+      "it": "ieri",
+      "en": "yesterday"
+    },
+    {
+      "it": "sabato scorso",
+      "en": "last Saturday"
+    },
+    {
+      "it": "ho mangiato",
+      "en": "I ate"
+    },
+    {
+      "it": "ho visto",
+      "en": "I saw"
+    },
+    {
+      "it": "ho comprato",
+      "en": "I bought"
+    },
+    {
+      "it": "ho giocato",
+      "en": "I played"
+    },
+    {
+      "it": "ho guardato",
+      "en": "I watched"
+    },
+    {
+      "it": "ho parlato",
+      "en": "I talked"
+    },
+    {
+      "it": "ho cucinato",
+      "en": "I cooked"
+    },
+    {
+      "it": "ho avuto",
+      "en": "I had"
+    },
+    {
+      "it": "il film",
+      "en": "film"
+    },
+    {
+      "it": "la partita",
+      "en": "match"
+    },
+    {
+      "it": "gli amici",
+      "en": "friends"
+    },
+    {
+      "it": "il parco",
+      "en": "park"
+    },
+    {
+      "it": "la passeggiata",
+      "en": "walk"
+    },
+    {
+      "it": "che cosa hai fatto?",
+      "en": "what did you do?"
+    },
+    {
+      "it": "è stato bello",
+      "en": "it was nice"
+    },
+    {
+      "it": "poi",
+      "en": "then"
+    },
+    {
+      "it": "insieme",
+      "en": "together"
+    }
+  ],
+  "reading": {
+    "title": "Il fine settimana",
+    "text": "Sabato scorso ho avuto una giornata bellissima. La mattina ho comprato il pane e la frutta al mercato. Il pomeriggio ho incontrato i miei amici al parco e abbiamo fatto una lunga passeggiata. Poi ho cucinato la cena per tutti. La sera abbiamo guardato un film insieme. Domenica ho dormito fino a tardi e ho parlato con mia madre al telefono. È stato un fine settimana tranquillo e molto bello.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Passato prossimo with avere: ho + participle (ho mangiato, ho visto, ho avuto). Regular -are verbs: -ato.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Ho comprato il pane.' Dove?",
+        "options": [
+          "al mercato",
+          "al parco"
+        ],
+        "answer": "al mercato"
+      },
+      {
+        "prompt": "Il testo dice: 'Ho dormito fino a tardi.' Quando?",
+        "options": [
+          "domenica",
+          "sabato"
+        ],
+        "answer": "domenica"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ask: what did you do?",
+      "options": [
+        "Che cosa hai fatto?",
+        "Che cosa fai?",
+        "Dove vai?"
+      ],
+      "answer": "Che cosa hai fatto?"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Ieri' means...",
+      "options": [
+        "yesterday",
+        "tomorrow",
+        "today"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ieri ____ un film.",
+      "options": [
+        "ho guardato",
+        "guardo",
+        "guardare"
+      ],
+      "answer": "ho guardato"
+    },
+    {
+      "type": "gap",
+      "prompt": "Sabato ____ gli amici.",
+      "options": [
+        "ho incontrato",
+        "incontro",
+        "incontrare"
+      ],
+      "answer": "ho incontrato"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi ____ una passeggiata.",
+      "options": [
+        "abbiamo fatto",
+        "ho fatto",
+        "fanno"
+      ],
+      "answer": "abbiamo fatto"
+    },
+    {
+      "type": "choice",
+      "prompt": "'È stato bello' means...",
+      "options": [
+        "it was nice",
+        "it will be nice",
+        "it is nice"
+      ],
+      "answer": "it was nice"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u10",
+  "language": "it",
+  "level": "A1",
+  "title": "Lavoro e studio",
+  "canDo": "Say what you do for work or study",
+  "vocab": [
+    {
+      "it": "il lavoro",
+      "en": "work, job"
+    },
+    {
+      "it": "lo studente",
+      "en": "student"
+    },
+    {
+      "it": "l'insegnante",
+      "en": "teacher"
+    },
+    {
+      "it": "il medico",
+      "en": "doctor"
+    },
+    {
+      "it": "l'ingegnere",
+      "en": "engineer"
+    },
+    {
+      "it": "l'ufficio",
+      "en": "office"
+    },
+    {
+      "it": "l'università",
+      "en": "university"
+    },
+    {
+      "it": "fare",
+      "en": "to do, to make"
+    },
+    {
+      "it": "faccio",
+      "en": "I do"
+    },
+    {
+      "it": "andare",
+      "en": "to go"
+    },
+    {
+      "it": "vado",
+      "en": "I go"
+    },
+    {
+      "it": "stare",
+      "en": "to be, to stay"
+    },
+    {
+      "it": "sto bene",
+      "en": "I am well"
+    },
+    {
+      "it": "che lavoro fai?",
+      "en": "what do you do?"
+    },
+    {
+      "it": "che cosa studi?",
+      "en": "what do you study?"
+    },
+    {
+      "it": "dalle... alle...",
+      "en": "from... to..."
+    },
+    {
+      "it": "il lunedì",
+      "en": "on Mondays"
+    },
+    {
+      "it": "il collega",
+      "en": "colleague"
+    },
+    {
+      "it": "la riunione",
+      "en": "meeting"
+    },
+    {
+      "it": "libero",
+      "en": "free"
+    }
+  ],
+  "reading": {
+    "title": "Lavoro e studio",
+    "text": "Mi chiamo Sara e sono studentessa. Studio medicina all'università. Il lunedì vado a lezione dalle nove alle cinque. Il martedì faccio un tirocinio in ospedale. Mio fratello Luca è ingegnere. Lavora in un ufficio con dieci colleghi e ha spesso riunioni. Il venerdì sera siamo liberi e andiamo insieme al cinema. Quando mi chiedono come sto, rispondo: sto bene, grazie, ma sono sempre molto occupata!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Irregular present: fare (faccio, fai, fa), andare (vado, vai, va), stare (sto, stai, sta).",
+    "structuredInput": [
+      {
+        "prompt": "Sara dice: 'Studio medicina.' Sara è...",
+        "options": [
+          "studentessa",
+          "ingegnere"
+        ],
+        "answer": "studentessa"
+      },
+      {
+        "prompt": "Il testo dice: 'Luca è ingegnere.' Luca lavora...",
+        "options": [
+          "in un ufficio",
+          "in ospedale"
+        ],
+        "answer": "in un ufficio"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ask: what do you do (job)?",
+      "options": [
+        "Che lavoro fai?",
+        "Dove abiti?",
+        "Come ti chiami?"
+      ],
+      "answer": "Che lavoro fai?"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Lo studente' is...",
+      "options": [
+        "the student",
+        "the doctor",
+        "the teacher"
+      ],
+      "answer": "the student"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il lunedì io ____ a lezione.",
+      "options": [
+        "vado",
+        "vai",
+        "va"
+      ],
+      "answer": "vado"
+    },
+    {
+      "type": "gap",
+      "prompt": "Che cosa ____ tu stasera?",
+      "options": [
+        "fai",
+        "faccio",
+        "fa"
+      ],
+      "answer": "fai"
+    },
+    {
+      "type": "gap",
+      "prompt": "Come stai? ____ bene, grazie.",
+      "options": [
+        "Sto",
+        "Stai",
+        "Sta"
+      ],
+      "answer": "Sto"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Dalle nove alle cinque' means...",
+      "options": [
+        "from nine to five",
+        "at nine five",
+        "nine fives"
+      ],
+      "answer": "from nine to five"
+    }
+  ]
+}

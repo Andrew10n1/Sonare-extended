@@ -81,7 +81,7 @@
       "canDo": "Say what you do for work or study",
       "vocabThemes": "professioni, orari",
       "grammarFocus": "presente irregolare: fare, andare, stare",
-      "status": "planned"
+      "status": "written"
     },
     {
       "id": "it-a1-u11",
@@ -89,7 +89,7 @@
       "canDo": "Say what you did at the weekend",
       "vocabThemes": "weekend, hobby",
       "grammarFocus": "passato prossimo con avere (intro)",
-      "status": "planned"
+      "status": "written"
     },
     {
       "id": "it-a1-u12",
@@ -97,7 +97,7 @@
       "canDo": "Buy a ticket and travel",
       "vocabThemes": "stazione, biglietto, orari",
       "grammarFocus": "volere/potere/dovere, numeri e orari",
-      "status": "planned"
+      "status": "written"
     }
   ]
 }

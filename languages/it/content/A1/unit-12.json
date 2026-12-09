@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u12",
+  "language": "it",
+  "level": "A1",
+  "title": "In treno",
+  "canDo": "Buy a ticket and travel",
+  "vocab": [
+    {
+      "it": "il treno",
+      "en": "train"
+    },
+    {
+      "it": "il biglietto",
+      "en": "ticket"
+    },
+    {
+      "it": "andata e ritorno",
+      "en": "return trip"
+    },
+    {
+      "it": "solo andata",
+      "en": "one way"
+    },
+    {
+      "it": "il binario",
+      "en": "platform, track"
+    },
+    {
+      "it": "la partenza",
+      "en": "departure"
+    },
+    {
+      "it": "l'arrivo",
+      "en": "arrival"
+    },
+    {
+      "it": "il ritardo",
+      "en": "delay"
+    },
+    {
+      "it": "vorrei un biglietto per...",
+      "en": "I would like a ticket to..."
+    },
+    {
+      "it": "a che ora parte?",
+      "en": "what time does it leave?"
+    },
+    {
+      "it": "da quale binario?",
+      "en": "from which platform?"
+    },
+    {
+      "it": "posso",
+      "en": "I can"
+    },
+    {
+      "it": "devo",
+      "en": "I must"
+    },
+    {
+      "it": "voglio",
+      "en": "I want"
+    },
+    {
+      "it": "prima classe",
+      "en": "first class"
+    },
+    {
+      "it": "seconda classe",
+      "en": "second class"
+    },
+    {
+      "it": "quanto costa il biglietto?",
+      "en": "how much is the ticket?"
+    },
+    {
+      "it": "buon viaggio",
+      "en": "have a good trip"
+    },
+    {
+      "it": "il controllore",
+      "en": "ticket inspector"
+    },
+    {
+      "it": "la fermata",
+      "en": "stop"
+    }
+  ],
+  "reading": {
+    "title": "In treno",
+    "text": "Marco: Buongiorno, vorrei un biglietto per Firenze, per favore.\nImpiegata: Solo andata o andata e ritorno?\nMarco: Andata e ritorno. Posso partire domani mattina?\nImpiegata: Certo. C'è un treno alle otto e trenta. Arriva a Firenze alle dieci e dieci.\nMarco: Quanto costa il biglietto in seconda classe?\nImpiegata: Sono trentacinque euro. Il treno parte dal binario quattro.\nMarco: Va bene. Devo cambiare treno?\nImpiegata: No, è diretto. Buon viaggio!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Modal verbs: volere (voglio), potere (posso), dovere (devo) + infinitive: Voglio partire, posso pagare, devo cambiare.",
+    "structuredInput": [
+      {
+        "prompt": "L'impiegata dice: 'Il treno è diretto.' Marco...",
+        "options": [
+          "non cambia treno",
+          "cambia treno"
+        ],
+        "answer": "non cambia treno"
+      },
+      {
+        "prompt": "Il treno parte dal binario quattro. Marco va al binario...",
+        "options": [
+          "quattro",
+          "otto"
+        ],
+        "answer": "quattro"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Solo andata' means...",
+      "options": [
+        "one way",
+        "return",
+        "first class"
+      ],
+      "answer": "one way"
+    },
+    {
+      "type": "choice",
+      "prompt": "Ask for a ticket to Rome:",
+      "options": [
+        "Vorrei un biglietto per Roma.",
+        "Io sono Roma.",
+        "Ho Roma treno."
+      ],
+      "answer": "Vorrei un biglietto per Roma."
+    },
+    {
+      "type": "gap",
+      "prompt": "A che ora ____ il treno?",
+      "options": [
+        "parte",
+        "partire",
+        "parto"
+      ],
+      "answer": "parte"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io ____ partire domani.",
+      "options": [
+        "voglio",
+        "vuole",
+        "volere"
+      ],
+      "answer": "voglio"
+    },
+    {
+      "type": "gap",
+      "prompt": "Non ____ pagare con la carta?",
+      "options": [
+        "posso",
+        "puoi io",
+        "potere"
+      ],
+      "answer": "posso"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Il ritardo' means...",
+      "options": [
+        "the delay",
+        "the arrival",
+        "the stop"
+      ],
+      "answer": "the delay"
+    }
+  ]
+}
