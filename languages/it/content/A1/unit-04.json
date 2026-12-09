@@ -1,0 +1,184 @@
+{
+  "id": "it-a1-u04",
+  "language": "it",
+  "level": "A1",
+  "title": "La mia famiglia",
+  "canDo": "Talk about your family",
+  "vocab": [
+    {
+      "it": "la famiglia",
+      "en": "the family"
+    },
+    {
+      "it": "la madre / la mamma",
+      "en": "mother / mum"
+    },
+    {
+      "it": "il padre / il papà",
+      "en": "father / dad"
+    },
+    {
+      "it": "il fratello",
+      "en": "brother"
+    },
+    {
+      "it": "la sorella",
+      "en": "sister"
+    },
+    {
+      "it": "il figlio",
+      "en": "son"
+    },
+    {
+      "it": "la figlia",
+      "en": "daughter"
+    },
+    {
+      "it": "il nonno",
+      "en": "grandfather"
+    },
+    {
+      "it": "la nonna",
+      "en": "grandmother"
+    },
+    {
+      "it": "mio / mia",
+      "en": "my (m/f)"
+    },
+    {
+      "it": "tuo / tua",
+      "en": "your (m/f)"
+    },
+    {
+      "it": "ho un fratello",
+      "en": "I have a brother"
+    },
+    {
+      "it": "non ho",
+      "en": "I do not have"
+    },
+    {
+      "it": "si chiama",
+      "en": "he/she is called"
+    },
+    {
+      "it": "anni",
+      "en": "years"
+    },
+    {
+      "it": "grande",
+      "en": "big, old"
+    },
+    {
+      "it": "piccolo / piccola",
+      "en": "small, young"
+    },
+    {
+      "it": "vive a...",
+      "en": "lives in..."
+    },
+    {
+      "it": "un / una",
+      "en": "a (m / f)"
+    },
+    {
+      "it": "il / la",
+      "en": "the (m / f)"
+    }
+  ],
+  "reading": {
+    "title": "La famiglia di Marco",
+    "text": "Questa è la mia famiglia. Mia madre si chiama Elena e mio padre si chiama Paolo. Ho una sorella e un fratello. Mia sorella si chiama Giulia e ha venti anni. Mio fratello è piccolo, si chiama Tommaso e ha dieci anni. Mia nonna vive a Roma. Non ho figli, ma ho una famiglia grande!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "mio padre, mia madre: the possessive matches the noun (m/f); un fratello, una sorella",
+    "structuredInput": [
+      {
+        "prompt": "'Mia sorella ha venti anni.' Chi ha venti anni?",
+        "options": [
+          "la sorella",
+          "il fratello"
+        ],
+        "answer": "la sorella"
+      },
+      {
+        "prompt": "'Mio fratello è piccolo.' Il fratello è...",
+        "options": [
+          "giovane",
+          "vecchio"
+        ],
+        "answer": "giovane"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Which is correct?",
+      "options": [
+        "mia madre",
+        "mio madre",
+        "mia padre"
+      ],
+      "answer": "mia madre"
+    },
+    {
+      "type": "choice",
+      "prompt": "'La nonna' is...",
+      "options": [
+        "grandmother",
+        "sister",
+        "daughter"
+      ],
+      "answer": "grandmother"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ho ____ fratello.",
+      "options": [
+        "un",
+        "una",
+        "il"
+      ],
+      "answer": "un"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ho ____ sorella.",
+      "options": [
+        "una",
+        "un",
+        "mio"
+      ],
+      "answer": "una"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mio padre ____ Paolo.",
+      "options": [
+        "si chiama",
+        "mi chiamo",
+        "ti chiami"
+      ],
+      "answer": "si chiama"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Non ho figli' means...",
+      "options": [
+        "I have no children",
+        "I have a daughter",
+        "I am a son"
+      ],
+      "answer": "I have no children"
+    },
+    {
+      "type": "order",
+      "prompt": "Put in order: sorella / ho / Una",
+      "answer": "Ho una sorella"
+    }
+  ],
+  "assets": []
+}

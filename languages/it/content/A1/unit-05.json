@@ -1,0 +1,174 @@
+{
+  "id": "it-a1-u05",
+  "language": "it",
+  "level": "A1",
+  "title": "Al bar",
+  "canDo": "Order in a cafe and bar",
+  "vocab": [
+    {
+      "it": "il caffè",
+      "en": "coffee (espresso)"
+    },
+    {
+      "it": "il cappuccino",
+      "en": "cappuccino"
+    },
+    {
+      "it": "il tè",
+      "en": "tea"
+    },
+    {
+      "it": "l'acqua",
+      "en": "water"
+    },
+    {
+      "it": "il cornetto",
+      "en": "croissant"
+    },
+    {
+      "it": "il panino",
+      "en": "sandwich"
+    },
+    {
+      "it": "il conto",
+      "en": "the bill"
+    },
+    {
+      "it": "vorrei",
+      "en": "I would like"
+    },
+    {
+      "it": "un caffè, per favore",
+      "en": "a coffee, please"
+    },
+    {
+      "it": "che cosa prende?",
+      "en": "what will you have? (formal)"
+    },
+    {
+      "it": "ecco",
+      "en": "here you are"
+    },
+    {
+      "it": "quanto costa?",
+      "en": "how much is it?"
+    },
+    {
+      "it": "costa",
+      "en": "it costs"
+    },
+    {
+      "it": "anche",
+      "en": "also"
+    },
+    {
+      "it": "niente altro",
+      "en": "nothing else"
+    },
+    {
+      "it": "va bene",
+      "en": "okay"
+    },
+    {
+      "it": "naturale / frizzante",
+      "en": "still / sparkling"
+    },
+    {
+      "it": "il bicchiere",
+      "en": "glass"
+    },
+    {
+      "it": "pago io",
+      "en": "I'll pay"
+    },
+    {
+      "it": "grazie mille",
+      "en": "thanks a lot"
+    }
+  ],
+  "reading": {
+    "title": "Al bar",
+    "text": "Cameriere: Buongiorno! Che cosa prende?\nLucia: Buongiorno. Vorrei un cappuccino e un cornetto, per favore.\nCameriere: Ecco! Altro?\nLucia: Un bicchiere d'acqua, per favore. Naturale.\nCameriere: Va bene. Sono tre euro e cinquanta.\nLucia: Ecco a lei. Grazie mille!\nCameriere: Prego, buona giornata!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Vorrei + noun is the polite way to ask: Vorrei un caffè.",
+    "structuredInput": [
+      {
+        "prompt": "Lucia dice: 'Vorrei un cappuccino.' Lucia...",
+        "options": [
+          "ordina",
+          "paga"
+        ],
+        "answer": "ordina"
+      },
+      {
+        "prompt": "Il cameriere dice: 'Sono tre euro e cinquanta.' Il cameriere dice...",
+        "options": [
+          "il prezzo",
+          "l'età"
+        ],
+        "answer": "il prezzo"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Politely ask for a coffee.",
+      "options": [
+        "Vorrei un caffè, per favore.",
+        "Io caffè.",
+        "Sono un caffè."
+      ],
+      "answer": "Vorrei un caffè, per favore."
+    },
+    {
+      "type": "choice",
+      "prompt": "'Il conto' is...",
+      "options": [
+        "the bill",
+        "the glass",
+        "the water"
+      ],
+      "answer": "the bill"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ un panino, per favore.",
+      "options": [
+        "Vorrei",
+        "Sono",
+        "Hai"
+      ],
+      "answer": "Vorrei"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quanto ____ il caffè?",
+      "options": [
+        "costa",
+        "chiama",
+        "parla"
+      ],
+      "answer": "costa"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Acqua frizzante' is...",
+      "options": [
+        "sparkling water",
+        "still water",
+        "tea"
+      ],
+      "answer": "sparkling water"
+    },
+    {
+      "type": "order",
+      "prompt": "Put in order: per favore / Vorrei / un tè",
+      "answer": "Vorrei un tè, per favore"
+    }
+  ],
+  "assets": []
+}
