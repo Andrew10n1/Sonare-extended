@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u03",
+  "language": "it",
+  "level": "A2",
+  "title": "Dal medico",
+  "canDo": "Describe symptoms, see a doctor",
+  "vocab": [
+    {
+      "it": "la testa",
+      "en": "head"
+    },
+    {
+      "it": "la gola",
+      "en": "throat"
+    },
+    {
+      "it": "lo stomaco",
+      "en": "stomach"
+    },
+    {
+      "it": "la schiena",
+      "en": "back"
+    },
+    {
+      "it": "il braccio",
+      "en": "arm"
+    },
+    {
+      "it": "la gamba",
+      "en": "leg"
+    },
+    {
+      "it": "mi fa male",
+      "en": "it hurts"
+    },
+    {
+      "it": "ho mal di testa",
+      "en": "I have a headache"
+    },
+    {
+      "it": "ho la febbre",
+      "en": "I have a fever"
+    },
+    {
+      "it": "ho la tosse",
+      "en": "I have a cough"
+    },
+    {
+      "it": "il raffreddore",
+      "en": "cold"
+    },
+    {
+      "it": "stare male",
+      "en": "to feel ill"
+    },
+    {
+      "it": "la medicina",
+      "en": "medicine"
+    },
+    {
+      "it": "la ricetta",
+      "en": "prescription"
+    },
+    {
+      "it": "l'appuntamento",
+      "en": "appointment"
+    },
+    {
+      "it": "riposarsi",
+      "en": "to rest"
+    },
+    {
+      "it": "bere molta acqua",
+      "en": "drink plenty of water"
+    },
+    {
+      "it": "prenda",
+      "en": "take (formal)"
+    },
+    {
+      "it": "due volte al giorno",
+      "en": "twice a day"
+    },
+    {
+      "it": "guarire",
+      "en": "to recover"
+    }
+  ],
+  "reading": {
+    "title": "Dal medico",
+    "text": "Paolo: Buongiorno, dottoressa. Sto male da tre giorni.\nDottoressa: Buongiorno. Che cosa sente?\nPaolo: Ho mal di gola e la tosse. Ieri sera avevo anche la febbre, trentotto e mezzo. Mi fa male anche la testa e sono molto stanco.\nDottoressa: Apra la bocca, per favore. Sì, la gola è rossa. Non è niente di grave, è un forte raffreddore.\nPaolo: Devo prendere delle medicine?\nDottoressa: Prenda questa medicina due volte al giorno, dopo i pasti. Beva molta acqua e si riposi per qualche giorno. Non vada al lavoro fino a lunedì.\nPaolo: Grazie, dottoressa. Quando guarisco?\nDottoressa: Tra quattro o cinque giorni starà meglio. Se la febbre non passa, torni da me.\nPaolo: Posso fare sport questa settimana?\nDottoressa: No, meglio di no. Stia a casa, mangi bene e dorma molto. Quando la febbre sarà passata, potrà tornare a correre piano.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Mi fa male + singular body part, mi fanno male + plural: Mi fa male la testa, mi fanno male le gambe. Formal imperative: prenda, beva, si riposi.",
+    "structuredInput": [
+      {
+        "prompt": "La dottoressa dice: 'È un forte raffreddore.' Paolo ha...",
+        "options": [
+          "una malattia leggera",
+          "una malattia grave"
+        ],
+        "answer": "una malattia leggera"
+      },
+      {
+        "prompt": "La dottoressa dice: 'Prenda la medicina due volte al giorno.' Quante volte?",
+        "options": [
+          "due",
+          "una"
+        ],
+        "answer": "due"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Mi fa male la gola' means...",
+      "options": [
+        "my throat hurts",
+        "my throat is red",
+        "I like my throat"
+      ],
+      "answer": "my throat hurts"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi ____ male le gambe.",
+      "options": [
+        "fanno",
+        "fa",
+        "fai"
+      ],
+      "answer": "fanno"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ho ____ di testa.",
+      "options": [
+        "mal",
+        "male",
+        "malo"
+      ],
+      "answer": "mal"
+    },
+    {
+      "type": "gap",
+      "prompt": "Dottoressa: ____ questa medicina! (prendere, formal)",
+      "options": [
+        "Prenda",
+        "Prendi",
+        "Prendere"
+      ],
+      "answer": "Prenda"
+    },
+    {
+      "type": "choice",
+      "prompt": "'La ricetta' at a doctor is...",
+      "options": [
+        "the prescription",
+        "the recipe at home",
+        "the appointment"
+      ],
+      "answer": "the prescription"
+    },
+    {
+      "type": "choice",
+      "prompt": "Say you have a fever:",
+      "options": [
+        "Ho la febbre.",
+        "Sono la febbre.",
+        "Fa la febbre."
+      ],
+      "answer": "Ho la febbre."
+    }
+  ]
+}

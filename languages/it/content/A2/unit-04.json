@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u04",
+  "language": "it",
+  "level": "A2",
+  "title": "Progetti per l'estate",
+  "canDo": "Talk about plans and arrangements",
+  "vocab": [
+    {
+      "it": "il progetto",
+      "en": "plan"
+    },
+    {
+      "it": "il futuro",
+      "en": "future"
+    },
+    {
+      "it": "l'anno prossimo",
+      "en": "next year"
+    },
+    {
+      "it": "tra un mese",
+      "en": "in a month"
+    },
+    {
+      "it": "domani",
+      "en": "tomorrow"
+    },
+    {
+      "it": "dopodomani",
+      "en": "day after tomorrow"
+    },
+    {
+      "it": "andrò",
+      "en": "I will go"
+    },
+    {
+      "it": "farò",
+      "en": "I will do"
+    },
+    {
+      "it": "sarò",
+      "en": "I will be"
+    },
+    {
+      "it": "avrò",
+      "en": "I will have"
+    },
+    {
+      "it": "partirò",
+      "en": "I will leave"
+    },
+    {
+      "it": "pensare di",
+      "en": "to plan to, think of"
+    },
+    {
+      "it": "stare per",
+      "en": "to be about to"
+    },
+    {
+      "it": "sperare",
+      "en": "to hope"
+    },
+    {
+      "it": "le vacanze",
+      "en": "holiday"
+    },
+    {
+      "it": "il mare",
+      "en": "sea"
+    },
+    {
+      "it": "la montagna",
+      "en": "mountain"
+    },
+    {
+      "it": "prenotare",
+      "en": "to book"
+    },
+    {
+      "it": "risparmiare",
+      "en": "to save money"
+    },
+    {
+      "it": "probabilmente",
+      "en": "probably"
+    }
+  ],
+  "reading": {
+    "title": "Progetti per l'estate",
+    "text": "Quest'estate ho molti progetti. Tra un mese finirò l'università e finalmente avrò un po' di tempo libero. Penso di partire per la Sicilia con due amici. Prenoteremo un appartamento vicino al mare e visiteremo Palermo e Siracusa. Probabilmente andremo in aereo, perché costa meno del treno. Io risparmierò un po' di soldi lavorando in un bar a giugno. A luglio staremo al mare per due settimane: nuoteremo, mangeremo il gelato e faremo lunghe passeggiate la sera. Ad agosto tornerò a casa e aiuterò i miei genitori in giardino. Spero che il tempo sia bello! A settembre cercherò un lavoro in una scuola. Sarà un'estate molto bella, e sono sicuro che non la dimenticherò mai. Naturalmente i piani possono cambiare, ma mi piace pensare al futuro e preparare tutto con calma insieme ai miei amici.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Futuro semplice: -are/-ere → -erò (parlerò, prenderò), -ire → -irò (partirò). Irregular: essere → sarò, avere → avrò, andare → andrò, fare → farò.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Penso di partire per la Sicilia.' La destinazione è...",
+        "options": [
+          "la Sicilia",
+          "la Sardegna"
+        ],
+        "answer": "la Sicilia"
+      },
+      {
+        "prompt": "Il testo dice: 'A luglio staremo al mare.' Quanto tempo?",
+        "options": [
+          "due settimane",
+          "due mesi"
+        ],
+        "answer": "due settimane"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Future of 'andare' (io):",
+      "options": [
+        "andrò",
+        "andavo",
+        "sono andato"
+      ],
+      "answer": "andrò"
+    },
+    {
+      "type": "gap",
+      "prompt": "Domani ____ al mare. (noi, andare)",
+      "options": [
+        "andremo",
+        "andiamo ieri",
+        "andavamo"
+      ],
+      "answer": "andremo"
+    },
+    {
+      "type": "gap",
+      "prompt": "L'anno prossimo io ____ ventisei anni. (avere)",
+      "options": [
+        "avrò",
+        "ho",
+        "avevo"
+      ],
+      "answer": "avrò"
+    },
+    {
+      "type": "gap",
+      "prompt": "Tra un mese ____ le vacanze. (iniziare)",
+      "options": [
+        "inizieranno",
+        "iniziavano",
+        "hanno iniziato"
+      ],
+      "answer": "inizieranno"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Pensare di + infinitive' expresses...",
+      "options": [
+        "a plan or intention",
+        "a past habit",
+        "an order"
+      ],
+      "answer": "a plan or intention"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Dopodomani' means...",
+      "options": [
+        "the day after tomorrow",
+        "yesterday",
+        "every day"
+      ],
+      "answer": "the day after tomorrow"
+    }
+  ]
+}
