@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u09",
+  "language": "it",
+  "level": "A2",
+  "title": "Un messaggio e una telefonata",
+  "canDo": "Write a short message, phone calls",
+  "vocab": [
+    {
+      "it": "pronto?",
+      "en": "hello? (phone)"
+    },
+    {
+      "it": "chi parla?",
+      "en": "who is speaking?"
+    },
+    {
+      "it": "sono Anna",
+      "en": "it's Anna"
+    },
+    {
+      "it": "posso parlare con...?",
+      "en": "may I speak to...?"
+    },
+    {
+      "it": "un attimo, per favore",
+      "en": "one moment, please"
+    },
+    {
+      "it": "richiamare",
+      "en": "to call back"
+    },
+    {
+      "it": "lasciare un messaggio",
+      "en": "to leave a message"
+    },
+    {
+      "it": "il numero",
+      "en": "number"
+    },
+    {
+      "it": "la linea",
+      "en": "the line"
+    },
+    {
+      "it": "non c'è",
+      "en": "he/she is not here"
+    },
+    {
+      "it": "gentile",
+      "en": "kind, dear (formal)"
+    },
+    {
+      "it": "Cordiali saluti",
+      "en": "kind regards"
+    },
+    {
+      "it": "Caro / Cara",
+      "en": "Dear (informal)"
+    },
+    {
+      "it": "Gentile signora",
+      "en": "Dear Madam"
+    },
+    {
+      "it": "ti scrivo per",
+      "en": "I'm writing to you to"
+    },
+    {
+      "it": "le scrivo per",
+      "en": "I'm writing to you (formal) to"
+    },
+    {
+      "it": "allegato",
+      "en": "attachment"
+    },
+    {
+      "it": "in attesa di una risposta",
+      "en": "awaiting your reply"
+    },
+    {
+      "it": "a presto",
+      "en": "see you soon"
+    },
+    {
+      "it": "un abbraccio",
+      "en": "a hug (informal sign-off)"
+    }
+  ],
+  "reading": {
+    "title": "Un messaggio e una telefonata",
+    "text": "Ieri ho telefonato a una scuola di lingue. Ho detto: Buongiorno, posso parlare con la segretaria? Una voce ha risposto: Un attimo, per favore. Poi: Mi dispiace, la segretaria non c'è. Vuole lasciare un messaggio? Ho risposto di sì e ho lasciato il mio nome e il mio numero. Dopo un'ora ho scritto anche una email formale: Gentile signora, le scrivo per avere informazioni sul corso di inglese di gennaio. Vorrei sapere il prezzo e gli orari. In allegato trova il mio documento. In attesa di una risposta, la ringrazio. Cordiali saluti, Marco Bianchi. Alla mia amica Elisa, invece, ho mandato un messaggio informale: Ciao Eli, ti scrivo per l'aperitivo di sabato. Ci vediamo alle sette? Fammi sapere! A presto, un abbraccio. Elisa ha risposto subito: Va benissimo, a sabato!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Formal register uses Lei: Le scrivo, la ringrazio, Cordiali saluti. Informal register uses tu: Ti scrivo, grazie, A presto. Choose the register by the relationship.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Gentile signora, le scrivo per...' Il registro è...",
+        "options": [
+          "formale",
+          "informale"
+        ],
+        "answer": "formale"
+      },
+      {
+        "prompt": "Il testo dice: 'A presto, un abbraccio.' Il messaggio è per...",
+        "options": [
+          "un'amica",
+          "una segretaria"
+        ],
+        "answer": "un'amica"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Answer a phone call politely:",
+      "options": [
+        "Pronto? Chi parla?",
+        "Ciao ciao!",
+        "Non c'è nessuno."
+      ],
+      "answer": "Pronto? Chi parla?"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ signora, le scrivo per un'informazione.",
+      "options": [
+        "Gentile",
+        "Caro",
+        "Ciao"
+      ],
+      "answer": "Gentile"
+    },
+    {
+      "type": "gap",
+      "prompt": "Cordiali ____, Marco Bianchi",
+      "options": [
+        "saluti",
+        "salutare",
+        "ciao"
+      ],
+      "answer": "saluti"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ti scrivo ____ l'aperitivo di sabato.",
+      "options": [
+        "per",
+        "da",
+        "con"
+      ],
+      "answer": "per"
+    },
+    {
+      "type": "choice",
+      "prompt": "Which closing is formal?",
+      "options": [
+        "Cordiali saluti",
+        "Un abbraccio",
+        "A presto"
+      ],
+      "answer": "Cordiali saluti"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Un attimo, per favore' means...",
+      "options": [
+        "one moment, please",
+        "see you soon",
+        "who is speaking?"
+      ],
+      "answer": "one moment, please"
+    }
+  ]
+}

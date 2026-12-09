@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u10",
+  "language": "it",
+  "level": "A2",
+  "title": "La mia città",
+  "canDo": "Describe your city, give advice",
+  "vocab": [
+    {
+      "it": "la città",
+      "en": "city"
+    },
+    {
+      "it": "il centro storico",
+      "en": "old town"
+    },
+    {
+      "it": "il quartiere",
+      "en": "neighbourhood"
+    },
+    {
+      "it": "i mezzi pubblici",
+      "en": "public transport"
+    },
+    {
+      "it": "l'autobus",
+      "en": "bus"
+    },
+    {
+      "it": "la metropolitana",
+      "en": "underground"
+    },
+    {
+      "it": "il traffico",
+      "en": "traffic"
+    },
+    {
+      "it": "tranquillo",
+      "en": "quiet"
+    },
+    {
+      "it": "rumoroso",
+      "en": "noisy"
+    },
+    {
+      "it": "più grande di",
+      "en": "bigger than"
+    },
+    {
+      "it": "il più bello",
+      "en": "the most beautiful"
+    },
+    {
+      "it": "dovresti",
+      "en": "you should"
+    },
+    {
+      "it": "potresti",
+      "en": "you could"
+    },
+    {
+      "it": "ti consiglio di",
+      "en": "I advise you to"
+    },
+    {
+      "it": "secondo me",
+      "en": "in my opinion"
+    },
+    {
+      "it": "conviene",
+      "en": "it is worth it"
+    },
+    {
+      "it": "evitare",
+      "en": "to avoid"
+    },
+    {
+      "it": "visitare",
+      "en": "to visit"
+    },
+    {
+      "it": "la piazza principale",
+      "en": "main square"
+    },
+    {
+      "it": "fuori città",
+      "en": "outside the city"
+    }
+  ],
+  "reading": {
+    "title": "La mia città",
+    "text": "Vivo a Torino da cinque anni e secondo me è una delle città più eleganti d'Italia. Il centro storico è molto bello e ci sono piazze grandi, portici e tanti caffè. Il traffico è più intenso che in altre città, ma i mezzi pubblici funzionano bene: l'autobus e la metropolitana arrivano quasi ovunque. Se vieni a trovarmi, ti consiglio di arrivare in treno, perché parcheggiare in centro è difficile. Dovresti visitare il Museo Egizio, che è il più importante fuori dall'Egitto, e potresti fare una passeggiata lungo il fiume Po. Evita i ristoranti vicino alla stazione, perché sono più cari e meno buoni. Il mio quartiere è tranquillo e verde, mentre il centro di sera è più rumoroso. Se hai tempo, conviene andare anche sulle colline fuori città: la vista è splendida.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Advice with the conditional: dovresti + infinitive (you should), potresti + infinitive (you could). Superlative: il più + adjective (il più bello). Comparative: più grande di.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Ti consiglio di arrivare in treno.' Perché?",
+        "options": [
+          "parcheggiare è difficile",
+          "il treno è gratis"
+        ],
+        "answer": "parcheggiare è difficile"
+      },
+      {
+        "prompt": "Il testo dice: 'Il mio quartiere è tranquillo.' Di sera il centro è...",
+        "options": [
+          "più rumoroso",
+          "più tranquillo"
+        ],
+        "answer": "più rumoroso"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Give polite advice: '____ visitare il museo.'",
+      "options": [
+        "Dovresti",
+        "Devi sempre io",
+        "Dovevo"
+      ],
+      "answer": "Dovresti"
+    },
+    {
+      "type": "gap",
+      "prompt": "Torino è ____ grande di Parma.",
+      "options": [
+        "più",
+        "meno più",
+        "tanto"
+      ],
+      "answer": "più"
+    },
+    {
+      "type": "gap",
+      "prompt": "È il museo ____ importante d'Italia.",
+      "options": [
+        "più",
+        "il più",
+        "molto più"
+      ],
+      "answer": "più"
+    },
+    {
+      "type": "gap",
+      "prompt": "Se vieni, ____ fare una passeggiata. (potere, condizionale)",
+      "options": [
+        "potresti",
+        "puoi ieri",
+        "potevi"
+      ],
+      "answer": "potresti"
+    },
+    {
+      "type": "choice",
+      "prompt": "'I mezzi pubblici' means...",
+      "options": [
+        "public transport",
+        "public places",
+        "private cars"
+      ],
+      "answer": "public transport"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Secondo me' introduces...",
+      "options": [
+        "an opinion",
+        "a question",
+        "a time"
+      ],
+      "answer": "an opinion"
+    }
+  ]
+}
