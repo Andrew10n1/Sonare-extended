@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u06",
+  "language": "it",
+  "level": "A1",
+  "title": "La mia giornata",
+  "canDo": "Describe your day, tell the time",
+  "vocab": [
+    {
+      "it": "che ore sono?",
+      "en": "what time is it?"
+    },
+    {
+      "it": "sono le otto",
+      "en": "it is eight o'clock"
+    },
+    {
+      "it": "la mattina",
+      "en": "morning"
+    },
+    {
+      "it": "il pomeriggio",
+      "en": "afternoon"
+    },
+    {
+      "it": "la sera",
+      "en": "evening"
+    },
+    {
+      "it": "svegliarsi",
+      "en": "to wake up"
+    },
+    {
+      "it": "mi sveglio",
+      "en": "I wake up"
+    },
+    {
+      "it": "alzarsi",
+      "en": "to get up"
+    },
+    {
+      "it": "lavorare",
+      "en": "to work"
+    },
+    {
+      "it": "lavoro",
+      "en": "I work"
+    },
+    {
+      "it": "mangiare",
+      "en": "to eat"
+    },
+    {
+      "it": "mangio",
+      "en": "I eat"
+    },
+    {
+      "it": "studiare",
+      "en": "to study"
+    },
+    {
+      "it": "studio",
+      "en": "I study"
+    },
+    {
+      "it": "dormire",
+      "en": "to sleep"
+    },
+    {
+      "it": "dormo",
+      "en": "I sleep"
+    },
+    {
+      "it": "a casa",
+      "en": "at home"
+    },
+    {
+      "it": "presto",
+      "en": "early"
+    },
+    {
+      "it": "tardi",
+      "en": "late"
+    },
+    {
+      "it": "ogni giorno",
+      "en": "every day"
+    }
+  ],
+  "reading": {
+    "title": "La mia giornata",
+    "text": "Mi chiamo Marco. Ogni giorno mi sveglio alle sette. Mi alzo presto e faccio colazione a casa. Alle otto vado al lavoro. Lavoro in un ufficio in centro. A mezzogiorno mangio un panino con un collega. Il pomeriggio lavoro ancora. La sera torno a casa alle sei. Mangio con mia moglie e guardo un film. Alle undici dormo. Di domenica non lavoro: mi alzo tardi e studio un po' di inglese.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Regular verbs: -are (lavoro), -ere (leggo), -ire (dormo). Reflexive: mi sveglio, ti svegli.",
+    "structuredInput": [
+      {
+        "prompt": "Marco dice: 'Mi sveglio alle sette.' Marco si sveglia...",
+        "options": [
+          "presto",
+          "tardi"
+        ],
+        "answer": "presto"
+      },
+      {
+        "prompt": "Marco dice: 'La domenica non lavoro.' La domenica Marco...",
+        "options": [
+          "riposa",
+          "lavora"
+        ],
+        "answer": "riposa"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Which means 'every day'?",
+      "options": [
+        "ogni giorno",
+        "a casa",
+        "la sera"
+      ],
+      "answer": "ogni giorno"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Che ore sono?' asks...",
+      "options": [
+        "the time",
+        "the price",
+        "the name"
+      ],
+      "answer": "the time"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io ____ in un ufficio.",
+      "options": [
+        "lavoro",
+        "lavori",
+        "lavora"
+      ],
+      "answer": "lavoro"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi ____ alle sette.",
+      "options": [
+        "sveglio",
+        "svegli",
+        "sveglia"
+      ],
+      "answer": "sveglio"
+    },
+    {
+      "type": "gap",
+      "prompt": "La sera ____ a casa.",
+      "options": [
+        "torno",
+        "torni",
+        "tornare"
+      ],
+      "answer": "torno"
+    },
+    {
+      "type": "choice",
+      "prompt": "Say: it is eight o'clock.",
+      "options": [
+        "Sono le otto.",
+        "È le otto.",
+        "Ho otto."
+      ],
+      "answer": "Sono le otto."
+    }
+  ]
+}

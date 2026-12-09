@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u07",
+  "language": "it",
+  "level": "A1",
+  "title": "In città",
+  "canDo": "Ask and give simple directions",
+  "vocab": [
+    {
+      "it": "dov'è...?",
+      "en": "where is...?"
+    },
+    {
+      "it": "la stazione",
+      "en": "station"
+    },
+    {
+      "it": "la banca",
+      "en": "bank"
+    },
+    {
+      "it": "la farmacia",
+      "en": "pharmacy"
+    },
+    {
+      "it": "il supermercato",
+      "en": "supermarket"
+    },
+    {
+      "it": "la piazza",
+      "en": "square"
+    },
+    {
+      "it": "la strada",
+      "en": "street"
+    },
+    {
+      "it": "a destra",
+      "en": "to the right"
+    },
+    {
+      "it": "a sinistra",
+      "en": "to the left"
+    },
+    {
+      "it": "sempre dritto",
+      "en": "straight ahead"
+    },
+    {
+      "it": "vicino",
+      "en": "near"
+    },
+    {
+      "it": "lontano",
+      "en": "far"
+    },
+    {
+      "it": "davanti a",
+      "en": "in front of"
+    },
+    {
+      "it": "di fronte a",
+      "en": "opposite"
+    },
+    {
+      "it": "accanto a",
+      "en": "next to"
+    },
+    {
+      "it": "scusi",
+      "en": "excuse me"
+    },
+    {
+      "it": "prendere",
+      "en": "to take"
+    },
+    {
+      "it": "girare",
+      "en": "to turn"
+    },
+    {
+      "it": "il semaforo",
+      "en": "traffic light"
+    },
+    {
+      "it": "c'è",
+      "en": "there is"
+    }
+  ],
+  "reading": {
+    "title": "In città",
+    "text": "Turista: Scusi, dov'è la stazione?\nSignora: Vada sempre dritto per questa strada. Al semaforo giri a destra.\nTurista: È lontano?\nSignora: No, è vicino. Dieci minuti a piedi. La stazione è di fronte alla farmacia.\nTurista: E c'è una banca qui vicino?\nSignora: Sì, la banca è accanto al supermercato, in piazza. Prenda la prima strada a sinistra.\nTurista: Grazie mille, molto gentile!\nSignora: Prego, buona giornata!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Dov'è + singular noun. Formal imperative: Vada dritto, giri a destra.",
+    "structuredInput": [
+      {
+        "prompt": "La signora dice: 'Giri a destra.' Il turista deve andare...",
+        "options": [
+          "a destra",
+          "a sinistra"
+        ],
+        "answer": "a destra"
+      },
+      {
+        "prompt": "La signora dice: 'È vicino.' La stazione è...",
+        "options": [
+          "vicina",
+          "lontana"
+        ],
+        "answer": "vicina"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'A sinistra' means...",
+      "options": [
+        "to the left",
+        "to the right",
+        "straight"
+      ],
+      "answer": "to the left"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Sempre dritto' means...",
+      "options": [
+        "straight ahead",
+        "far",
+        "near"
+      ],
+      "answer": "straight ahead"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ la farmacia?",
+      "options": [
+        "Dov'è",
+        "Dove",
+        "Chi"
+      ],
+      "answer": "Dov'è"
+    },
+    {
+      "type": "gap",
+      "prompt": "La banca è ____ al supermercato.",
+      "options": [
+        "accanto",
+        "lontano",
+        "presto"
+      ],
+      "answer": "accanto"
+    },
+    {
+      "type": "gap",
+      "prompt": "Al semaforo ____ a destra.",
+      "options": [
+        "giri",
+        "giro",
+        "girare"
+      ],
+      "answer": "giri"
+    },
+    {
+      "type": "choice",
+      "prompt": "Politely get attention:",
+      "options": [
+        "Scusi!",
+        "Ciao ciao!",
+        "Va bene!"
+      ],
+      "answer": "Scusi!"
+    }
+  ]
+}
