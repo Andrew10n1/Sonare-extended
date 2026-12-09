@@ -1,13 +1,193 @@
 {
   "id": "it-a1-u01",
-  "level": "A1",
   "language": "it",
-  "title": "Saluti (stub)",
-  "items": [
+  "level": "A1",
+  "title": "Ciao! Mi chiamo...",
+  "canDo": "Greet, introduce yourself, spell your name",
+  "vocab": [
     {
-      "type": "vocab",
-      "target": "ciao",
-      "gloss": "hello"
+      "it": "ciao",
+      "en": "hi / bye (informal)"
+    },
+    {
+      "it": "buongiorno",
+      "en": "good morning / good day"
+    },
+    {
+      "it": "buonasera",
+      "en": "good evening"
+    },
+    {
+      "it": "arrivederci",
+      "en": "goodbye"
+    },
+    {
+      "it": "mi chiamo",
+      "en": "my name is"
+    },
+    {
+      "it": "come ti chiami?",
+      "en": "what is your name? (informal)"
+    },
+    {
+      "it": "come si chiama?",
+      "en": "what is your name? (formal)"
+    },
+    {
+      "it": "io sono",
+      "en": "I am"
+    },
+    {
+      "it": "piacere",
+      "en": "nice to meet you"
+    },
+    {
+      "it": "come stai?",
+      "en": "how are you? (informal)"
+    },
+    {
+      "it": "bene",
+      "en": "well, fine"
+    },
+    {
+      "it": "grazie",
+      "en": "thank you"
+    },
+    {
+      "it": "prego",
+      "en": "you're welcome"
+    },
+    {
+      "it": "per favore",
+      "en": "please"
+    },
+    {
+      "it": "scusa",
+      "en": "sorry / excuse me (informal)"
+    },
+    {
+      "it": "sì",
+      "en": "yes"
+    },
+    {
+      "it": "no",
+      "en": "no"
+    },
+    {
+      "it": "e",
+      "en": "and"
+    },
+    {
+      "it": "tu",
+      "en": "you (informal)"
+    },
+    {
+      "it": "lei",
+      "en": "you (formal) / she"
+    }
+  ],
+  "reading": {
+    "title": "Al caffè",
+    "text": "Anna: Buongiorno! Mi chiamo Anna. E tu, come ti chiami?\nMarco: Ciao, Anna! Io sono Marco. Piacere!\nAnna: Piacere! Come stai?\nMarco: Bene, grazie. E tu?\nAnna: Bene, grazie. Arrivederci, Marco!\nMarco: Arrivederci, Anna!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "essere: io sono, tu sei, lui/lei è",
+    "structuredInput": [
+      {
+        "prompt": "Marco dice: 'Io sono Marco.' Chi parla?",
+        "options": [
+          "Marco",
+          "Anna"
+        ],
+        "answer": "Marco"
+      },
+      {
+        "prompt": "Anna dice: 'Tu sei Marco.' Parla con...",
+        "options": [
+          "Marco",
+          "se stessa"
+        ],
+        "answer": "Marco"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "How do you say 'good morning'?",
+      "options": [
+        "buongiorno",
+        "arrivederci",
+        "grazie"
+      ],
+      "answer": "buongiorno"
+    },
+    {
+      "type": "choice",
+      "prompt": "What does 'arrivederci' mean?",
+      "options": [
+        "hello",
+        "goodbye",
+        "please"
+      ],
+      "answer": "goodbye"
+    },
+    {
+      "type": "choice",
+      "prompt": "You meet someone and want to say 'nice to meet you'.",
+      "options": [
+        "prego",
+        "piacere",
+        "scusa"
+      ],
+      "answer": "piacere"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi ____ Anna.",
+      "options": [
+        "chiamo",
+        "sono",
+        "bene"
+      ],
+      "answer": "chiamo"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io ____ Marco.",
+      "options": [
+        "sono",
+        "chiami",
+        "stai"
+      ],
+      "answer": "sono"
+    },
+    {
+      "type": "gap",
+      "prompt": "Come ____ ? - Bene, grazie.",
+      "options": [
+        "stai",
+        "sono",
+        "chiamo"
+      ],
+      "answer": "stai"
+    },
+    {
+      "type": "choice",
+      "prompt": "Formal: 'What is your name?'",
+      "options": [
+        "come ti chiami?",
+        "come si chiama?",
+        "come stai?"
+      ],
+      "answer": "come si chiama?"
+    },
+    {
+      "type": "order",
+      "prompt": "Put in order: chiamo / Mi / Marco",
+      "answer": "Mi chiamo Marco"
     }
   ],
   "assets": []

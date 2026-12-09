@@ -7,6 +7,30 @@ import json, os, sys, glob
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 REQ = ["id", "displayName", "nativeName", "ttsLocale", "sttLocale", "enabledLevels"]
 
+def level_cfg(root):
+    try: return json.load(open(os.path.join(root, "config", "levels.json")))["levels"]
+    except Exception: return {}
+
+def check_unit(path, unit, lv):
+    out = []
+    root = path.split("languages/")[0] or "."
+    cfg = level_cfg(root).get(lv)
+    text = (unit.get("reading") or {}).get("text")
+    if text and cfg:
+        n = len(text.split())
+        lo, hi = cfg["readingWords"]
+        if not (lo <= n <= hi): out.append(f"{path}: reading has {n} words, level {lv} allows {lo}-{hi}")
+        if not unit["reading"].get("source") or not unit["reading"].get("licence"):
+            out.append(f"{path}: reading needs source and licence")
+        vocab = " ".join(v["it"] if "it" in v else "" for v in unit.get("vocab", [])).lower()
+    for i, ex in enumerate(unit.get("exercises", [])):
+        if "answer" not in ex: out.append(f"{path}: exercise {i} has no answer")
+        if ex.get("type") in ("choice", "gap") and ex.get("answer") not in ex.get("options", []):
+            out.append(f"{path}: exercise {i} answer not in options")
+    for i, ex in enumerate(unit.get("grammarNote", {}).get("structuredInput", [])):
+        if ex.get("answer") not in ex.get("options", []): out.append(f"{path}: structured input {i} answer not in options")
+    return out
+
 def lint(root):
     errs = []
     langs = sorted(d for d in glob.glob(os.path.join(root, "languages", "*")) if os.path.isdir(d))
@@ -39,6 +63,7 @@ def lint(root):
             if lv not in LEVELS: errs.append(f"{u}: level folder {lv} unknown")
             if unit.get("language") != code: errs.append(f"{u}: language field != {code}")
             if unit.get("level") != lv: errs.append(f"{u}: level field != folder {lv}")
+            errs += check_unit(u, unit, lv)
             for a in unit.get("assets", []):
                 if not a.startswith(f"languages/{code}/assets/"):
                     errs.append(f"{u}: asset {a} is outside languages/{code}/assets/")
