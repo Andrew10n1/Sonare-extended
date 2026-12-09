@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u09",
+  "language": "it",
+  "level": "A1",
+  "title": "La mia casa",
+  "canDo": "Describe your home",
+  "vocab": [
+    {
+      "it": "la casa",
+      "en": "house, home"
+    },
+    {
+      "it": "l'appartamento",
+      "en": "flat"
+    },
+    {
+      "it": "la cucina",
+      "en": "kitchen"
+    },
+    {
+      "it": "il bagno",
+      "en": "bathroom"
+    },
+    {
+      "it": "la camera da letto",
+      "en": "bedroom"
+    },
+    {
+      "it": "il soggiorno",
+      "en": "living room"
+    },
+    {
+      "it": "il balcone",
+      "en": "balcony"
+    },
+    {
+      "it": "il tavolo",
+      "en": "table"
+    },
+    {
+      "it": "la sedia",
+      "en": "chair"
+    },
+    {
+      "it": "il letto",
+      "en": "bed"
+    },
+    {
+      "it": "il divano",
+      "en": "sofa"
+    },
+    {
+      "it": "l'armadio",
+      "en": "wardrobe"
+    },
+    {
+      "it": "sul tavolo",
+      "en": "on the table"
+    },
+    {
+      "it": "sotto",
+      "en": "under"
+    },
+    {
+      "it": "dentro",
+      "en": "inside"
+    },
+    {
+      "it": "fuori",
+      "en": "outside"
+    },
+    {
+      "it": "grande",
+      "en": "big"
+    },
+    {
+      "it": "piccolo",
+      "en": "small"
+    },
+    {
+      "it": "ci sono",
+      "en": "there are"
+    },
+    {
+      "it": "al primo piano",
+      "en": "on the first floor"
+    }
+  ],
+  "reading": {
+    "title": "La mia casa",
+    "text": "Abito in un appartamento al primo piano. L'appartamento è piccolo ma molto luminoso. Ci sono tre stanze: la camera da letto, il soggiorno e la cucina. C'è anche un bagno e un balcone. Nel soggiorno ci sono un divano e un tavolo. Sul tavolo c'è una pianta verde. La cucina è piccola, ma mi piace molto. Nella camera da letto c'è un letto grande e un armadio. Amo la mia casa.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "C'è + singular, ci sono + plural. Place words: sul tavolo, nella camera, sotto il letto.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Ci sono tre stanze.' Quante stanze ci sono?",
+        "options": [
+          "tre",
+          "due"
+        ],
+        "answer": "tre"
+      },
+      {
+        "prompt": "Il testo dice: 'L'appartamento è piccolo.' L'appartamento è...",
+        "options": [
+          "piccolo",
+          "grande"
+        ],
+        "answer": "piccolo"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Il soggiorno' is...",
+      "options": [
+        "the living room",
+        "the bathroom",
+        "the balcony"
+      ],
+      "answer": "the living room"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Sotto' means...",
+      "options": [
+        "under",
+        "inside",
+        "outside"
+      ],
+      "answer": "under"
+    },
+    {
+      "type": "gap",
+      "prompt": "Nella cucina ____ un tavolo.",
+      "options": [
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answer": "c'è"
+    },
+    {
+      "type": "gap",
+      "prompt": "Nel soggiorno ____ due sedie.",
+      "options": [
+        "ci sono",
+        "c'è",
+        "è"
+      ],
+      "answer": "ci sono"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il libro è ____ tavolo.",
+      "options": [
+        "sul",
+        "sotto il letto",
+        "in"
+      ],
+      "answer": "sul"
+    },
+    {
+      "type": "choice",
+      "prompt": "Say: I live on the first floor.",
+      "options": [
+        "Abito al primo piano.",
+        "Ho il primo piano.",
+        "Sono primo piano."
+      ],
+      "answer": "Abito al primo piano."
+    }
+  ]
+}

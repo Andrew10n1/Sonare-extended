@@ -1,0 +1,178 @@
+{
+  "id": "it-a1-u08",
+  "language": "it",
+  "level": "A1",
+  "title": "Al negozio",
+  "canDo": "Buy things, say what you like",
+  "vocab": [
+    {
+      "it": "la maglietta",
+      "en": "T-shirt"
+    },
+    {
+      "it": "i pantaloni",
+      "en": "trousers"
+    },
+    {
+      "it": "la giacca",
+      "en": "jacket"
+    },
+    {
+      "it": "le scarpe",
+      "en": "shoes"
+    },
+    {
+      "it": "la taglia",
+      "en": "size"
+    },
+    {
+      "it": "il colore",
+      "en": "colour"
+    },
+    {
+      "it": "rosso",
+      "en": "red"
+    },
+    {
+      "it": "blu",
+      "en": "blue"
+    },
+    {
+      "it": "nero",
+      "en": "black"
+    },
+    {
+      "it": "bianco",
+      "en": "white"
+    },
+    {
+      "it": "verde",
+      "en": "green"
+    },
+    {
+      "it": "questo",
+      "en": "this"
+    },
+    {
+      "it": "quello",
+      "en": "that"
+    },
+    {
+      "it": "mi piace",
+      "en": "I like it"
+    },
+    {
+      "it": "non mi piace",
+      "en": "I do not like it"
+    },
+    {
+      "it": "provare",
+      "en": "to try on"
+    },
+    {
+      "it": "posso provare?",
+      "en": "may I try it on?"
+    },
+    {
+      "it": "costa troppo",
+      "en": "it costs too much"
+    },
+    {
+      "it": "è in offerta",
+      "en": "it is on sale"
+    },
+    {
+      "it": "lo prendo",
+      "en": "I will take it"
+    }
+  ],
+  "reading": {
+    "title": "Al negozio",
+    "text": "Anna è in un negozio di vestiti. Cerca una giacca nera. La commessa dice: Questa giacca è molto bella. Anna chiede: Quanto costa? La giacca costa novanta euro. Anna dice: Costa troppo. La commessa risponde: Ma questa blu è in offerta, costa sessanta euro. Anna prova la giacca blu. La taglia è giusta e il colore le piace molto. Alla fine dice: Mi piace! Lo prendo. Poi paga e dice grazie.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Mi piace + singular noun: Mi piace la giacca. Questo/quello agree with the noun: questa giacca, quello zaino.",
+    "structuredInput": [
+      {
+        "prompt": "Anna dice: 'Costa troppo.' Per Anna la giacca nera è...",
+        "options": [
+          "cara",
+          "economica"
+        ],
+        "answer": "cara"
+      },
+      {
+        "prompt": "Anna dice: 'Lo prendo.' Anna...",
+        "options": [
+          "compra",
+          "lascia"
+        ],
+        "answer": "compra"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Le scarpe' means...",
+      "options": [
+        "shoes",
+        "trousers",
+        "jacket"
+      ],
+      "answer": "shoes"
+    },
+    {
+      "type": "choice",
+      "prompt": "Ask to try something on:",
+      "options": [
+        "Posso provare?",
+        "Quanto costa?",
+        "Dov'è?"
+      ],
+      "answer": "Posso provare?"
+    },
+    {
+      "type": "gap",
+      "prompt": "Questa giacca ____ molto bella.",
+      "options": [
+        "è",
+        "sei",
+        "ho"
+      ],
+      "answer": "è"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi ____ il colore blu.",
+      "options": [
+        "piace",
+        "piaci",
+        "piacciono"
+      ],
+      "answer": "piace"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quanto ____ la maglietta?",
+      "options": [
+        "costa",
+        "chiamo",
+        "vado"
+      ],
+      "answer": "costa"
+    },
+    {
+      "type": "choice",
+      "prompt": "'È in offerta' means...",
+      "options": [
+        "it is on sale",
+        "it is too big",
+        "it is red"
+      ],
+      "answer": "it is on sale"
+    }
+  ]
+}
