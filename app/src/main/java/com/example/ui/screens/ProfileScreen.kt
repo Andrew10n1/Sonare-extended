@@ -130,6 +130,7 @@ fun ProfileScreen(
     /** §47.10: library areas — Wortschatz, Lesezeichen, Verlauf, Notizen, Wiederholung. */
     onOpenLibraryArea: (String) -> Unit = {},
     onOpenProgress: () -> Unit = {},
+    onOpenLanguageUnits: () -> Unit = {},
     onToggleInterest: (String) -> Unit,
     onSaveLearnerProfile: (String) -> Unit,
     onRetryOfflineAssessments: () -> Unit,
@@ -534,6 +535,14 @@ fun ProfileScreen(
                             }
                         )
                     }
+                }
+                if (currentTrack.language.code != "de") {
+                    SelectablePill(
+                        label = "Start " + currentTrack.key.uppercase() + " units",
+                        selected = true,
+                        palette = palette,
+                        onClick = onOpenLanguageUnits
+                    )
                 }
             }
 

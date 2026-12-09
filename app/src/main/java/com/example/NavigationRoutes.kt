@@ -14,6 +14,8 @@ object NavRoutes {
     const val ACTION_OPEN_REVIEWS = "com.example.OPEN_REVIEWS"
 }
 const val ROUTE_PROFILE = "profile"
+/** Sonare Extended: units of the selected language and level (Italian A1 first). */
+const val ROUTE_LANGUAGE_UNITS = "language_units"
 const val ROUTE_EXPLORE = "explore"
 const val ROUTE_LESESAAL = "lesesaal"
 // Four-destination shell (30 Nov 2026 redesign): the personal library is a

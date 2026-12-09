@@ -15,6 +15,8 @@ android {
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   sourceSets {
+    // Language packs (languages/<code>/...) ship as assets: it/content/A1/unit-01.json etc.
+    getByName("main").assets.directories.add("$rootDir/languages")
     getByName("androidTest").assets.directories.add("$rootDir/data-local/schemas")
   }
 

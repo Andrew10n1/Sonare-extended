@@ -800,6 +800,10 @@ fun GermanC1AppRoot(
                         )
                     }
 
+                    composable(ROUTE_LANGUAGE_UNITS) {
+                        com.example.ui.screens.LanguageUnitsScreen(onBack = { popOrGoHome() })
+                    }
+
                     composable(ROUTE_FLASHCARDS) {
                         com.example.ui.screens.FlashcardScreen(
                             onBack = { popOrGoHome() },
@@ -1741,6 +1745,7 @@ fun GermanC1AppRoot(
                                     }
                                 },
                                 onOpenProgress = { openSubScreen(ROUTE_FORTSCHRITT) },
+                                onOpenLanguageUnits = { openSubScreen(ROUTE_LANGUAGE_UNITS) },
                                 onToggleInterest = viewModel::toggleContentInterest,
                                 onSaveLearnerProfile = viewModel::saveLearnerProfile,
                                 onRetryOfflineAssessments = viewModel::retryOfflineAssessments,
