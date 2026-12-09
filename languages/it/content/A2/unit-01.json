@@ -1,0 +1,195 @@
+{
+  "id": "it-a2-u01",
+  "language": "it",
+  "level": "A2",
+  "title": "Un weekend a Roma",
+  "canDo": "Narrate yesterday and last week",
+  "vocab": [
+    {
+      "it": "sono andato/a",
+      "en": "I went"
+    },
+    {
+      "it": "sono arrivato/a",
+      "en": "I arrived"
+    },
+    {
+      "it": "sono tornato/a",
+      "en": "I came back"
+    },
+    {
+      "it": "sono partito/a",
+      "en": "I left"
+    },
+    {
+      "it": "sono stato/a",
+      "en": "I was"
+    },
+    {
+      "it": "ho visto",
+      "en": "I saw"
+    },
+    {
+      "it": "ho preso",
+      "en": "I took"
+    },
+    {
+      "it": "ho fatto",
+      "en": "I did, made"
+    },
+    {
+      "it": "ho scritto",
+      "en": "I wrote"
+    },
+    {
+      "it": "ho letto",
+      "en": "I read"
+    },
+    {
+      "it": "ho bevuto",
+      "en": "I drank"
+    },
+    {
+      "it": "ho aperto",
+      "en": "I opened"
+    },
+    {
+      "it": "il museo",
+      "en": "museum"
+    },
+    {
+      "it": "la chiesa",
+      "en": "church"
+    },
+    {
+      "it": "il viaggio",
+      "en": "trip"
+    },
+    {
+      "it": "la settimana scorsa",
+      "en": "last week"
+    },
+    {
+      "it": "due giorni fa",
+      "en": "two days ago"
+    },
+    {
+      "it": "all'inizio",
+      "en": "at the beginning"
+    },
+    {
+      "it": "alla fine",
+      "en": "in the end"
+    },
+    {
+      "it": "purtroppo",
+      "en": "unfortunately"
+    },
+    {
+      "it": "per fortuna",
+      "en": "luckily"
+    },
+    {
+      "it": "perdere",
+      "en": "to lose, miss"
+    }
+  ],
+  "reading": {
+    "title": "Un weekend a Roma",
+    "text": "La settimana scorsa sono andata a Roma con la mia amica Giulia. Siamo partite venerdì sera con il treno e siamo arrivate in albergo a mezzanotte. Il sabato mattina ci siamo alzate presto, abbiamo fatto colazione e abbiamo preso la metropolitana fino al Colosseo. Abbiamo visto il Foro Romano e poi abbiamo mangiato una pizza in una piccola trattoria. Nel pomeriggio siamo state al museo, ma purtroppo abbiamo perso un'ora in fila. La sera abbiamo fatto una lunga passeggiata in centro e abbiamo bevuto un caffè vicino alla fontana di Trevi. Domenica ho scritto una cartolina a mia madre e poi siamo tornate a casa. Per fortuna il tempo è stato bellissimo e il viaggio è stato tranquillo. Alla fine eravamo stanche, ma molto contente.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Passato prossimo: verbs of movement and state take essere and agree with the subject (sono andata, siamo partite); most others take avere (ho visto). Irregular participles: fatto, preso, scritto, letto, aperto, bevuto.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Siamo partite venerdì sera.' Chi è partita?",
+        "options": [
+          "Giulia e l'autrice",
+          "solo la madre"
+        ],
+        "answer": "Giulia e l'autrice"
+      },
+      {
+        "prompt": "Il testo dice: 'Abbiamo perso un'ora in fila.' Dove?",
+        "options": [
+          "al museo",
+          "in albergo"
+        ],
+        "answer": "al museo"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Which auxiliary: 'Io ____ andata a Roma.'",
+      "options": [
+        "sono",
+        "ho"
+      ],
+      "answer": "sono"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ieri ____ una pizza.",
+      "options": [
+        "ho mangiato",
+        "sono mangiato",
+        "mangio"
+      ],
+      "answer": "ho mangiato"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi ____ arrivate a mezzanotte.",
+      "options": [
+        "siamo",
+        "abbiamo",
+        "sono"
+      ],
+      "answer": "siamo"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ho ____ una cartolina. (scrivere)",
+      "options": [
+        "scritto",
+        "scrivuto",
+        "scritta"
+      ],
+      "answer": "scritto"
+    },
+    {
+      "type": "gap",
+      "prompt": "Che cosa hai ____ ? (fare)",
+      "options": [
+        "fatto",
+        "fato",
+        "facciuto"
+      ],
+      "answer": "fatto"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Per fortuna' means...",
+      "options": [
+        "luckily",
+        "unfortunately",
+        "in the end"
+      ],
+      "answer": "luckily"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Due giorni fa' means...",
+      "options": [
+        "two days ago",
+        "in two days",
+        "every two days"
+      ],
+      "answer": "two days ago"
+    }
+  ]
+}

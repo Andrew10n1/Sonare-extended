@@ -1,0 +1,195 @@
+{
+  "id": "it-a2-u02",
+  "language": "it",
+  "level": "A2",
+  "title": "Quando ero piccolo",
+  "canDo": "Describe how things used to be",
+  "vocab": [
+    {
+      "it": "l'infanzia",
+      "en": "childhood"
+    },
+    {
+      "it": "da piccolo",
+      "en": "as a child"
+    },
+    {
+      "it": "una volta",
+      "en": "once, in the past"
+    },
+    {
+      "it": "di solito",
+      "en": "usually"
+    },
+    {
+      "it": "spesso",
+      "en": "often"
+    },
+    {
+      "it": "sempre",
+      "en": "always"
+    },
+    {
+      "it": "mai",
+      "en": "never"
+    },
+    {
+      "it": "ero",
+      "en": "I was"
+    },
+    {
+      "it": "avevo",
+      "en": "I had"
+    },
+    {
+      "it": "abitavo",
+      "en": "I lived"
+    },
+    {
+      "it": "giocavo",
+      "en": "I played"
+    },
+    {
+      "it": "andavo",
+      "en": "I went"
+    },
+    {
+      "it": "mi piaceva",
+      "en": "I liked"
+    },
+    {
+      "it": "il nonno",
+      "en": "grandfather"
+    },
+    {
+      "it": "la nonna",
+      "en": "grandmother"
+    },
+    {
+      "it": "il cortile",
+      "en": "courtyard"
+    },
+    {
+      "it": "il paese",
+      "en": "village"
+    },
+    {
+      "it": "la bicicletta",
+      "en": "bicycle"
+    },
+    {
+      "it": "d'estate",
+      "en": "in summer"
+    },
+    {
+      "it": "ogni domenica",
+      "en": "every Sunday"
+    },
+    {
+      "it": "allora",
+      "en": "back then"
+    },
+    {
+      "it": "mi ricordo",
+      "en": "I remember"
+    }
+  ],
+  "reading": {
+    "title": "Quando ero piccolo",
+    "text": "Quando ero piccolo abitavo in un paese vicino a Bologna. Ogni estate andavo dai nonni in campagna. La casa dei nonni era grande e aveva un cortile con un albero di fichi. Di solito mi svegliavo presto, perché la nonna preparava la colazione e il profumo del pane arrivava fino alla mia camera. Dopo colazione giocavo in cortile con mio cugino oppure andavamo in bicicletta fino al fiume. Il nonno raccontava sempre storie divertenti e noi ridevamo molto. Non avevamo il telefono e non guardavamo la televisione tutto il giorno, ma non ci annoiavamo mai. Ogni domenica mangiavamo tutti insieme sotto l'albero. Mi ricordo ancora il sapore della pasta fatta in casa. Allora la vita era semplice e io ero molto felice.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Imperfetto for habits and descriptions in the past: -are → -avo (giocavo), -ere → -evo (avevo), -ire → -ivo (dormivo). Irregular: essere → ero, fare → facevo.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Ogni estate andavo dai nonni.' Quando?",
+        "options": [
+          "in estate",
+          "in inverno"
+        ],
+        "answer": "in estate"
+      },
+      {
+        "prompt": "Il testo dice: 'Non ci annoiavamo mai.' I bambini...",
+        "options": [
+          "si divertivano",
+          "si annoiavano"
+        ],
+        "answer": "si divertivano"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The imperfetto of 'abitare' (io):",
+      "options": [
+        "abitavo",
+        "abitato",
+        "abito"
+      ],
+      "answer": "abitavo"
+    },
+    {
+      "type": "gap",
+      "prompt": "Da piccolo ____ in bicicletta ogni giorno.",
+      "options": [
+        "andavo",
+        "sono andato",
+        "vado"
+      ],
+      "answer": "andavo"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quando ____ piccola, avevo i capelli lunghi.",
+      "options": [
+        "ero",
+        "sono",
+        "fui stata"
+      ],
+      "answer": "ero"
+    },
+    {
+      "type": "gap",
+      "prompt": "La nonna ____ il pane ogni mattina.",
+      "options": [
+        "preparava",
+        "ha preparato",
+        "prepara"
+      ],
+      "answer": "preparava"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Una volta' means...",
+      "options": [
+        "once, in the past",
+        "one time only tomorrow",
+        "at once"
+      ],
+      "answer": "once, in the past"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Mi ricordo' means...",
+      "options": [
+        "I remember",
+        "I forget",
+        "I return"
+      ],
+      "answer": "I remember"
+    },
+    {
+      "type": "choice",
+      "prompt": "Which describes a habit in the past?",
+      "options": [
+        "Ogni domenica mangiavamo insieme.",
+        "Domenica abbiamo mangiato insieme."
+      ],
+      "answer": "Ogni domenica mangiavamo insieme."
+    }
+  ]
+}
