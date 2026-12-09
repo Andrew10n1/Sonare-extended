@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u07",
+  "language": "it",
+  "level": "A2",
+  "title": "In albergo",
+  "canDo": "Book a room, ask for information",
+  "vocab": [
+    {
+      "it": "la camera singola",
+      "en": "single room"
+    },
+    {
+      "it": "la camera doppia",
+      "en": "double room"
+    },
+    {
+      "it": "la prenotazione",
+      "en": "reservation"
+    },
+    {
+      "it": "la notte",
+      "en": "night"
+    },
+    {
+      "it": "la colazione inclusa",
+      "en": "breakfast included"
+    },
+    {
+      "it": "il piano",
+      "en": "floor"
+    },
+    {
+      "it": "l'ascensore",
+      "en": "lift"
+    },
+    {
+      "it": "la chiave",
+      "en": "key"
+    },
+    {
+      "it": "il wi-fi",
+      "en": "Wi-Fi"
+    },
+    {
+      "it": "la password",
+      "en": "password"
+    },
+    {
+      "it": "il check-in",
+      "en": "check-in"
+    },
+    {
+      "it": "il check-out",
+      "en": "check-out"
+    },
+    {
+      "it": "mi può dare...?",
+      "en": "can you give me...?"
+    },
+    {
+      "it": "ci sono camere libere?",
+      "en": "are there free rooms?"
+    },
+    {
+      "it": "a che ora?",
+      "en": "at what time?"
+    },
+    {
+      "it": "le ho prenotato",
+      "en": "I booked for you"
+    },
+    {
+      "it": "gli ho scritto",
+      "en": "I wrote to him"
+    },
+    {
+      "it": "ci vuole",
+      "en": "it takes"
+    },
+    {
+      "it": "vicino alla stazione",
+      "en": "near the station"
+    },
+    {
+      "it": "il prezzo per notte",
+      "en": "price per night"
+    }
+  ],
+  "reading": {
+    "title": "In albergo",
+    "text": "Buonasera, ho prenotato una camera doppia per tre notti a nome Rossi. Ho scritto all'albergo due settimane fa e mi hanno risposto subito. Il receptionist controlla il computer e mi dice: Sì, signora, la sua camera è al terzo piano. Le do la chiave e le spiego tutto. La colazione è inclusa nel prezzo e si serve dalle sette alle dieci. Il wi-fi è gratuito: le scrivo la password su questo foglio. Gli chiedo: A che ora devo lasciare la camera? Mi risponde: Il check-out è entro le undici. Poi chiedo come arrivare in centro. Mi dice che ci vogliono dieci minuti a piedi e mi indica la strada sulla mappa. Lo ringrazio, prendo l'ascensore e vado in camera. È pulita, luminosa e molto tranquilla. Sono contenta di aver scelto questo albergo vicino alla stazione.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Indirect object pronouns (to him/her/me/us): mi, ti, gli, le, ci, vi, gli. Gli scrivo = I write to him. Le do la chiave = I give her the key. Ci vuole / ci vogliono = it takes (time).",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Ho prenotato per tre notti.' Quanto resta?",
+        "options": [
+          "tre notti",
+          "tre settimane"
+        ],
+        "answer": "tre notti"
+      },
+      {
+        "prompt": "Il testo dice: 'Il check-out è entro le undici.' Bisogna lasciare la camera...",
+        "options": [
+          "entro le 11",
+          "dopo le 11"
+        ],
+        "answer": "entro le 11"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Ho prenotato una camera' means...",
+      "options": [
+        "I booked a room",
+        "I cleaned a room",
+        "I left a room"
+      ],
+      "answer": "I booked a room"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il receptionist ____ dà la chiave. (a me)",
+      "options": [
+        "mi",
+        "gli",
+        "le"
+      ],
+      "answer": "mi"
+    },
+    {
+      "type": "gap",
+      "prompt": "Scrivo all'albergo: ____ scrivo una email. (to it/him)",
+      "options": [
+        "gli",
+        "li",
+        "lo"
+      ],
+      "answer": "gli"
+    },
+    {
+      "type": "gap",
+      "prompt": "Per arrivare in centro ____ dieci minuti.",
+      "options": [
+        "ci vogliono",
+        "ci vuole",
+        "si voglio"
+      ],
+      "answer": "ci vogliono"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Il piano' in a hotel is...",
+      "options": [
+        "the floor",
+        "the plan",
+        "the key"
+      ],
+      "answer": "the floor"
+    },
+    {
+      "type": "choice",
+      "prompt": "Ask whether there are rooms:",
+      "options": [
+        "Ci sono camere libere?",
+        "Sono camere libere?",
+        "Ho camere libere?"
+      ],
+      "answer": "Ci sono camere libere?"
+    }
+  ]
+}

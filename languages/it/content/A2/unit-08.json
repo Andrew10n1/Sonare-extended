@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u08",
+  "language": "it",
+  "level": "A2",
+  "title": "Che tempo fa?",
+  "canDo": "Talk about weather and seasons",
+  "vocab": [
+    {
+      "it": "il tempo",
+      "en": "weather"
+    },
+    {
+      "it": "fa caldo",
+      "en": "it is hot"
+    },
+    {
+      "it": "fa freddo",
+      "en": "it is cold"
+    },
+    {
+      "it": "piove",
+      "en": "it rains"
+    },
+    {
+      "it": "nevica",
+      "en": "it snows"
+    },
+    {
+      "it": "c'è il sole",
+      "en": "it is sunny"
+    },
+    {
+      "it": "c'è vento",
+      "en": "it is windy"
+    },
+    {
+      "it": "è nuvoloso",
+      "en": "it is cloudy"
+    },
+    {
+      "it": "la pioggia",
+      "en": "rain"
+    },
+    {
+      "it": "la neve",
+      "en": "snow"
+    },
+    {
+      "it": "la primavera",
+      "en": "spring"
+    },
+    {
+      "it": "l'estate",
+      "en": "summer"
+    },
+    {
+      "it": "l'autunno",
+      "en": "autumn"
+    },
+    {
+      "it": "l'inverno",
+      "en": "winter"
+    },
+    {
+      "it": "gennaio",
+      "en": "January"
+    },
+    {
+      "it": "luglio",
+      "en": "July"
+    },
+    {
+      "it": "dicembre",
+      "en": "December"
+    },
+    {
+      "it": "stare + gerundio",
+      "en": "to be doing"
+    },
+    {
+      "it": "sta nevicando",
+      "en": "it is snowing (right now)"
+    },
+    {
+      "it": "la previsione",
+      "en": "forecast"
+    }
+  ],
+  "reading": {
+    "title": "Che tempo fa?",
+    "text": "In Italia il tempo cambia molto da nord a sud. In inverno a Milano fa freddo e spesso nevica, mentre in Sicilia di solito ci sono quindici gradi e c'è il sole. La primavera è la mia stagione preferita: fa bel tempo, gli alberi sono in fiore e le giornate diventano più lunghe. D'estate fa molto caldo, soprattutto a luglio e ad agosto, e molte persone vanno al mare. In autunno piove spesso e la sera fa fresco. Oggi sto guardando la previsione del tempo: domani sarà nuvoloso, nel pomeriggio pioverà e ci sarà un po' di vento. Per questo ho deciso di non andare in montagna. Mentre guardo fuori dalla finestra, sta cominciando a piovere. Resto a casa, preparo un tè caldo e leggo un libro.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Weather uses fare and impersonal verbs: fa caldo, fa freddo, piove, nevica, c'è il sole. Stare + gerund shows an action in progress: sto leggendo, sta piovendo, stiamo mangiando.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'In Sicilia ci sono quindici gradi.' Là in inverno...",
+        "options": [
+          "non fa molto freddo",
+          "nevica sempre"
+        ],
+        "answer": "non fa molto freddo"
+      },
+      {
+        "prompt": "Il testo dice: 'Domani pioverà.' Il narratore...",
+        "options": [
+          "resta a casa",
+          "va in montagna"
+        ],
+        "answer": "resta a casa"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "'Fa freddo' means...",
+      "options": [
+        "it is cold",
+        "it is far",
+        "he does cold"
+      ],
+      "answer": "it is cold"
+    },
+    {
+      "type": "gap",
+      "prompt": "In inverno ____ spesso.",
+      "options": [
+        "nevica",
+        "nevicano",
+        "neve"
+      ],
+      "answer": "nevica"
+    },
+    {
+      "type": "gap",
+      "prompt": "Adesso io ____ leggendo un libro.",
+      "options": [
+        "sto",
+        "sono",
+        "faccio"
+      ],
+      "answer": "sto"
+    },
+    {
+      "type": "gap",
+      "prompt": "Che tempo ____ oggi?",
+      "options": [
+        "fa",
+        "è",
+        "ha"
+      ],
+      "answer": "fa"
+    },
+    {
+      "type": "choice",
+      "prompt": "Which is a season?",
+      "options": [
+        "l'autunno",
+        "il vento",
+        "la neve"
+      ],
+      "answer": "l'autunno"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Sta piovendo' means...",
+      "options": [
+        "it is raining now",
+        "it will rain",
+        "it rained"
+      ],
+      "answer": "it is raining now"
+    }
+  ]
+}
