@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u05",
+  "language": "it",
+  "level": "A2",
+  "title": "Al mercato",
+  "canDo": "Shop for food, compare prices",
+  "vocab": [
+    {
+      "it": "il mercato",
+      "en": "market"
+    },
+    {
+      "it": "la frutta",
+      "en": "fruit"
+    },
+    {
+      "it": "la verdura",
+      "en": "vegetables"
+    },
+    {
+      "it": "il formaggio",
+      "en": "cheese"
+    },
+    {
+      "it": "la carne",
+      "en": "meat"
+    },
+    {
+      "it": "il pesce",
+      "en": "fish"
+    },
+    {
+      "it": "un chilo di",
+      "en": "a kilo of"
+    },
+    {
+      "it": "un etto di",
+      "en": "100 grams of"
+    },
+    {
+      "it": "fresco",
+      "en": "fresh"
+    },
+    {
+      "it": "più caro",
+      "en": "more expensive"
+    },
+    {
+      "it": "meno caro",
+      "en": "cheaper"
+    },
+    {
+      "it": "il migliore",
+      "en": "the best"
+    },
+    {
+      "it": "costare",
+      "en": "to cost"
+    },
+    {
+      "it": "lo prendo",
+      "en": "I'll take it"
+    },
+    {
+      "it": "li prendo",
+      "en": "I'll take them"
+    },
+    {
+      "it": "ne vorrei due",
+      "en": "I'd like two of them"
+    },
+    {
+      "it": "un po' di",
+      "en": "some, a little"
+    },
+    {
+      "it": "qualcos'altro?",
+      "en": "anything else?"
+    },
+    {
+      "it": "lo sconto",
+      "en": "discount"
+    },
+    {
+      "it": "il resto",
+      "en": "change"
+    }
+  ],
+  "reading": {
+    "title": "Al mercato",
+    "text": "Sabato mattina vado sempre al mercato vicino a casa. Là la frutta e la verdura sono più fresche che al supermercato e spesso costano meno. Oggi voglio comprare delle mele e dei pomodori. Chiedo al venditore: Quanto costano le mele? Lui risponde: Due euro al chilo, sono le migliori della zona. Le prendo, dico io, e ne vorrei un chilo. Poi vedo i pomodori: sono più cari delle mele, ma sembrano molto buoni, quindi li prendo. Compro anche un po' di formaggio e un etto di prosciutto. Il venditore mi chiede: Qualcos'altro? Io rispondo: No, grazie, è tutto. Pago dieci euro e il venditore mi dà il resto. Torno a casa contenta con le borse piene e preparo un bel pranzo.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Direct object pronouns replace a noun already mentioned: lo (m.sg), la (f.sg), li (m.pl), le (f.pl). Le mele? Le prendo. Ne = some of it/them: Ne vorrei due. Comparative: più caro di, meno caro di.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Le mele costano due euro al chilo.' Le mele sono...",
+        "options": [
+          "economiche",
+          "carissime"
+        ],
+        "answer": "economiche"
+      },
+      {
+        "prompt": "Il testo dice: 'I pomodori sono più cari delle mele.' Costano...",
+        "options": [
+          "di più",
+          "di meno"
+        ],
+        "answer": "di più"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Replace the noun: 'Compro i pomodori.' → '____ compro.'",
+      "options": [
+        "Li",
+        "Le",
+        "Lo"
+      ],
+      "answer": "Li"
+    },
+    {
+      "type": "gap",
+      "prompt": "Le mele? ____ prendo.",
+      "options": [
+        "Le",
+        "Li",
+        "La"
+      ],
+      "answer": "Le"
+    },
+    {
+      "type": "gap",
+      "prompt": "Vorrei un chilo di mele. ____ vorrei un chilo.",
+      "options": [
+        "Ne",
+        "Lo",
+        "Li"
+      ],
+      "answer": "Ne"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il pesce costa ____ della carne.",
+      "options": [
+        "di più",
+        "più che",
+        "meno più"
+      ],
+      "answer": "di più"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Un etto' is...",
+      "options": [
+        "100 grams",
+        "a kilo",
+        "a litre"
+      ],
+      "answer": "100 grams"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Qualcos'altro?' means...",
+      "options": [
+        "Anything else?",
+        "How much?",
+        "Which one?"
+      ],
+      "answer": "Anything else?"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "it-a2-u06",
+  "language": "it",
+  "level": "A2",
+  "title": "A cena fuori",
+  "canDo": "Order a full meal, make requests",
+  "vocab": [
+    {
+      "it": "il menù",
+      "en": "menu"
+    },
+    {
+      "it": "l'antipasto",
+      "en": "starter"
+    },
+    {
+      "it": "il primo",
+      "en": "first course (pasta, rice)"
+    },
+    {
+      "it": "il secondo",
+      "en": "main course"
+    },
+    {
+      "it": "il contorno",
+      "en": "side dish"
+    },
+    {
+      "it": "il dolce",
+      "en": "dessert"
+    },
+    {
+      "it": "il vino della casa",
+      "en": "house wine"
+    },
+    {
+      "it": "prenotare un tavolo",
+      "en": "to book a table"
+    },
+    {
+      "it": "potrei avere...?",
+      "en": "could I have...?"
+    },
+    {
+      "it": "vorrei",
+      "en": "I would like"
+    },
+    {
+      "it": "mi porta...?",
+      "en": "could you bring me...?"
+    },
+    {
+      "it": "senza",
+      "en": "without"
+    },
+    {
+      "it": "al sangue",
+      "en": "rare"
+    },
+    {
+      "it": "ben cotto",
+      "en": "well done"
+    },
+    {
+      "it": "il conto, per favore",
+      "en": "the bill, please"
+    },
+    {
+      "it": "è compreso il servizio?",
+      "en": "is service included?"
+    },
+    {
+      "it": "la mancia",
+      "en": "tip"
+    },
+    {
+      "it": "buon appetito",
+      "en": "enjoy your meal"
+    },
+    {
+      "it": "squisito",
+      "en": "delicious"
+    },
+    {
+      "it": "sono allergico a",
+      "en": "I am allergic to"
+    }
+  ],
+  "reading": {
+    "title": "A cena fuori",
+    "text": "Venerdì sera io e mia sorella abbiamo prenotato un tavolo in una trattoria del centro. Il cameriere ci ha portato il menù e ci ha chiesto: Che cosa prendete da bere? Abbiamo ordinato una bottiglia d'acqua e un quarto di vino della casa. Come antipasto abbiamo preso un tagliere di formaggi. Poi io ho scelto le tagliatelle al ragù e mia sorella, che è allergica alle noci, ha chiesto un risotto senza noci. Come secondo io avrei voluto il pesce, ma ho preso la carne, perché il pesce era finito. Potrei avere anche un contorno di verdure?, ho chiesto. Certo, ha risposto il cameriere. Tutto era squisito. Alla fine abbiamo diviso un dolce e abbiamo chiesto il conto. Il servizio era compreso, ma abbiamo lasciato una piccola mancia.",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Polite requests with the conditional: vorrei (I would like), potrei avere...? (could I have...?), mi porterebbe...? (would you bring me...?). Avrei voluto = I would have liked.",
+    "structuredInput": [
+      {
+        "prompt": "Il testo dice: 'Il pesce era finito.' L'autrice ha preso...",
+        "options": [
+          "la carne",
+          "il pesce"
+        ],
+        "answer": "la carne"
+      },
+      {
+        "prompt": "Il testo dice: 'La sorella è allergica alle noci.' Il risotto è...",
+        "options": [
+          "senza noci",
+          "con noci"
+        ],
+        "answer": "senza noci"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Politely ask for the bill:",
+      "options": [
+        "Il conto, per favore.",
+        "Dammi il conto!",
+        "Io conto."
+      ],
+      "answer": "Il conto, per favore."
+    },
+    {
+      "type": "gap",
+      "prompt": "____ avere un altro bicchiere?",
+      "options": [
+        "Potrei",
+        "Posso io",
+        "Potevo"
+      ],
+      "answer": "Potrei"
+    },
+    {
+      "type": "gap",
+      "prompt": "Un risotto ____ noci, per favore.",
+      "options": [
+        "senza",
+        "con senza",
+        "sotto"
+      ],
+      "answer": "senza"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il cameriere ci ____ il menù. (portare, passato prossimo)",
+      "options": [
+        "ha portato",
+        "porta ieri",
+        "portava ora"
+      ],
+      "answer": "ha portato"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Il secondo' on a menu is...",
+      "options": [
+        "the main course",
+        "the second glass",
+        "the side dish"
+      ],
+      "answer": "the main course"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Buon appetito' is said...",
+      "options": [
+        "before eating",
+        "when paying",
+        "when leaving"
+      ],
+      "answer": "before eating"
+    }
+  ]
+}
