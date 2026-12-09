@@ -1,0 +1,103 @@
+{
+  "language": "it",
+  "level": "A2",
+  "basis": "CEFR A2 can-do (Council of Europe 2020). First draft of order and content; vocabulary target 1500-2500 lemmas cumulative (design, see docs/research/LEVEL-NEEDS.md).",
+  "units": [
+    {
+      "id": "it-a2-u01",
+      "slug": "daily-life-past",
+      "canDo": "Narrate yesterday and last week",
+      "vocabThemes": "daily, life, past",
+      "grammarFocus": "passato prossimo con essere e avere, participi irregolari",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u02",
+      "slug": "childhood",
+      "canDo": "Describe how things used to be",
+      "vocabThemes": "childhood",
+      "grammarFocus": "imperfetto, expressions of habit",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u03",
+      "slug": "health",
+      "canDo": "Describe symptoms, see a doctor",
+      "vocabThemes": "health",
+      "grammarFocus": "parti del corpo, mi fa male, imperativo informale",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u04",
+      "slug": "future-plans",
+      "canDo": "Talk about plans and arrangements",
+      "vocabThemes": "future, plans",
+      "grammarFocus": "futuro semplice, stare per, pensare di",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u05",
+      "slug": "shopping-food",
+      "canDo": "Shop for food, compare prices",
+      "vocabThemes": "shopping, food",
+      "grammarFocus": "partitivo, pronomi diretti lo/la/li/le, comparativi",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u06",
+      "slug": "restaurant",
+      "canDo": "Order a full meal, make requests",
+      "vocabThemes": "restaurant",
+      "grammarFocus": "condizionale di cortesia, ne, quantita",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u07",
+      "slug": "travel-hotel",
+      "canDo": "Book a room, ask for information",
+      "vocabThemes": "travel, hotel",
+      "grammarFocus": "pronomi indiretti, preposizioni di luogo, ci",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u08",
+      "slug": "weather-seasons",
+      "canDo": "Talk about weather and seasons",
+      "vocabThemes": "weather, seasons",
+      "grammarFocus": "impersonali, stare + gerundio, mesi e stagioni",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u09",
+      "slug": "phone-email",
+      "canDo": "Write a short message, phone calls",
+      "vocabThemes": "phone, email",
+      "grammarFocus": "registro formale/informale, imperativo formale",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u10",
+      "slug": "city-life",
+      "canDo": "Describe your city, give advice",
+      "vocabThemes": "city, life",
+      "grammarFocus": "dovere/potere, consigli con dovresti, comparativi e superlativi",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u11",
+      "slug": "hobbies-media",
+      "canDo": "Talk about free time and media",
+      "vocabThemes": "hobbies, media",
+      "grammarFocus": "verbi riflessivi al passato, piacere (mi piacciono)",
+      "status": "planned"
+    },
+    {
+      "id": "it-a2-u12",
+      "slug": "review-a2",
+      "canDo": "Consolidate A2: short stories and messages",
+      "vocabThemes": "review, a2",
+      "grammarFocus": "passato prossimo vs imperfetto, pronomi",
+      "status": "planned"
+    }
+  ]
+}
