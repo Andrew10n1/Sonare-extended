@@ -6,3 +6,8 @@ Sonare-extended was seeded from Sonare main cc5e295 (Dec 8 2026). Sonare is only
 |---|---|---|---|
 | 2026-12-08 | cc5e295 | Seed baseline | yes (seed) |
 | 2026-12-09 | cc5e295 | Checked, Sonare main unchanged | nothing to port |
+| 2026-12-09 | cc5e295..b49a861 (26 commits) | CI retry also for 'Premature EOF' and failed SDK component installs (scripts/ci-gradle-retry.sh) | yes |
+| 2026-12-09 | b49a861 | Error report (core-diagnostics ErrorLog/ErrorReport, local report with preview, share, save) | later: language-neutral, port once Italian UI path is stable |
+| 2026-12-09 | b49a861 | SentenceLooper and podcast speed/loop controls | later: neutral player logic, needs Italian audio first |
+| 2026-12-09 | b49a861 | Feed-health workflow, APK size/dex perf gate, local dev loop scripts | later: useful CI hygiene, low priority |
+| 2026-12-09 | b49a861 | Gesprächspartner (AI conversation partner), free writing feedback on own text, grammar-pattern SRS (German catalog), Hören pool fix | no: German prompts and content. Ideas to redo for Italian later (conversation partner, own-text feedback) |
