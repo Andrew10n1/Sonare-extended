@@ -1,0 +1,174 @@
+{
+  "id": "it-a1-u03",
+  "language": "it",
+  "level": "A1",
+  "title": "I numeri e l'età",
+  "canDo": "Numbers 0-100, age, phone numbers",
+  "vocab": [
+    {
+      "it": "zero",
+      "en": "0"
+    },
+    {
+      "it": "uno",
+      "en": "1"
+    },
+    {
+      "it": "due",
+      "en": "2"
+    },
+    {
+      "it": "tre",
+      "en": "3"
+    },
+    {
+      "it": "quattro",
+      "en": "4"
+    },
+    {
+      "it": "cinque",
+      "en": "5"
+    },
+    {
+      "it": "sei",
+      "en": "6"
+    },
+    {
+      "it": "sette",
+      "en": "7"
+    },
+    {
+      "it": "otto",
+      "en": "8"
+    },
+    {
+      "it": "nove",
+      "en": "9"
+    },
+    {
+      "it": "dieci",
+      "en": "10"
+    },
+    {
+      "it": "venti",
+      "en": "20"
+    },
+    {
+      "it": "trenta",
+      "en": "30"
+    },
+    {
+      "it": "cento",
+      "en": "100"
+    },
+    {
+      "it": "quanti anni hai?",
+      "en": "how old are you? (informal)"
+    },
+    {
+      "it": "ho ... anni",
+      "en": "I am ... years old"
+    },
+    {
+      "it": "il numero di telefono",
+      "en": "phone number"
+    },
+    {
+      "it": "quanto costa?",
+      "en": "how much is it?"
+    },
+    {
+      "it": "euro",
+      "en": "euro"
+    },
+    {
+      "it": "hai",
+      "en": "you have"
+    }
+  ],
+  "reading": {
+    "title": "Quanti anni hai?",
+    "text": "Sara: Ciao Luca! Quanti anni hai?\nLuca: Ho venticinque anni. E tu?\nSara: Io ho trenta anni.\nLuca: Qual è il tuo numero di telefono?\nSara: È tre tre otto, uno due tre, quattro cinque sei.\nLuca: Grazie, Sara! Il caffè costa due euro.\nSara: Va bene, ciao!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "avere: io ho, tu hai, lui/lei ha (age uses avere, not essere)",
+    "structuredInput": [
+      {
+        "prompt": "Luca dice: 'Ho venticinque anni.' Luca ha...",
+        "options": [
+          "25 anni",
+          "52 anni"
+        ],
+        "answer": "25 anni"
+      },
+      {
+        "prompt": "Sara dice: 'Ho trenta anni.' Sara ha...",
+        "options": [
+          "30 anni",
+          "13 anni"
+        ],
+        "answer": "30 anni"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "How do you say 'I am 20 years old'?",
+      "options": [
+        "Ho venti anni.",
+        "Sono venti anni.",
+        "Ho venti."
+      ],
+      "answer": "Ho venti anni."
+    },
+    {
+      "type": "choice",
+      "prompt": "What number is 'sette'?",
+      "options": [
+        "7",
+        "6",
+        "17"
+      ],
+      "answer": "7"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quanti anni ____ ?",
+      "options": [
+        "hai",
+        "sei",
+        "ho"
+      ],
+      "answer": "hai"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io ____ trenta anni.",
+      "options": [
+        "ho",
+        "sono",
+        "hai"
+      ],
+      "answer": "ho"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Quanto costa?' asks...",
+      "options": [
+        "the price",
+        "the time",
+        "the age"
+      ],
+      "answer": "the price"
+    },
+    {
+      "type": "order",
+      "prompt": "Put in order: anni / Ho / venti",
+      "answer": "Ho venti anni"
+    }
+  ],
+  "assets": []
+}

@@ -1,0 +1,184 @@
+{
+  "id": "it-a1-u02",
+  "language": "it",
+  "level": "A1",
+  "title": "Di dove sei?",
+  "canDo": "Say where you are from and what you speak",
+  "vocab": [
+    {
+      "it": "di dove sei?",
+      "en": "where are you from? (informal)"
+    },
+    {
+      "it": "sono di...",
+      "en": "I am from..."
+    },
+    {
+      "it": "l'Italia",
+      "en": "Italy"
+    },
+    {
+      "it": "la Germania",
+      "en": "Germany"
+    },
+    {
+      "it": "la Spagna",
+      "en": "Spain"
+    },
+    {
+      "it": "la Francia",
+      "en": "France"
+    },
+    {
+      "it": "italiano / italiana",
+      "en": "Italian (m/f)"
+    },
+    {
+      "it": "tedesco / tedesca",
+      "en": "German (m/f)"
+    },
+    {
+      "it": "spagnolo / spagnola",
+      "en": "Spanish (m/f)"
+    },
+    {
+      "it": "inglese",
+      "en": "English"
+    },
+    {
+      "it": "parlo",
+      "en": "I speak"
+    },
+    {
+      "it": "parli?",
+      "en": "do you speak?"
+    },
+    {
+      "it": "un po'",
+      "en": "a little"
+    },
+    {
+      "it": "molto",
+      "en": "very / a lot"
+    },
+    {
+      "it": "abito a...",
+      "en": "I live in..."
+    },
+    {
+      "it": "anche",
+      "en": "also"
+    },
+    {
+      "it": "ma",
+      "en": "but"
+    },
+    {
+      "it": "la città",
+      "en": "the city"
+    },
+    {
+      "it": "Roma",
+      "en": "Rome"
+    },
+    {
+      "it": "Milano",
+      "en": "Milan"
+    }
+  ],
+  "reading": {
+    "title": "Una nuova amica",
+    "text": "Julia: Ciao, io sono Julia. Di dove sei?\nLuca: Io sono di Milano. Sono italiano. E tu?\nJulia: Io sono di Berlino. Sono tedesca, ma abito a Roma.\nLuca: Parli italiano?\nJulia: Sì, parlo un po' di italiano. E parlo anche inglese.\nLuca: Molto bene! Io parlo italiano, inglese e un po' di spagnolo.\nJulia: Che bello! Piacere, Luca!",
+    "source": "original text written for this app",
+    "licence": "own work"
+  },
+  "grammarNote": {
+    "title": "Nationality agrees with the speaker: italiano / italiana",
+    "structuredInput": [
+      {
+        "prompt": "Julia dice: 'Sono tedesca.' Julia è...",
+        "options": [
+          "una donna",
+          "un uomo"
+        ],
+        "answer": "una donna"
+      },
+      {
+        "prompt": "Luca dice: 'Sono italiano.' Luca è...",
+        "options": [
+          "un uomo",
+          "una donna"
+        ],
+        "answer": "un uomo"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "A woman says her nationality is Spanish.",
+      "options": [
+        "Sono spagnola.",
+        "Sono spagnolo.",
+        "Sono spagnoli."
+      ],
+      "answer": "Sono spagnola."
+    },
+    {
+      "type": "choice",
+      "prompt": "What does 'Di dove sei?' ask?",
+      "options": [
+        "Where are you from?",
+        "How are you?",
+        "What is your name?"
+      ],
+      "answer": "Where are you from?"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io ____ di Milano.",
+      "options": [
+        "sono",
+        "parlo",
+        "abito"
+      ],
+      "answer": "sono"
+    },
+    {
+      "type": "gap",
+      "prompt": "Parlo un ____ di italiano.",
+      "options": [
+        "po'",
+        "molto",
+        "bene"
+      ],
+      "answer": "po'"
+    },
+    {
+      "type": "gap",
+      "prompt": "Luca è italiano, Sara è ____.",
+      "options": [
+        "italiana",
+        "italiano",
+        "italiane"
+      ],
+      "answer": "italiana"
+    },
+    {
+      "type": "choice",
+      "prompt": "'Abito a Roma' means...",
+      "options": [
+        "I live in Rome",
+        "I am from Rome",
+        "I like Rome"
+      ],
+      "answer": "I live in Rome"
+    },
+    {
+      "type": "order",
+      "prompt": "Put in order: sono / di / Io / Berlino",
+      "answer": "Io sono di Berlino"
+    }
+  ],
+  "assets": []
+}
