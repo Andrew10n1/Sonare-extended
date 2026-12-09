@@ -2,177 +2,456 @@
   "id": "it-a1-u06",
   "language": "it",
   "level": "A1",
-  "title": "La mia giornata",
+  "title": "My day",
   "canDo": "Describe your day, tell the time",
   "vocab": [
     {
-      "it": "che ore sono?",
-      "en": "what time is it?"
-    },
-    {
-      "it": "sono le otto",
-      "en": "it is eight o'clock"
-    },
-    {
-      "it": "la mattina",
-      "en": "morning"
-    },
-    {
-      "it": "il pomeriggio",
-      "en": "afternoon"
-    },
-    {
-      "it": "la sera",
-      "en": "evening"
-    },
-    {
-      "it": "svegliarsi",
-      "en": "to wake up"
-    },
-    {
-      "it": "mi sveglio",
-      "en": "I wake up"
-    },
-    {
-      "it": "alzarsi",
-      "en": "to get up"
-    },
-    {
-      "it": "lavorare",
-      "en": "to work"
+      "it": "sempre",
+      "en": "always; still",
+      "example": "Sei sempre a casa alla sera?",
+      "exampleEn": "Are you always at home in the evening?",
+      "exampleSourceId": "tat-612157",
+      "source": "https://en.wiktionary.org/wiki/sempre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "lavoro",
-      "en": "I work"
+      "en": "work; labour/labor",
+      "example": "Che tipo di lavoro fai?",
+      "exampleEn": "What sort of work do you do?",
+      "exampleSourceId": "tat-401720",
+      "source": "https://en.wiktionary.org/wiki/lavoro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mangiare",
-      "en": "to eat"
+      "it": "giorno",
+      "en": "day",
+      "example": "Noi dobbiamo dormire almeno otto ore al giorno.",
+      "exampleEn": "We must sleep at least eight hours a day.",
+      "exampleSourceId": "tat-2896149",
+      "source": "https://en.wiktionary.org/wiki/giorno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mangio",
-      "en": "I eat"
-    },
-    {
-      "it": "studiare",
-      "en": "to study"
-    },
-    {
-      "it": "studio",
-      "en": "I study"
-    },
-    {
-      "it": "dormire",
-      "en": "to sleep"
-    },
-    {
-      "it": "dormo",
-      "en": "I sleep"
-    },
-    {
-      "it": "a casa",
-      "en": "at home"
+      "it": "notte",
+      "en": "night",
+      "example": "Quella notte sono andato a letto presto.",
+      "exampleEn": "I went to bed early that night.",
+      "exampleSourceId": "tat-5769059",
+      "source": "https://en.wiktionary.org/wiki/notte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "presto",
-      "en": "early"
+      "en": "ready; fast; quick; nimble",
+      "example": "Quella notte sono andato a letto presto.",
+      "exampleEn": "I went to bed early that night.",
+      "exampleSourceId": "tat-5769059",
+      "source": "https://en.wiktionary.org/wiki/presto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "sera",
+      "en": "evening",
+      "example": "Sei sempre a casa alla sera?",
+      "exampleEn": "Are you always at home in the evening?",
+      "exampleSourceId": "tat-612157",
+      "source": "https://en.wiktionary.org/wiki/sera#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "tardi",
-      "en": "late"
+      "en": "late",
+      "example": "È tornato a casa tardi alla sera.",
+      "exampleEn": "He came home late in the evening.",
+      "exampleSourceId": "tat-951626",
+      "source": "https://en.wiktionary.org/wiki/tardi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ogni giorno",
-      "en": "every day"
+      "it": "dormire",
+      "en": "to sleep; to show no sign of life",
+      "example": "Noi dobbiamo dormire almeno otto ore al giorno.",
+      "exampleEn": "We must sleep at least eight hours a day.",
+      "exampleSourceId": "tat-2896149",
+      "source": "https://en.wiktionary.org/wiki/dormire#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "mattina",
+      "en": "morning; a surname",
+      "example": "Lavoro dalle sei questa mattina.",
+      "exampleEn": "I have been working since six this morning.",
+      "exampleSourceId": "tat-383693",
+      "source": "https://en.wiktionary.org/wiki/mattina#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "casa",
+      "en": "house; home",
+      "example": "Sei sempre a casa alla sera?",
+      "exampleEn": "Are you always at home in the evening?",
+      "exampleSourceId": "tat-612157",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Tu dove lavori?",
+      "exampleEn": "Where do you work?",
+      "exampleSourceId": "tat-3532607",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "padre",
+      "en": "father; God; also, the first person of the Holy Trinity",
+      "example": "Mio padre vive e lavora a Tokyo.",
+      "exampleEn": "My father lives and works in Tokyo.",
+      "exampleSourceId": "tat-2218545",
+      "source": "https://en.wiktionary.org/wiki/padre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "ogni",
+      "en": "each, every",
+      "example": "Torno a casa presto ogni giorno.",
+      "exampleEn": "I go home early every day.",
+      "exampleSourceId": "tat-868631",
+      "source": "https://en.wiktionary.org/wiki/ogni#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "tipo",
+      "en": "standard, model, average, stock; indicating approximation or uncertainty; like, kinda",
+      "example": "Che tipo di lavoro fai?",
+      "exampleEn": "What sort of work do you do?",
+      "exampleSourceId": "tat-401720",
+      "source": "https://en.wiktionary.org/wiki/tipo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "letto",
+      "en": "bed; riverbed",
+      "example": "Quella notte sono andato a letto presto.",
+      "exampleEn": "I went to bed early that night.",
+      "exampleSourceId": "tat-5769059",
+      "source": "https://en.wiktionary.org/wiki/letto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "almeno",
+      "en": "at least; if only!",
+      "example": "Noi dobbiamo dormire almeno otto ore al giorno.",
+      "exampleEn": "We must sleep at least eight hours a day.",
+      "exampleSourceId": "tat-2896149",
+      "source": "https://en.wiktionary.org/wiki/almeno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "torno",
+      "en": "a surname",
+      "example": "Torno a casa presto ogni giorno.",
+      "exampleEn": "I go home early every day.",
+      "exampleSourceId": "tat-868631",
+      "source": "https://en.wiktionary.org/wiki/torno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "otto",
+      "en": "eight",
+      "example": "Noi dobbiamo dormire almeno otto ore al giorno.",
+      "exampleEn": "We must sleep at least eight hours a day.",
+      "exampleSourceId": "tat-2896149",
+      "source": "https://en.wiktionary.org/wiki/otto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "La mia giornata",
-    "text": "Mi chiamo Marco. Ogni giorno mi sveglio alle sette. Mi alzo presto e faccio colazione a casa. Alle otto vado al lavoro. Lavoro in un ufficio in centro. A mezzogiorno mangio un panino con un collega. Il pomeriggio lavoro ancora. La sera torno a casa alle sei. Mangio con mia moglie e guardo un film. Alle undici dormo. Di domenica non lavoro: mi alzo tardi e studio un po' di inglese.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "My day",
+    "text": "Noi dobbiamo dormire almeno otto ore al giorno.\nChe tipo di lavoro fai?\nLavoro dalle sei questa mattina.\nSei sempre a casa alla sera?\nQuella notte sono andato a letto presto.\nÈ tornato a casa tardi alla sera.\nTorno a casa presto ogni giorno.\nMio padre vive e lavora a Tokyo.\nTu dove lavori?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Regular verbs: -are (lavoro), -ere (leggo), -ire (dormo). Reflexive: mi sveglio, ti svegli.",
-    "structuredInput": [
-      {
-        "prompt": "Marco dice: 'Mi sveglio alle sette.' Marco si sveglia...",
-        "options": [
-          "presto",
-          "tardi"
-        ],
-        "answer": "presto"
-      },
-      {
-        "prompt": "Marco dice: 'La domenica non lavoro.' La domenica Marco...",
-        "options": [
-          "riposa",
-          "lavora"
-        ],
-        "answer": "riposa"
-      }
-    ]
+  "translations": {
+    "tat-2896149": "We must sleep at least eight hours a day.",
+    "tat-401720": "What sort of work do you do?",
+    "tat-383693": "I have been working since six this morning.",
+    "tat-612157": "Are you always at home in the evening?",
+    "tat-5769059": "I went to bed early that night.",
+    "tat-951626": "He came home late in the evening.",
+    "tat-868631": "I go home early every day.",
+    "tat-2218545": "My father lives and works in Tokyo.",
+    "tat-3532607": "Where do you work?"
   },
+  "sources": [
+    {
+      "id": "tat-2896149",
+      "type": "tatoeba",
+      "text": "Noi dobbiamo dormire almeno otto ore al giorno.",
+      "translation": "We must sleep at least eight hours a day.",
+      "url": "https://tatoeba.org/en/sentences/show/2896149",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/22781"
+    },
+    {
+      "id": "tat-401720",
+      "type": "tatoeba",
+      "text": "Che tipo di lavoro fai?",
+      "translation": "What sort of work do you do?",
+      "url": "https://tatoeba.org/en/sentences/show/401720",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/36649"
+    },
+    {
+      "id": "tat-383693",
+      "type": "tatoeba",
+      "text": "Lavoro dalle sei questa mattina.",
+      "translation": "I have been working since six this morning.",
+      "url": "https://tatoeba.org/en/sentences/show/383693",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/257534"
+    },
+    {
+      "id": "tat-612157",
+      "type": "tatoeba",
+      "text": "Sei sempre a casa alla sera?",
+      "translation": "Are you always at home in the evening?",
+      "url": "https://tatoeba.org/en/sentences/show/612157",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/69049"
+    },
+    {
+      "id": "tat-5769059",
+      "type": "tatoeba",
+      "text": "Quella notte sono andato a letto presto.",
+      "translation": "I went to bed early that night.",
+      "url": "https://tatoeba.org/en/sentences/show/5769059",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5759839"
+    },
+    {
+      "id": "tat-951626",
+      "type": "tatoeba",
+      "text": "È tornato a casa tardi alla sera.",
+      "translation": "He came home late in the evening.",
+      "url": "https://tatoeba.org/en/sentences/show/951626",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/304493"
+    },
+    {
+      "id": "tat-868631",
+      "type": "tatoeba",
+      "text": "Torno a casa presto ogni giorno.",
+      "translation": "I go home early every day.",
+      "url": "https://tatoeba.org/en/sentences/show/868631",
+      "author": "antilope",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/261848"
+    },
+    {
+      "id": "tat-2218545",
+      "type": "tatoeba",
+      "text": "Mio padre vive e lavora a Tokyo.",
+      "translation": "My father lives and works in Tokyo.",
+      "url": "https://tatoeba.org/en/sentences/show/2218545",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/319310"
+    },
+    {
+      "id": "tat-3532607",
+      "type": "tatoeba",
+      "text": "Tu dove lavori?",
+      "translation": "Where do you work?",
+      "url": "https://tatoeba.org/en/sentences/show/3532607",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/38153"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Which means 'every day'?",
+      "type": "gap",
+      "prompt": "Noi dobbiamo dormire almeno otto ore al ____.",
       "options": [
-        "ogni giorno",
-        "a casa",
-        "la sera"
+        "casa",
+        "dormire",
+        "giorno"
       ],
-      "answer": "ogni giorno"
-    },
-    {
-      "type": "choice",
-      "prompt": "'Che ore sono?' asks...",
-      "options": [
-        "the time",
-        "the price",
-        "the name"
-      ],
-      "answer": "the time"
+      "answer": "giorno",
+      "sourceId": "tat-2896149"
     },
     {
       "type": "gap",
-      "prompt": "Io ____ in un ufficio.",
+      "prompt": "Che tipo di ____ fai?",
       "options": [
-        "lavoro",
-        "lavori",
-        "lavora"
+        "padre",
+        "ogni",
+        "lavoro"
       ],
-      "answer": "lavoro"
+      "answer": "lavoro",
+      "sourceId": "tat-401720"
     },
     {
       "type": "gap",
-      "prompt": "Mi ____ alle sette.",
+      "prompt": "____ dalle sei questa mattina.",
       "options": [
-        "sveglio",
-        "svegli",
-        "sveglia"
+        "Letto",
+        "Ogni",
+        "Lavoro"
       ],
-      "answer": "sveglio"
+      "answer": "Lavoro",
+      "sourceId": "tat-383693"
     },
     {
       "type": "gap",
-      "prompt": "La sera ____ a casa.",
+      "prompt": "Sei ____ a casa alla sera?",
       "options": [
+        "dormire",
         "torno",
-        "torni",
-        "tornare"
+        "sempre"
       ],
-      "answer": "torno"
+      "answer": "sempre",
+      "sourceId": "tat-612157"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quella ____ sono andato a letto presto.",
+      "options": [
+        "dormire",
+        "notte",
+        "torno"
+      ],
+      "answer": "notte",
+      "sourceId": "tat-5769059"
+    },
+    {
+      "type": "gap",
+      "prompt": "È tornato a casa tardi alla ____.",
+      "options": [
+        "sera",
+        "casa",
+        "letto"
+      ],
+      "answer": "sera",
+      "sourceId": "tat-951626"
+    },
+    {
+      "type": "gap",
+      "prompt": "Torno a casa presto ogni ____.",
+      "options": [
+        "letto",
+        "giorno",
+        "padre"
+      ],
+      "answer": "giorno",
+      "sourceId": "tat-868631"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mio ____ vive e lavora a Tokyo.",
+      "options": [
+        "padre",
+        "sera",
+        "casa"
+      ],
+      "answer": "padre",
+      "sourceId": "tat-2218545"
     },
     {
       "type": "choice",
-      "prompt": "Say: it is eight o'clock.",
+      "prompt": "È tornato a casa tardi alla sera.",
       "options": [
-        "Sono le otto.",
-        "È le otto.",
-        "Ho otto."
+        "He came home late in the evening.",
+        "I went to bed early that night.",
+        "Where do you work?"
       ],
-      "answer": "Sono le otto."
+      "answer": "He came home late in the evening.",
+      "sourceId": "tat-951626"
+    },
+    {
+      "type": "choice",
+      "prompt": "Mio padre vive e lavora a Tokyo.",
+      "options": [
+        "My father lives and works in Tokyo.",
+        "Where do you work?",
+        "We must sleep at least eight hours a day."
+      ],
+      "answer": "My father lives and works in Tokyo.",
+      "sourceId": "tat-2218545"
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu dove lavori?",
+      "options": [
+        "Where do you work?",
+        "What sort of work do you do?",
+        "My father lives and works in Tokyo."
+      ],
+      "answer": "Where do you work?",
+      "sourceId": "tat-3532607"
+    },
+    {
+      "type": "choice",
+      "prompt": "Quella notte sono andato a letto presto.",
+      "options": [
+        "I go home early every day.",
+        "He came home late in the evening.",
+        "I went to bed early that night."
+      ],
+      "answer": "I went to bed early that night.",
+      "sourceId": "tat-5769059"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

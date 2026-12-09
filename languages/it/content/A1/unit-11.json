@@ -2,177 +2,456 @@
   "id": "it-a1-u11",
   "language": "it",
   "level": "A1",
-  "title": "Il fine settimana",
+  "title": "Last weekend",
   "canDo": "Say what you did at the weekend",
   "vocab": [
     {
-      "it": "il fine settimana",
-      "en": "weekend"
-    },
-    {
       "it": "ieri",
-      "en": "yesterday"
+      "en": "yesterday",
+      "example": "Faceva molto freddo ieri mattina.",
+      "exampleEn": "It was very cold yesterday morning.",
+      "exampleSourceId": "tat-409901",
+      "source": "https://en.wiktionary.org/wiki/ieri#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sabato scorso",
-      "en": "last Saturday"
+      "it": "film",
+      "en": "film, movie",
+      "example": "Noi abbiamo già visto questo film.",
+      "exampleEn": "We've already seen this movie.",
+      "exampleSourceId": "tat-5096170",
+      "source": "https://en.wiktionary.org/wiki/film#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho mangiato",
-      "en": "I ate"
+      "it": "partita",
+      "en": "match, game; lot, parcel, batch, stock",
+      "example": "La partita è finita.",
+      "exampleEn": "The game finished.",
+      "exampleSourceId": "tat-3657078",
+      "source": "https://en.wiktionary.org/wiki/partita#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho visto",
-      "en": "I saw"
+      "it": "qualcosa",
+      "en": "something; anything",
+      "example": "Abbiamo fatto qualcosa di sbagliato?",
+      "exampleEn": "Have we done something wrong?",
+      "exampleSourceId": "tat-4210960",
+      "source": "https://en.wiktionary.org/wiki/qualcosa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho comprato",
-      "en": "I bought"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "exampleEn": "Where can we find what we need?",
+      "exampleSourceId": "tat-4602205",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho giocato",
-      "en": "I played"
+      "it": "tempo",
+      "en": "time; time, age, period",
+      "example": "Abbiamo un sacco di tempo.",
+      "exampleEn": "We have plenty of time.",
+      "exampleSourceId": "tat-945483",
+      "source": "https://en.wiktionary.org/wiki/tempo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho guardato",
-      "en": "I watched"
+      "it": "visto",
+      "en": "visa",
+      "example": "Noi abbiamo già visto questo film.",
+      "exampleEn": "We've already seen this movie.",
+      "exampleSourceId": "tat-5096170",
+      "source": "https://en.wiktionary.org/wiki/visto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho parlato",
-      "en": "I talked"
+      "it": "lavoro",
+      "en": "work; labour/labor",
+      "example": "Noi abbiamo fatto un buon lavoro.",
+      "exampleEn": "We did a good job.",
+      "exampleSourceId": "tat-4888148",
+      "source": "https://en.wiktionary.org/wiki/lavoro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho cucinato",
-      "en": "I cooked"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "exampleEn": "Where can we find what we need?",
+      "exampleSourceId": "tat-4602205",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho avuto",
-      "en": "I had"
+      "it": "successo",
+      "en": "success; hit",
+      "example": "Cos'è successo al libro che ho messo qui ieri?",
+      "exampleEn": "What has become of the book I put here yesterday?",
+      "exampleSourceId": "tat-677391",
+      "source": "https://en.wiktionary.org/wiki/successo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il film",
-      "en": "film"
+      "it": "sotto",
+      "en": "under, beneath, underneath; below, south of",
+      "example": "Noi abbiamo tutto sotto controllo.",
+      "exampleEn": "We have everything under control.",
+      "exampleSourceId": "tat-1689096",
+      "source": "https://en.wiktionary.org/wiki/sotto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la partita",
-      "en": "match"
+      "it": "trovare",
+      "en": "to find; to visit",
+      "example": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "exampleEn": "Where can we find what we need?",
+      "exampleSourceId": "tat-4602205",
+      "source": "https://en.wiktionary.org/wiki/trovare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "gli amici",
-      "en": "friends"
+      "it": "messo",
+      "en": "messenger; usher",
+      "example": "Cos'è successo al libro che ho messo qui ieri?",
+      "exampleEn": "What has become of the book I put here yesterday?",
+      "exampleSourceId": "tat-677391",
+      "source": "https://en.wiktionary.org/wiki/messo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il parco",
-      "en": "park"
+      "it": "sacco",
+      "en": "sack, bag; sack, sackful, bag, bagful",
+      "example": "Abbiamo un sacco di tempo.",
+      "exampleEn": "We have plenty of time.",
+      "exampleSourceId": "tat-945483",
+      "source": "https://en.wiktionary.org/wiki/sacco#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la passeggiata",
-      "en": "walk"
+      "it": "controllo",
+      "en": "check, control, verification, examination, inspection; test, check, checkup, visit",
+      "example": "Noi abbiamo tutto sotto controllo.",
+      "exampleEn": "We have everything under control.",
+      "exampleSourceId": "tat-1689096",
+      "source": "https://en.wiktionary.org/wiki/controllo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "che cosa hai fatto?",
-      "en": "what did you do?"
+      "it": "libro",
+      "en": "book; phloem; foliage",
+      "example": "Cos'è successo al libro che ho messo qui ieri?",
+      "exampleEn": "What has become of the book I put here yesterday?",
+      "exampleSourceId": "tat-677391",
+      "source": "https://en.wiktionary.org/wiki/libro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "è stato bello",
-      "en": "it was nice"
+      "it": "sbagliato",
+      "en": "wrong, mistaken, erroneous, incorrect",
+      "example": "Abbiamo fatto qualcosa di sbagliato?",
+      "exampleEn": "Have we done something wrong?",
+      "exampleSourceId": "tat-4210960",
+      "source": "https://en.wiktionary.org/wiki/sbagliato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "poi",
-      "en": "then"
-    },
-    {
-      "it": "insieme",
-      "en": "together"
+      "it": "mattina",
+      "en": "morning; a surname",
+      "example": "Faceva molto freddo ieri mattina.",
+      "exampleEn": "It was very cold yesterday morning.",
+      "exampleSourceId": "tat-409901",
+      "source": "https://en.wiktionary.org/wiki/mattina#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Il fine settimana",
-    "text": "Sabato scorso ho avuto una giornata bellissima. La mattina ho comprato il pane e la frutta al mercato. Il pomeriggio ho incontrato i miei amici al parco e abbiamo fatto una lunga passeggiata. Poi ho cucinato la cena per tutti. La sera abbiamo guardato un film insieme. Domenica ho dormito fino a tardi e ho parlato con mia madre al telefono. È stato un fine settimana tranquillo e molto bello.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Last weekend",
+    "text": "Noi abbiamo già visto questo film.\nFaceva molto freddo ieri mattina.\nLa partita è finita.\nNoi abbiamo tutto sotto controllo.\nDove possiamo trovare ciò di cui abbiamo bisogno?\nAbbiamo fatto qualcosa di sbagliato?\nNoi abbiamo fatto un buon lavoro.\nAbbiamo un sacco di tempo.\nCos'è successo al libro che ho messo qui ieri?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Passato prossimo with avere: ho + participle (ho mangiato, ho visto, ho avuto). Regular -are verbs: -ato.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Ho comprato il pane.' Dove?",
-        "options": [
-          "al mercato",
-          "al parco"
-        ],
-        "answer": "al mercato"
-      },
-      {
-        "prompt": "Il testo dice: 'Ho dormito fino a tardi.' Quando?",
-        "options": [
-          "domenica",
-          "sabato"
-        ],
-        "answer": "domenica"
-      }
-    ]
+  "translations": {
+    "tat-5096170": "We've already seen this movie.",
+    "tat-409901": "It was very cold yesterday morning.",
+    "tat-3657078": "The game finished.",
+    "tat-1689096": "We have everything under control.",
+    "tat-4602205": "Where can we find what we need?",
+    "tat-4210960": "Have we done something wrong?",
+    "tat-4888148": "We did a good job.",
+    "tat-945483": "We have plenty of time.",
+    "tat-677391": "What has become of the book I put here yesterday?"
   },
+  "sources": [
+    {
+      "id": "tat-5096170",
+      "type": "tatoeba",
+      "text": "Noi abbiamo già visto questo film.",
+      "translation": "We've already seen this movie.",
+      "url": "https://tatoeba.org/en/sentences/show/5096170",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3310094"
+    },
+    {
+      "id": "tat-409901",
+      "type": "tatoeba",
+      "text": "Faceva molto freddo ieri mattina.",
+      "translation": "It was very cold yesterday morning.",
+      "url": "https://tatoeba.org/en/sentences/show/409901",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/244455"
+    },
+    {
+      "id": "tat-3657078",
+      "type": "tatoeba",
+      "text": "La partita è finita.",
+      "translation": "The game finished.",
+      "url": "https://tatoeba.org/en/sentences/show/3657078",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3633981"
+    },
+    {
+      "id": "tat-1689096",
+      "type": "tatoeba",
+      "text": "Noi abbiamo tutto sotto controllo.",
+      "translation": "We have everything under control.",
+      "url": "https://tatoeba.org/en/sentences/show/1689096",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1689094"
+    },
+    {
+      "id": "tat-4602205",
+      "type": "tatoeba",
+      "text": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "translation": "Where can we find what we need?",
+      "url": "https://tatoeba.org/en/sentences/show/4602205",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3737668"
+    },
+    {
+      "id": "tat-4210960",
+      "type": "tatoeba",
+      "text": "Abbiamo fatto qualcosa di sbagliato?",
+      "translation": "Have we done something wrong?",
+      "url": "https://tatoeba.org/en/sentences/show/4210960",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2064776"
+    },
+    {
+      "id": "tat-4888148",
+      "type": "tatoeba",
+      "text": "Noi abbiamo fatto un buon lavoro.",
+      "translation": "We did a good job.",
+      "url": "https://tatoeba.org/en/sentences/show/4888148",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4887834"
+    },
+    {
+      "id": "tat-945483",
+      "type": "tatoeba",
+      "text": "Abbiamo un sacco di tempo.",
+      "translation": "We have plenty of time.",
+      "url": "https://tatoeba.org/en/sentences/show/945483",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/248793"
+    },
+    {
+      "id": "tat-677391",
+      "type": "tatoeba",
+      "text": "Cos'è successo al libro che ho messo qui ieri?",
+      "translation": "What has become of the book I put here yesterday?",
+      "url": "https://tatoeba.org/en/sentences/show/677391",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/246782"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Ask: what did you do?",
+      "type": "gap",
+      "prompt": "Noi abbiamo già visto questo ____.",
       "options": [
-        "Che cosa hai fatto?",
-        "Che cosa fai?",
-        "Dove vai?"
+        "sacco",
+        "film",
+        "messo"
       ],
-      "answer": "Che cosa hai fatto?"
-    },
-    {
-      "type": "choice",
-      "prompt": "'Ieri' means...",
-      "options": [
-        "yesterday",
-        "tomorrow",
-        "today"
-      ],
-      "answer": "yesterday"
+      "answer": "film",
+      "sourceId": "tat-5096170"
     },
     {
       "type": "gap",
-      "prompt": "Ieri ____ un film.",
+      "prompt": "Faceva molto freddo ____ mattina.",
       "options": [
-        "ho guardato",
-        "guardo",
-        "guardare"
+        "sacco",
+        "partita",
+        "ieri"
       ],
-      "answer": "ho guardato"
+      "answer": "ieri",
+      "sourceId": "tat-409901"
     },
     {
       "type": "gap",
-      "prompt": "Sabato ____ gli amici.",
+      "prompt": "La ____ è finita.",
       "options": [
-        "ho incontrato",
-        "incontro",
-        "incontrare"
+        "partita",
+        "film",
+        "ieri"
       ],
-      "answer": "ho incontrato"
+      "answer": "partita",
+      "sourceId": "tat-3657078"
     },
     {
       "type": "gap",
-      "prompt": "Noi ____ una passeggiata.",
+      "prompt": "Noi abbiamo tutto ____ controllo.",
       "options": [
-        "abbiamo fatto",
-        "ho fatto",
-        "fanno"
+        "sotto",
+        "visto",
+        "mattina"
       ],
-      "answer": "abbiamo fatto"
+      "answer": "sotto",
+      "sourceId": "tat-1689096"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ possiamo trovare ciò di cui abbiamo bisogno?",
+      "options": [
+        "Trovare",
+        "Dove",
+        "Bisogno"
+      ],
+      "answer": "Dove",
+      "sourceId": "tat-4602205"
+    },
+    {
+      "type": "gap",
+      "prompt": "Abbiamo fatto ____ di sbagliato?",
+      "options": [
+        "qualcosa",
+        "partita",
+        "trovare"
+      ],
+      "answer": "qualcosa",
+      "sourceId": "tat-4210960"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi abbiamo fatto un buon ____.",
+      "options": [
+        "sbagliato",
+        "messo",
+        "lavoro"
+      ],
+      "answer": "lavoro",
+      "sourceId": "tat-4888148"
+    },
+    {
+      "type": "gap",
+      "prompt": "Abbiamo un sacco di ____.",
+      "options": [
+        "mattina",
+        "successo",
+        "tempo"
+      ],
+      "answer": "tempo",
+      "sourceId": "tat-945483"
     },
     {
       "type": "choice",
-      "prompt": "'È stato bello' means...",
+      "prompt": "Noi abbiamo tutto sotto controllo.",
       "options": [
-        "it was nice",
-        "it will be nice",
-        "it is nice"
+        "It was very cold yesterday morning.",
+        "We have everything under control.",
+        "What has become of the book I put here yesterday?"
       ],
-      "answer": "it was nice"
+      "answer": "We have everything under control.",
+      "sourceId": "tat-1689096"
+    },
+    {
+      "type": "choice",
+      "prompt": "La partita è finita.",
+      "options": [
+        "Where can we find what we need?",
+        "The game finished.",
+        "It was very cold yesterday morning."
+      ],
+      "answer": "The game finished.",
+      "sourceId": "tat-3657078"
+    },
+    {
+      "type": "choice",
+      "prompt": "Abbiamo fatto qualcosa di sbagliato?",
+      "options": [
+        "Where can we find what we need?",
+        "Have we done something wrong?",
+        "We've already seen this movie."
+      ],
+      "answer": "Have we done something wrong?",
+      "sourceId": "tat-4210960"
+    },
+    {
+      "type": "choice",
+      "prompt": "Cos'è successo al libro che ho messo qui ieri?",
+      "options": [
+        "We've already seen this movie.",
+        "What has become of the book I put here yesterday?",
+        "The game finished."
+      ],
+      "answer": "What has become of the book I put here yesterday?",
+      "sourceId": "tat-677391"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

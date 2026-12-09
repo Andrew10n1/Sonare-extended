@@ -2,177 +2,446 @@
   "id": "it-a1-u07",
   "language": "it",
   "level": "A1",
-  "title": "In città",
+  "title": "In the city",
   "canDo": "Ask and give simple directions",
   "vocab": [
     {
-      "it": "dov'è...?",
-      "en": "where is...?"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Dove si trova il negozio più vicino?",
+      "exampleEn": "Where is the nearest shop?",
+      "exampleSourceId": "tat-656320",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la stazione",
-      "en": "station"
-    },
-    {
-      "it": "la banca",
-      "en": "bank"
-    },
-    {
-      "it": "la farmacia",
-      "en": "pharmacy"
-    },
-    {
-      "it": "il supermercato",
-      "en": "supermarket"
-    },
-    {
-      "it": "la piazza",
-      "en": "square"
-    },
-    {
-      "it": "la strada",
-      "en": "street"
-    },
-    {
-      "it": "a destra",
-      "en": "to the right"
-    },
-    {
-      "it": "a sinistra",
-      "en": "to the left"
-    },
-    {
-      "it": "sempre dritto",
-      "en": "straight ahead"
+      "it": "strada",
+      "en": "road, way, street; street",
+      "example": "Come si chiama questa strada?",
+      "exampleEn": "What's this street called?",
+      "exampleSourceId": "tat-600922",
+      "source": "https://en.wiktionary.org/wiki/strada#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "vicino",
-      "en": "near"
+      "en": "near, close; near",
+      "example": "Dov'è il negozio più vicino?",
+      "exampleEn": "Where is the nearest shop?",
+      "exampleSourceId": "tat-5528585",
+      "source": "https://en.wiktionary.org/wiki/vicino#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "città",
+      "en": "town, city",
+      "example": "Boston è una bella città.",
+      "exampleEn": "Boston is a beautiful city.",
+      "exampleSourceId": "tat-2972627",
+      "source": "https://en.wiktionary.org/wiki/citt%C3%A0#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "ospedale",
+      "en": "hospital",
+      "example": "C'è un ospedale qua vicino?",
+      "exampleEn": "Is there a hospital nearby?",
+      "exampleSourceId": "tat-3525538",
+      "source": "https://en.wiktionary.org/wiki/ospedale#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "lontano",
-      "en": "far"
+      "en": "distant; far",
+      "example": "È troppo lontano per andare a piedi?",
+      "exampleEn": "Is it too far to walk?",
+      "exampleSourceId": "tat-5912638",
+      "source": "https://en.wiktionary.org/wiki/lontano#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "davanti a",
-      "en": "in front of"
+      "it": "negozio",
+      "en": "shop, a store; deal, bargain business",
+      "example": "Dov'è il negozio più vicino?",
+      "exampleEn": "Where is the nearest shop?",
+      "exampleSourceId": "tat-5528585",
+      "source": "https://en.wiktionary.org/wiki/negozio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "di fronte a",
-      "en": "opposite"
+      "it": "allora",
+      "en": "then; at the time, back then",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/allora#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "accanto a",
-      "en": "next to"
+      "it": "andare",
+      "en": "to go; to attend",
+      "example": "È troppo lontano per andare a piedi?",
+      "exampleEn": "Is it too far to walk?",
+      "exampleSourceId": "tat-5912638",
+      "source": "https://en.wiktionary.org/wiki/andare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "scusi",
-      "en": "excuse me"
+      "it": "vita",
+      "en": "life; waist",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/vita#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "prendere",
-      "en": "to take"
+      "it": "troppo",
+      "en": "too much, too many; too much",
+      "example": "È troppo lontano per andare a piedi?",
+      "exampleEn": "Is it too far to walk?",
+      "exampleSourceId": "tat-5912638",
+      "source": "https://en.wiktionary.org/wiki/troppo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "girare",
-      "en": "to turn"
+      "it": "grande",
+      "en": "really; great!",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il semaforo",
-      "en": "traffic light"
+      "it": "bella",
+      "en": "beauty, belle; sweetheart",
+      "example": "Boston è una bella città.",
+      "exampleEn": "Boston is a beautiful city.",
+      "exampleSourceId": "tat-2972627",
+      "source": "https://en.wiktionary.org/wiki/bella#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "c'è",
-      "en": "there is"
+      "it": "fino",
+      "en": "till, until, as far as; thin, fine",
+      "example": "Fino a quando è aperto il negozio?",
+      "exampleEn": "When is the store open till?",
+      "exampleSourceId": "tat-2028582",
+      "source": "https://en.wiktionary.org/wiki/fino#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "chiama",
+      "en": "roll call",
+      "example": "Come si chiama questa strada?",
+      "exampleEn": "What's this street called?",
+      "exampleSourceId": "tat-600922",
+      "source": "https://en.wiktionary.org/wiki/chiama#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "cuore",
+      "en": "heart",
+      "example": "Lontano dagli occhi, lontano dal cuore.",
+      "exampleEn": "Out of sight, out of mind.",
+      "exampleSourceId": "tat-4609",
+      "source": "https://en.wiktionary.org/wiki/cuore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "aperto",
+      "en": "open; unlocked",
+      "example": "Fino a quando è aperto il negozio?",
+      "exampleEn": "When is the store open till?",
+      "exampleSourceId": "tat-2028582",
+      "source": "https://en.wiktionary.org/wiki/aperto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "In città",
-    "text": "Turista: Scusi, dov'è la stazione?\nSignora: Vada sempre dritto per questa strada. Al semaforo giri a destra.\nTurista: È lontano?\nSignora: No, è vicino. Dieci minuti a piedi. La stazione è di fronte alla farmacia.\nTurista: E c'è una banca qui vicino?\nSignora: Sì, la banca è accanto al supermercato, in piazza. Prenda la prima strada a sinistra.\nTurista: Grazie mille, molto gentile!\nSignora: Prego, buona giornata!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "In the city",
+    "text": "Dov'è il negozio più vicino?\nC'è un ospedale qua vicino?\nBoston è una bella città.\nÈ troppo lontano per andare a piedi?\nCome si chiama questa strada?\nDove si trova il negozio più vicino?\nLontano dagli occhi, lontano dal cuore.\nAllora, come va la vita nella grande città?\nFino a quando è aperto il negozio?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Dov'è + singular noun. Formal imperative: Vada dritto, giri a destra.",
-    "structuredInput": [
-      {
-        "prompt": "La signora dice: 'Giri a destra.' Il turista deve andare...",
-        "options": [
-          "a destra",
-          "a sinistra"
-        ],
-        "answer": "a destra"
-      },
-      {
-        "prompt": "La signora dice: 'È vicino.' La stazione è...",
-        "options": [
-          "vicina",
-          "lontana"
-        ],
-        "answer": "vicina"
-      }
-    ]
+  "translations": {
+    "tat-5528585": "Where is the nearest shop?",
+    "tat-3525538": "Is there a hospital nearby?",
+    "tat-2972627": "Boston is a beautiful city.",
+    "tat-5912638": "Is it too far to walk?",
+    "tat-600922": "What's this street called?",
+    "tat-656320": "Where is the nearest shop?",
+    "tat-4609": "Out of sight, out of mind.",
+    "tat-3342738": "So, how is life in the big city?",
+    "tat-2028582": "When is the store open till?"
   },
+  "sources": [
+    {
+      "id": "tat-5528585",
+      "type": "tatoeba",
+      "text": "Dov'è il negozio più vicino?",
+      "translation": "Where is the nearest shop?",
+      "url": "https://tatoeba.org/en/sentences/show/5528585",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1438546"
+    },
+    {
+      "id": "tat-3525538",
+      "type": "tatoeba",
+      "text": "C'è un ospedale qua vicino?",
+      "translation": "Is there a hospital nearby?",
+      "url": "https://tatoeba.org/en/sentences/show/3525538",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3525534"
+    },
+    {
+      "id": "tat-2972627",
+      "type": "tatoeba",
+      "text": "Boston è una bella città.",
+      "translation": "Boston is a beautiful city.",
+      "url": "https://tatoeba.org/en/sentences/show/2972627",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2045784"
+    },
+    {
+      "id": "tat-5912638",
+      "type": "tatoeba",
+      "text": "È troppo lontano per andare a piedi?",
+      "translation": "Is it too far to walk?",
+      "url": "https://tatoeba.org/en/sentences/show/5912638",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/320512"
+    },
+    {
+      "id": "tat-600922",
+      "type": "tatoeba",
+      "text": "Come si chiama questa strada?",
+      "translation": "What's this street called?",
+      "url": "https://tatoeba.org/en/sentences/show/600922",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/453384"
+    },
+    {
+      "id": "tat-656320",
+      "type": "tatoeba",
+      "text": "Dove si trova il negozio più vicino?",
+      "translation": "Where is the nearest shop?",
+      "url": "https://tatoeba.org/en/sentences/show/656320",
+      "author": "rado",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1438546"
+    },
+    {
+      "id": "tat-4609",
+      "type": "tatoeba",
+      "text": "Lontano dagli occhi, lontano dal cuore.",
+      "translation": "Out of sight, out of mind.",
+      "url": "https://tatoeba.org/en/sentences/show/4609",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/323741"
+    },
+    {
+      "id": "tat-3342738",
+      "type": "tatoeba",
+      "text": "Allora, come va la vita nella grande città?",
+      "translation": "So, how is life in the big city?",
+      "url": "https://tatoeba.org/en/sentences/show/3342738",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3342735"
+    },
+    {
+      "id": "tat-2028582",
+      "type": "tatoeba",
+      "text": "Fino a quando è aperto il negozio?",
+      "translation": "When is the store open till?",
+      "url": "https://tatoeba.org/en/sentences/show/2028582",
+      "author": "Sirio60",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/44895"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'A sinistra' means...",
+      "type": "gap",
+      "prompt": "Dov'è il negozio più ____?",
       "options": [
-        "to the left",
-        "to the right",
-        "straight"
+        "andare",
+        "vicino",
+        "ospedale"
       ],
-      "answer": "to the left"
-    },
-    {
-      "type": "choice",
-      "prompt": "'Sempre dritto' means...",
-      "options": [
-        "straight ahead",
-        "far",
-        "near"
-      ],
-      "answer": "straight ahead"
+      "answer": "vicino",
+      "sourceId": "tat-5528585"
     },
     {
       "type": "gap",
-      "prompt": "____ la farmacia?",
+      "prompt": "C'è un ospedale qua ____?",
       "options": [
-        "Dov'è",
+        "vicino",
+        "cuore",
+        "aperto"
+      ],
+      "answer": "vicino",
+      "sourceId": "tat-3525538"
+    },
+    {
+      "type": "gap",
+      "prompt": "Boston è una bella ____.",
+      "options": [
+        "aperto",
+        "città",
+        "vita"
+      ],
+      "answer": "città",
+      "sourceId": "tat-2972627"
+    },
+    {
+      "type": "gap",
+      "prompt": "È troppo ____ per andare a piedi?",
+      "options": [
+        "vicino",
+        "ospedale",
+        "lontano"
+      ],
+      "answer": "lontano",
+      "sourceId": "tat-5912638"
+    },
+    {
+      "type": "gap",
+      "prompt": "Come si chiama questa ____?",
+      "options": [
+        "strada",
+        "fino",
+        "ospedale"
+      ],
+      "answer": "strada",
+      "sourceId": "tat-600922"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ si trova il negozio più vicino?",
+      "options": [
+        "Cuore",
         "Dove",
-        "Chi"
+        "Allora"
       ],
-      "answer": "Dov'è"
+      "answer": "Dove",
+      "sourceId": "tat-656320"
     },
     {
       "type": "gap",
-      "prompt": "La banca è ____ al supermercato.",
+      "prompt": "____ dagli occhi, lontano dal cuore.",
       "options": [
-        "accanto",
-        "lontano",
-        "presto"
+        "Andare",
+        "Lontano",
+        "Vicino"
       ],
-      "answer": "accanto"
+      "answer": "Lontano",
+      "sourceId": "tat-4609"
     },
     {
       "type": "gap",
-      "prompt": "Al semaforo ____ a destra.",
+      "prompt": "Allora, come va la vita nella grande ____?",
       "options": [
-        "giri",
-        "giro",
-        "girare"
+        "strada",
+        "città",
+        "lontano"
       ],
-      "answer": "giri"
+      "answer": "città",
+      "sourceId": "tat-3342738"
     },
     {
       "type": "choice",
-      "prompt": "Politely get attention:",
+      "prompt": "Allora, come va la vita nella grande città?",
       "options": [
-        "Scusi!",
-        "Ciao ciao!",
-        "Va bene!"
+        "What's this street called?",
+        "So, how is life in the big city?",
+        "Is it too far to walk?"
       ],
-      "answer": "Scusi!"
+      "answer": "So, how is life in the big city?",
+      "sourceId": "tat-3342738"
+    },
+    {
+      "type": "choice",
+      "prompt": "C'è un ospedale qua vicino?",
+      "options": [
+        "Is there a hospital nearby?",
+        "What's this street called?",
+        "Boston is a beautiful city."
+      ],
+      "answer": "Is there a hospital nearby?",
+      "sourceId": "tat-3525538"
+    },
+    {
+      "type": "choice",
+      "prompt": "Dove si trova il negozio più vicino?",
+      "options": [
+        "When is the store open till?",
+        "Where is the nearest shop?",
+        "Is there a hospital nearby?"
+      ],
+      "answer": "Where is the nearest shop?",
+      "sourceId": "tat-656320"
+    },
+    {
+      "type": "choice",
+      "prompt": "Fino a quando è aperto il negozio?",
+      "options": [
+        "Boston is a beautiful city.",
+        "So, how is life in the big city?",
+        "When is the store open till?"
+      ],
+      "answer": "When is the store open till?",
+      "sourceId": "tat-2028582"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

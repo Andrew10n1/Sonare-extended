@@ -2,177 +2,651 @@
   "id": "it-a2-u12",
   "language": "it",
   "level": "A2",
-  "title": "Ripasso A2: una storia",
-  "canDo": "Consolidate A2: short stories and messages",
+  "title": "Little stories",
+  "canDo": "Tell short stories and what happened",
   "vocab": [
     {
-      "it": "all'improvviso",
-      "en": "suddenly"
+      "it": "dopo",
+      "en": "later; after",
+      "example": "Potreste aiutarci dopo la scuola?",
+      "exampleEn": "Could you help us after school?",
+      "exampleSourceId": "tat-1276371",
+      "source": "https://en.wiktionary.org/wiki/dopo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "successo",
+      "en": "success; hit",
+      "example": "È già successo più volte.",
+      "exampleEn": "It has already happened several times.",
+      "exampleSourceId": "tat-3230386",
+      "source": "https://en.wiktionary.org/wiki/successo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "storia",
+      "en": "history; story",
+      "example": "Perché è importante la storia?",
+      "exampleEn": "Why is history important?",
+      "exampleSourceId": "tat-4799637",
+      "source": "https://en.wiktionary.org/wiki/storia#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "mentre",
-      "en": "while"
+      "en": "while; as; while; whilst; whereas",
+      "example": "Le fa male mentre respira?",
+      "exampleEn": "Does it hurt when you breathe?",
+      "exampleSourceId": "tat-3256847",
+      "source": "https://en.wiktionary.org/wiki/mentre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "quando",
-      "en": "when"
-    },
-    {
-      "it": "allora",
-      "en": "then, so"
-    },
-    {
-      "it": "dopo",
-      "en": "after"
-    },
-    {
-      "it": "prima",
-      "en": "before"
+      "it": "però",
+      "en": "yet, but, however, nevertheless",
+      "example": "Mi piacerebbe dire di sì, però...",
+      "exampleEn": "I'd like to say yes, but...",
+      "exampleSourceId": "tat-1114015",
+      "source": "https://en.wiktionary.org/wiki/per%C3%B2#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "finalmente",
-      "en": "finally"
+      "en": "at last; in the end, lastly, finally",
+      "example": "Finalmente qualcuno d'accordo con me!",
+      "exampleEn": "At last someone agrees with me!",
+      "exampleSourceId": "tat-3902833",
+      "source": "https://en.wiktionary.org/wiki/finalmente#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "di nuovo",
-      "en": "again"
+      "it": "prima",
+      "en": "before; once, formerly",
+      "example": "Prima o poi lo faremo.",
+      "exampleEn": "Sooner or later, we'll do it.",
+      "exampleSourceId": "tat-2414915",
+      "source": "https://en.wiktionary.org/wiki/prima#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "d'un tratto",
-      "en": "all of a sudden"
+      "it": "niente",
+      "en": "nothing; anything",
+      "example": "Perché c'è qualcosa piuttosto che niente?",
+      "exampleEn": "Why is there something rather than nothing?",
+      "exampleSourceId": "tat-3358258",
+      "source": "https://en.wiktionary.org/wiki/niente#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "accorgersi",
-      "en": "to notice"
+      "it": "qualcosa",
+      "en": "something; anything",
+      "example": "Perché c'è qualcosa piuttosto che niente?",
+      "exampleEn": "Why is there something rather than nothing?",
+      "exampleSourceId": "tat-3358258",
+      "source": "https://en.wiktionary.org/wiki/qualcosa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "dimenticare",
-      "en": "to forget"
+      "it": "così",
+      "en": "so; like this/that",
+      "example": "Perché la vita è così?",
+      "exampleEn": "Why is life like that?",
+      "exampleSourceId": "tat-10670615",
+      "source": "https://en.wiktionary.org/wiki/cos%C3%AC#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "trovare",
-      "en": "to find"
+      "it": "casa",
+      "en": "house; home",
+      "example": "Perché hai deciso di comprare questa casa?",
+      "exampleEn": "Why did you decide to buy this house?",
+      "exampleSourceId": "tat-3413762",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "perdere",
-      "en": "to lose"
+      "it": "loro",
+      "en": "they, them; them, to them",
+      "example": "Qual è la loro storia?",
+      "exampleEn": "What's their story?",
+      "exampleSourceId": "tat-2436639",
+      "source": "https://en.wiktionary.org/wiki/loro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ricordarsi",
-      "en": "to remember"
+      "it": "vita",
+      "en": "life; waist",
+      "example": "Perché la vita è così?",
+      "exampleEn": "Why is life like that?",
+      "exampleSourceId": "tat-10670615",
+      "source": "https://en.wiktionary.org/wiki/vita#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "raccontare",
-      "en": "to tell a story"
+      "it": "qualcuno",
+      "en": "someone, somebody; anyone, anybody",
+      "example": "Finalmente qualcuno d'accordo con me!",
+      "exampleEn": "At last someone agrees with me!",
+      "exampleSourceId": "tat-3902833",
+      "source": "https://en.wiktionary.org/wiki/qualcuno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "è successo",
-      "en": "it happened"
+      "it": "nuovo",
+      "en": "new",
+      "example": "Il nuovo film fu un grande successo.",
+      "exampleEn": "The new film was a great success.",
+      "exampleSourceId": "tat-702464",
+      "source": "https://en.wiktionary.org/wiki/nuovo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la sorpresa",
-      "en": "surprise"
+      "it": "male",
+      "en": "badly, wrongly; evil, harm",
+      "example": "Le fa male mentre respira?",
+      "exampleEn": "Does it hurt when you breathe?",
+      "exampleSourceId": "tat-3256847",
+      "source": "https://en.wiktionary.org/wiki/male#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il portafoglio",
-      "en": "wallet"
+      "it": "grande",
+      "en": "really; great!",
+      "example": "Il nuovo film fu un grande successo.",
+      "exampleEn": "The new film was a great success.",
+      "exampleSourceId": "tat-702464",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la polizia",
-      "en": "police"
-    },
-    {
-      "it": "per fortuna",
-      "en": "luckily"
+      "it": "tuoi",
+      "en": "\"your parents\"",
+      "example": "Perché i tuoi occhi sono così grandi?",
+      "exampleEn": "Why are your eyes so big?",
+      "exampleSourceId": "tat-1521751",
+      "source": "https://en.wiktionary.org/wiki/tuoi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Ripasso A2: una storia",
-    "text": "Ieri mattina stavo tornando a casa dal lavoro. Pioveva e io avevo molta fretta. Mentre aspettavo l'autobus, mi sono accorta di non avere più il portafoglio. Ero sicura di averlo messo nella borsa, ma non c'era! Mi sono ricordata di essere entrata in un negozio un'ora prima. Allora sono tornata subito indietro. Il negoziante mi ha guardata e ha detto: Cerca questo? Aveva il mio portafoglio in mano. L'avevo dimenticato sul bancone! Dentro c'erano ancora i documenti e i soldi. Ero così contenta che gli ho comprato un caffè per ringraziarlo. Per fortuna non ho dovuto chiamare la polizia. Quando sono arrivata a casa, ho raccontato tutto a mia madre e lei ha riso: Succede sempre a te! Ho promesso di fare più attenzione, ma intanto sono felice.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Little stories",
+    "text": "Perché il cielo è blu?\nFinalmente qualcuno d'accordo con me!\nPerché è importante la storia?\nÈ già successo più volte.\nPotreste aiutarci dopo la scuola?\nLe fa male mentre respira?\nMi piacerebbe dire di sì, però...\nPrima o poi lo faremo.\nPerché vuoi comprare questo libro?\nPerché stai facendo questo per me?\nQual è la loro storia?\nLui ha molti libri di storia.\nPerché hai paura dei cani?\nPerché la vita è così?\nPerché ci sono delle stelle nel cielo?\nPerché c'è qualcosa piuttosto che niente?\nIl nuovo film fu un grande successo.\nVoi sapete perché questa data è importante?\nPerché il francese è così difficile?\nMi ha raccontato una storia interessante.\nPerché hai deciso di comprare questa casa?\nPerché va così spesso in bagno?\nChi siete, come siete arrivati qui, e perché?\nPerché i tuoi occhi sono così grandi?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Passato prossimo vs imperfetto: the imperfetto sets the scene (pioveva, avevo fretta, stavo tornando); the passato prossimo tells the events (mi sono accorta, sono tornata). Mentre + imperfetto = background action.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Pioveva.' Quando ha perso il portafoglio...",
-        "options": [
-          "c'era la pioggia",
-          "c'era il sole"
-        ],
-        "answer": "c'era la pioggia"
-      },
-      {
-        "prompt": "Il testo dice: 'L'avevo dimenticato sul bancone.' Il portafoglio era...",
-        "options": [
-          "nel negozio",
-          "in autobus"
-        ],
-        "answer": "nel negozio"
-      }
-    ]
+  "translations": {
+    "tat-653908": "Why is the sky blue?",
+    "tat-3902833": "At last someone agrees with me!",
+    "tat-4799637": "Why is history important?",
+    "tat-3230386": "It has already happened several times.",
+    "tat-1276371": "Could you help us after school?",
+    "tat-3256847": "Does it hurt when you breathe?",
+    "tat-1114015": "I'd like to say yes, but...",
+    "tat-2414915": "Sooner or later, we'll do it.",
+    "tat-794977": "Why do you want to buy this book?",
+    "tat-8013190": "Why are you doing this for me?",
+    "tat-2436639": "What's their story?",
+    "tat-666750": "He has a lot of books on history.",
+    "tat-6891283": "Why are you afraid of dogs?",
+    "tat-10670615": "Why is life like that?",
+    "tat-4843991": "Why are there stars in the sky?",
+    "tat-3358258": "Why is there something rather than nothing?",
+    "tat-702464": "The new film was a great success.",
+    "tat-5457705": "Do you know why this date is important?",
+    "tat-3174091": "Why is French so difficult?",
+    "tat-612694": "He told me an interesting story.",
+    "tat-3413762": "Why did you decide to buy this house?",
+    "tat-4741363": "Why does he go to the bathroom so often?",
+    "tat-643231": "Who are you, how did you come here, and why?",
+    "tat-1521751": "Why are your eyes so big?"
   },
+  "sources": [
+    {
+      "id": "tat-653908",
+      "type": "tatoeba",
+      "text": "Perché il cielo è blu?",
+      "translation": "Why is the sky blue?",
+      "url": "https://tatoeba.org/en/sentences/show/653908",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2595655"
+    },
+    {
+      "id": "tat-3902833",
+      "type": "tatoeba",
+      "text": "Finalmente qualcuno d'accordo con me!",
+      "translation": "At last someone agrees with me!",
+      "url": "https://tatoeba.org/en/sentences/show/3902833",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/8836054"
+    },
+    {
+      "id": "tat-4799637",
+      "type": "tatoeba",
+      "text": "Perché è importante la storia?",
+      "translation": "Why is history important?",
+      "url": "https://tatoeba.org/en/sentences/show/4799637",
+      "author": "valealb",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4494211"
+    },
+    {
+      "id": "tat-3230386",
+      "type": "tatoeba",
+      "text": "È già successo più volte.",
+      "translation": "It has already happened several times.",
+      "url": "https://tatoeba.org/en/sentences/show/3230386",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/8992779"
+    },
+    {
+      "id": "tat-1276371",
+      "type": "tatoeba",
+      "text": "Potreste aiutarci dopo la scuola?",
+      "translation": "Could you help us after school?",
+      "url": "https://tatoeba.org/en/sentences/show/1276371",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/320993"
+    },
+    {
+      "id": "tat-3256847",
+      "type": "tatoeba",
+      "text": "Le fa male mentre respira?",
+      "translation": "Does it hurt when you breathe?",
+      "url": "https://tatoeba.org/en/sentences/show/3256847",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1810715"
+    },
+    {
+      "id": "tat-1114015",
+      "type": "tatoeba",
+      "text": "Mi piacerebbe dire di sì, però...",
+      "translation": "I'd like to say yes, but...",
+      "url": "https://tatoeba.org/en/sentences/show/1114015",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/64761"
+    },
+    {
+      "id": "tat-2414915",
+      "type": "tatoeba",
+      "text": "Prima o poi lo faremo.",
+      "translation": "Sooner or later, we'll do it.",
+      "url": "https://tatoeba.org/en/sentences/show/2414915",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1127849"
+    },
+    {
+      "id": "tat-794977",
+      "type": "tatoeba",
+      "text": "Perché vuoi comprare questo libro?",
+      "translation": "Why do you want to buy this book?",
+      "url": "https://tatoeba.org/en/sentences/show/794977",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/16457"
+    },
+    {
+      "id": "tat-8013190",
+      "type": "tatoeba",
+      "text": "Perché stai facendo questo per me?",
+      "translation": "Why are you doing this for me?",
+      "url": "https://tatoeba.org/en/sentences/show/8013190",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5782946"
+    },
+    {
+      "id": "tat-2436639",
+      "type": "tatoeba",
+      "text": "Qual è la loro storia?",
+      "translation": "What's their story?",
+      "url": "https://tatoeba.org/en/sentences/show/2436639",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2234136"
+    },
+    {
+      "id": "tat-666750",
+      "type": "tatoeba",
+      "text": "Lui ha molti libri di storia.",
+      "translation": "He has a lot of books on history.",
+      "url": "https://tatoeba.org/en/sentences/show/666750",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/304790"
+    },
+    {
+      "id": "tat-6891283",
+      "type": "tatoeba",
+      "text": "Perché hai paura dei cani?",
+      "translation": "Why are you afraid of dogs?",
+      "url": "https://tatoeba.org/en/sentences/show/6891283",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/12460838"
+    },
+    {
+      "id": "tat-10670615",
+      "type": "tatoeba",
+      "text": "Perché la vita è così?",
+      "translation": "Why is life like that?",
+      "url": "https://tatoeba.org/en/sentences/show/10670615",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/10627363"
+    },
+    {
+      "id": "tat-4843991",
+      "type": "tatoeba",
+      "text": "Perché ci sono delle stelle nel cielo?",
+      "translation": "Why are there stars in the sky?",
+      "url": "https://tatoeba.org/en/sentences/show/4843991",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3556998"
+    },
+    {
+      "id": "tat-3358258",
+      "type": "tatoeba",
+      "text": "Perché c'è qualcosa piuttosto che niente?",
+      "translation": "Why is there something rather than nothing?",
+      "url": "https://tatoeba.org/en/sentences/show/3358258",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/950922"
+    },
+    {
+      "id": "tat-702464",
+      "type": "tatoeba",
+      "text": "Il nuovo film fu un grande successo.",
+      "translation": "The new film was a great success.",
+      "url": "https://tatoeba.org/en/sentences/show/702464",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/701730"
+    },
+    {
+      "id": "tat-5457705",
+      "type": "tatoeba",
+      "text": "Voi sapete perché questa data è importante?",
+      "translation": "Do you know why this date is important?",
+      "url": "https://tatoeba.org/en/sentences/show/5457705",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/755228"
+    },
+    {
+      "id": "tat-3174091",
+      "type": "tatoeba",
+      "text": "Perché il francese è così difficile?",
+      "translation": "Why is French so difficult?",
+      "url": "https://tatoeba.org/en/sentences/show/3174091",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3174092"
+    },
+    {
+      "id": "tat-612694",
+      "type": "tatoeba",
+      "text": "Mi ha raccontato una storia interessante.",
+      "translation": "He told me an interesting story.",
+      "url": "https://tatoeba.org/en/sentences/show/612694",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/297479"
+    },
+    {
+      "id": "tat-3413762",
+      "type": "tatoeba",
+      "text": "Perché hai deciso di comprare questa casa?",
+      "translation": "Why did you decide to buy this house?",
+      "url": "https://tatoeba.org/en/sentences/show/3413762",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1044924"
+    },
+    {
+      "id": "tat-4741363",
+      "type": "tatoeba",
+      "text": "Perché va così spesso in bagno?",
+      "translation": "Why does he go to the bathroom so often?",
+      "url": "https://tatoeba.org/en/sentences/show/4741363",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/13068325"
+    },
+    {
+      "id": "tat-643231",
+      "type": "tatoeba",
+      "text": "Chi siete, come siete arrivati qui, e perché?",
+      "translation": "Who are you, how did you come here, and why?",
+      "url": "https://tatoeba.org/en/sentences/show/643231",
+      "author": "rado",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1614297"
+    },
+    {
+      "id": "tat-1521751",
+      "type": "tatoeba",
+      "text": "Perché i tuoi occhi sono così grandi?",
+      "translation": "Why are your eyes so big?",
+      "url": "https://tatoeba.org/en/sentences/show/1521751",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/36496"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Which verb sets the scene?",
+      "type": "gap",
+      "prompt": "____ qualcuno d'accordo con me!",
       "options": [
-        "Pioveva.",
-        "È piovuto.",
-        "Pioverà."
+        "Successo",
+        "Finalmente",
+        "Qualcuno"
       ],
-      "answer": "Pioveva."
+      "answer": "Finalmente",
+      "sourceId": "tat-3902833"
     },
     {
       "type": "gap",
-      "prompt": "Mentre ____ l'autobus, ho visto un amico.",
+      "prompt": "Perché è importante la ____?",
       "options": [
-        "aspettavo",
-        "ho aspettato",
-        "aspetterò"
+        "male",
+        "storia",
+        "qualcuno"
       ],
-      "answer": "aspettavo"
+      "answer": "storia",
+      "sourceId": "tat-4799637"
     },
     {
       "type": "gap",
-      "prompt": "All'improvviso ____ che il portafoglio non c'era.",
+      "prompt": "È già ____ più volte.",
       "options": [
-        "mi sono accorta",
-        "mi accorgevo",
-        "mi accorgerò"
+        "prima",
+        "niente",
+        "successo"
       ],
-      "answer": "mi sono accorta"
+      "answer": "successo",
+      "sourceId": "tat-3230386"
     },
     {
       "type": "gap",
-      "prompt": "Quando ero piccola, ____ spesso dai nonni.",
+      "prompt": "Potreste aiutarci ____ la scuola?",
       "options": [
-        "andavo",
-        "sono andata",
-        "andrò"
+        "grande",
+        "dopo",
+        "tuoi"
       ],
-      "answer": "andavo"
+      "answer": "dopo",
+      "sourceId": "tat-1276371"
+    },
+    {
+      "type": "gap",
+      "prompt": "Le fa male ____ respira?",
+      "options": [
+        "mentre",
+        "casa",
+        "male"
+      ],
+      "answer": "mentre",
+      "sourceId": "tat-3256847"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi piacerebbe dire di sì, ____...",
+      "options": [
+        "dopo",
+        "mentre",
+        "però"
+      ],
+      "answer": "però",
+      "sourceId": "tat-1114015"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ o poi lo faremo.",
+      "options": [
+        "Prima",
+        "Niente",
+        "Dopo"
+      ],
+      "answer": "Prima",
+      "sourceId": "tat-2414915"
+    },
+    {
+      "type": "gap",
+      "prompt": "Qual è la loro ____?",
+      "options": [
+        "così",
+        "storia",
+        "nuovo"
+      ],
+      "answer": "storia",
+      "sourceId": "tat-2436639"
     },
     {
       "type": "choice",
-      "prompt": "'Per fortuna' means...",
+      "prompt": "Voi sapete perché questa data è importante?",
       "options": [
-        "luckily",
-        "unfortunately",
-        "suddenly"
+        "Do you know why this date is important?",
+        "Why is history important?",
+        "He has a lot of books on history."
       ],
-      "answer": "luckily"
+      "answer": "Do you know why this date is important?",
+      "sourceId": "tat-5457705"
     },
     {
       "type": "choice",
-      "prompt": "'Allora' in a story often means...",
+      "prompt": "Perché stai facendo questo per me?",
       "options": [
-        "then, so",
-        "never",
-        "yesterday"
+        "Why do you want to buy this book?",
+        "Why are you doing this for me?",
+        "Could you help us after school?"
       ],
-      "answer": "then, so"
+      "answer": "Why are you doing this for me?",
+      "sourceId": "tat-8013190"
+    },
+    {
+      "type": "choice",
+      "prompt": "Perché c'è qualcosa piuttosto che niente?",
+      "options": [
+        "Why is there something rather than nothing?",
+        "At last someone agrees with me!",
+        "The new film was a great success."
+      ],
+      "answer": "Why is there something rather than nothing?",
+      "sourceId": "tat-3358258"
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi piacerebbe dire di sì, però...",
+      "options": [
+        "Why is life like that?",
+        "I'd like to say yes, but...",
+        "What's their story?"
+      ],
+      "answer": "I'd like to say yes, but...",
+      "sourceId": "tat-1114015"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

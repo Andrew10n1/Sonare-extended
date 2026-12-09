@@ -2,177 +2,638 @@
   "id": "it-a2-u04",
   "language": "it",
   "level": "A2",
-  "title": "Progetti per l'estate",
+  "title": "Plans and the future",
   "canDo": "Talk about plans and arrangements",
   "vocab": [
     {
-      "it": "il progetto",
-      "en": "plan"
-    },
-    {
-      "it": "il futuro",
-      "en": "future"
-    },
-    {
-      "it": "l'anno prossimo",
-      "en": "next year"
-    },
-    {
-      "it": "tra un mese",
-      "en": "in a month"
-    },
-    {
       "it": "domani",
-      "en": "tomorrow"
+      "en": "tomorrow",
+      "example": "Come sarà il tempo domani?",
+      "exampleEn": "What will the weather be like tomorrow?",
+      "exampleSourceId": "tat-3256386",
+      "source": "https://en.wiktionary.org/wiki/domani#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "dopodomani",
-      "en": "day after tomorrow"
+      "it": "futuro",
+      "en": "future; soon-to-be",
+      "example": "Possiamo andare sulla luna nel futuro prossimo?",
+      "exampleEn": "Can we get to the moon in the near future?",
+      "exampleSourceId": "tat-883347",
+      "source": "https://en.wiktionary.org/wiki/futuro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "andrò",
-      "en": "I will go"
+      "it": "prossimo",
+      "en": "very near, near, close; next",
+      "example": "Chi sarà il nostro prossimo presidente?",
+      "exampleEn": "Who will be our next president?",
+      "exampleSourceId": "tat-5591856",
+      "source": "https://en.wiktionary.org/wiki/prossimo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "farò",
-      "en": "I will do"
+      "it": "progetto",
+      "en": "plan, project, design, scheme, layout",
+      "example": "Questo è il mio progetto preferito.",
+      "exampleEn": "This is my favorite project.",
+      "exampleSourceId": "tat-500211",
+      "source": "https://en.wiktionary.org/wiki/progetto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sarò",
-      "en": "I will be"
+      "it": "vacanza",
+      "en": "holiday, vacation",
+      "example": "Tu quante settimane di vacanza hai?",
+      "exampleEn": "How many weeks of vacation do you have?",
+      "exampleSourceId": "tat-3022773",
+      "source": "https://en.wiktionary.org/wiki/vacanza#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "avrò",
-      "en": "I will have"
+      "it": "casa",
+      "en": "house; home",
+      "example": "Lei sarà a casa per Natale?",
+      "exampleEn": "Will you be home for Christmas?",
+      "exampleSourceId": "tat-5470308",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "partirò",
-      "en": "I will leave"
+      "it": "altro",
+      "en": "other, another, more, further, else; previous, last",
+      "example": "Domani sarà un altro giorno.",
+      "exampleEn": "Tomorrow will be another day.",
+      "exampleSourceId": "tat-1869236",
+      "source": "https://en.wiktionary.org/wiki/altro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "pensare di",
-      "en": "to plan to, think of"
+      "it": "andare",
+      "en": "to go; to attend",
+      "example": "Possiamo andare sulla luna nel futuro prossimo?",
+      "exampleEn": "Can we get to the moon in the near future?",
+      "exampleSourceId": "tat-883347",
+      "source": "https://en.wiktionary.org/wiki/andare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "stare per",
-      "en": "to be about to"
+      "it": "tempo",
+      "en": "time; time, age, period",
+      "example": "Come sarà il tempo domani?",
+      "exampleEn": "What will the weather be like tomorrow?",
+      "exampleSourceId": "tat-3256386",
+      "source": "https://en.wiktionary.org/wiki/tempo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sperare",
-      "en": "to hope"
+      "it": "quanto",
+      "en": "how much, how many, however much, however many; how much, however much",
+      "example": "Quanto è lontana dalla prossima città?",
+      "exampleEn": "How far is it to the next town?",
+      "exampleSourceId": "tat-2170788",
+      "source": "https://en.wiktionary.org/wiki/quanto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "le vacanze",
-      "en": "holiday"
+      "it": "volta",
+      "en": "time, instance, occasion; turn",
+      "example": "Farò meglio la prossima volta.",
+      "exampleEn": "I'll do better next time.",
+      "exampleSourceId": "tat-2074002",
+      "source": "https://en.wiktionary.org/wiki/volta#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il mare",
-      "en": "sea"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Io avrò bisogno del tuo aiuto.",
+      "exampleEn": "I'll need your help.",
+      "exampleSourceId": "tat-4089359",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la montagna",
-      "en": "mountain"
+      "it": "meglio",
+      "en": "better, best; better",
+      "example": "Farò meglio la prossima volta.",
+      "exampleEn": "I'll do better next time.",
+      "exampleSourceId": "tat-2074002",
+      "source": "https://en.wiktionary.org/wiki/meglio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "prenotare",
-      "en": "to book"
+      "it": "giorno",
+      "en": "day",
+      "example": "Domani sarà un altro giorno.",
+      "exampleEn": "Tomorrow will be another day.",
+      "exampleSourceId": "tat-1869236",
+      "source": "https://en.wiktionary.org/wiki/giorno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "risparmiare",
-      "en": "to save money"
+      "it": "parlare",
+      "en": "to talk, to speak; to cant",
+      "example": "Sarà difficile per lui parlare in pubblico.",
+      "exampleEn": "It will be difficult for him to speak in public.",
+      "exampleSourceId": "tat-621036",
+      "source": "https://en.wiktionary.org/wiki/parlare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "probabilmente",
-      "en": "probably"
+      "it": "dalla",
+      "en": "a surname",
+      "example": "Quanto è lontana dalla prossima città?",
+      "exampleEn": "How far is it to the next town?",
+      "exampleSourceId": "tat-2170788",
+      "source": "https://en.wiktionary.org/wiki/dalla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "sulla",
+      "en": "plant of the genus Sulla, particularly Sulla coronaria.",
+      "example": "Possiamo andare sulla luna nel futuro prossimo?",
+      "exampleEn": "Can we get to the moon in the near future?",
+      "exampleSourceId": "tat-883347",
+      "source": "https://en.wiktionary.org/wiki/sulla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "nostro",
+      "en": "our; of ours",
+      "example": "Chi sarà il nostro prossimo presidente?",
+      "exampleEn": "Who will be our next president?",
+      "exampleSourceId": "tat-5591856",
+      "source": "https://en.wiktionary.org/wiki/nostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Progetti per l'estate",
-    "text": "Quest'estate ho molti progetti. Tra un mese finirò l'università e finalmente avrò un po' di tempo libero. Penso di partire per la Sicilia con due amici. Prenoteremo un appartamento vicino al mare e visiteremo Palermo e Siracusa. Probabilmente andremo in aereo, perché costa meno del treno. Io risparmierò un po' di soldi lavorando in un bar a giugno. A luglio staremo al mare per due settimane: nuoteremo, mangeremo il gelato e faremo lunghe passeggiate la sera. Ad agosto tornerò a casa e aiuterò i miei genitori in giardino. Spero che il tempo sia bello! A settembre cercherò un lavoro in una scuola. Sarà un'estate molto bella, e sono sicuro che non la dimenticherò mai. Naturalmente i piani possono cambiare, ma mi piace pensare al futuro e preparare tutto con calma insieme ai miei amici.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Plans and the future",
+    "text": "Come sarà il tempo domani?\nChi sarà il nostro prossimo presidente?\nPossiamo andare sulla luna nel futuro prossimo?\nIo andrò a Tokyo domani.\nFarò meglio la prossima volta.\nQuesto è il mio progetto preferito.\nTu quante settimane di vacanza hai?\nIo avrò bisogno del tuo aiuto.\nOggi è sabato e domani sarà domenica.\nSarà un buon marito per lei.\nÈ sicuro che domani il tempo sarà buono.\nIo andrò a New York la settimana prossima.\nLei sarà a casa per Natale?\nSarà difficile per lui parlare in pubblico.\nLa riunione avrà luogo domani.\nVoglio imparare il cinese l'anno prossimo.\nQuanti anni avrai l'anno prossimo?\nDomani sarà un altro giorno.\nAvete tempo di aiutarci domani?\nQual è il vostro piano per domani?\nQuanto è lontana dalla prossima città?\nLa cena sarà pronta presto.\nQuesto può aspettare fino a domani?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Futuro semplice: -are/-ere → -erò (parlerò, prenderò), -ire → -irò (partirò). Irregular: essere → sarò, avere → avrò, andare → andrò, fare → farò.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Penso di partire per la Sicilia.' La destinazione è...",
-        "options": [
-          "la Sicilia",
-          "la Sardegna"
-        ],
-        "answer": "la Sicilia"
-      },
-      {
-        "prompt": "Il testo dice: 'A luglio staremo al mare.' Quanto tempo?",
-        "options": [
-          "due settimane",
-          "due mesi"
-        ],
-        "answer": "due settimane"
-      }
-    ]
+  "translations": {
+    "tat-3256386": "What will the weather be like tomorrow?",
+    "tat-5591856": "Who will be our next president?",
+    "tat-883347": "Can we get to the moon in the near future?",
+    "tat-3252441": "I will go to Tokyo tomorrow.",
+    "tat-2074002": "I'll do better next time.",
+    "tat-500211": "This is my favorite project.",
+    "tat-3022773": "How many weeks of vacation do you have?",
+    "tat-4089359": "I'll need your help.",
+    "tat-894735": "Today is Saturday and tomorrow will be Sunday.",
+    "tat-4904561": "He will make her a good husband.",
+    "tat-2786156": "The weather will definitely be good tomorrow.",
+    "tat-3372542": "I will go to New York next week.",
+    "tat-5470308": "Will you be home for Christmas?",
+    "tat-621036": "It will be difficult for him to speak in public.",
+    "tat-1004053": "The meeting will take place tomorrow.",
+    "tat-409535": "I want to learn Chinese next year.",
+    "tat-602338": "How old will you be next year?",
+    "tat-1869236": "Tomorrow will be another day.",
+    "tat-7791862": "Do you have time to help us tomorrow?",
+    "tat-6448560": "What's your plan for tomorrow?",
+    "tat-2170788": "How far is it to the next town?",
+    "tat-380177": "Dinner will be ready soon.",
+    "tat-4096001": "Can this wait until tomorrow?"
   },
+  "sources": [
+    {
+      "id": "tat-3256386",
+      "type": "tatoeba",
+      "text": "Come sarà il tempo domani?",
+      "translation": "What will the weather be like tomorrow?",
+      "url": "https://tatoeba.org/en/sentences/show/3256386",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/687444"
+    },
+    {
+      "id": "tat-5591856",
+      "type": "tatoeba",
+      "text": "Chi sarà il nostro prossimo presidente?",
+      "translation": "Who will be our next president?",
+      "url": "https://tatoeba.org/en/sentences/show/5591856",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5590739"
+    },
+    {
+      "id": "tat-883347",
+      "type": "tatoeba",
+      "text": "Possiamo andare sulla luna nel futuro prossimo?",
+      "translation": "Can we get to the moon in the near future?",
+      "url": "https://tatoeba.org/en/sentences/show/883347",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/18756"
+    },
+    {
+      "id": "tat-3252441",
+      "type": "tatoeba",
+      "text": "Io andrò a Tokyo domani.",
+      "translation": "I will go to Tokyo tomorrow.",
+      "url": "https://tatoeba.org/en/sentences/show/3252441",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/261942"
+    },
+    {
+      "id": "tat-2074002",
+      "type": "tatoeba",
+      "text": "Farò meglio la prossima volta.",
+      "translation": "I'll do better next time.",
+      "url": "https://tatoeba.org/en/sentences/show/2074002",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1890888"
+    },
+    {
+      "id": "tat-500211",
+      "type": "tatoeba",
+      "text": "Questo è il mio progetto preferito.",
+      "translation": "This is my favorite project.",
+      "url": "https://tatoeba.org/en/sentences/show/500211",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/433393"
+    },
+    {
+      "id": "tat-3022773",
+      "type": "tatoeba",
+      "text": "Tu quante settimane di vacanza hai?",
+      "translation": "How many weeks of vacation do you have?",
+      "url": "https://tatoeba.org/en/sentences/show/3022773",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2753400"
+    },
+    {
+      "id": "tat-4089359",
+      "type": "tatoeba",
+      "text": "Io avrò bisogno del tuo aiuto.",
+      "translation": "I'll need your help.",
+      "url": "https://tatoeba.org/en/sentences/show/4089359",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2548301"
+    },
+    {
+      "id": "tat-894735",
+      "type": "tatoeba",
+      "text": "Oggi è sabato e domani sarà domenica.",
+      "translation": "Today is Saturday and tomorrow will be Sunday.",
+      "url": "https://tatoeba.org/en/sentences/show/894735",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/894733"
+    },
+    {
+      "id": "tat-4904561",
+      "type": "tatoeba",
+      "text": "Sarà un buon marito per lei.",
+      "translation": "He will make her a good husband.",
+      "url": "https://tatoeba.org/en/sentences/show/4904561",
+      "author": "Mauro86web",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/302664"
+    },
+    {
+      "id": "tat-2786156",
+      "type": "tatoeba",
+      "text": "È sicuro che domani il tempo sarà buono.",
+      "translation": "The weather will definitely be good tomorrow.",
+      "url": "https://tatoeba.org/en/sentences/show/2786156",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3675027"
+    },
+    {
+      "id": "tat-3372542",
+      "type": "tatoeba",
+      "text": "Io andrò a New York la settimana prossima.",
+      "translation": "I will go to New York next week.",
+      "url": "https://tatoeba.org/en/sentences/show/3372542",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/325057"
+    },
+    {
+      "id": "tat-5470308",
+      "type": "tatoeba",
+      "text": "Lei sarà a casa per Natale?",
+      "translation": "Will you be home for Christmas?",
+      "url": "https://tatoeba.org/en/sentences/show/5470308",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1125715"
+    },
+    {
+      "id": "tat-621036",
+      "type": "tatoeba",
+      "text": "Sarà difficile per lui parlare in pubblico.",
+      "translation": "It will be difficult for him to speak in public.",
+      "url": "https://tatoeba.org/en/sentences/show/621036",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/284626"
+    },
+    {
+      "id": "tat-1004053",
+      "type": "tatoeba",
+      "text": "La riunione avrà luogo domani.",
+      "translation": "The meeting will take place tomorrow.",
+      "url": "https://tatoeba.org/en/sentences/show/1004053",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/49150"
+    },
+    {
+      "id": "tat-409535",
+      "type": "tatoeba",
+      "text": "Voglio imparare il cinese l'anno prossimo.",
+      "translation": "I want to learn Chinese next year.",
+      "url": "https://tatoeba.org/en/sentences/show/409535",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/409536"
+    },
+    {
+      "id": "tat-602338",
+      "type": "tatoeba",
+      "text": "Quanti anni avrai l'anno prossimo?",
+      "translation": "How old will you be next year?",
+      "url": "https://tatoeba.org/en/sentences/show/602338",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/17630"
+    },
+    {
+      "id": "tat-1869236",
+      "type": "tatoeba",
+      "text": "Domani sarà un altro giorno.",
+      "translation": "Tomorrow will be another day.",
+      "url": "https://tatoeba.org/en/sentences/show/1869236",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/877467"
+    },
+    {
+      "id": "tat-7791862",
+      "type": "tatoeba",
+      "text": "Avete tempo di aiutarci domani?",
+      "translation": "Do you have time to help us tomorrow?",
+      "url": "https://tatoeba.org/en/sentences/show/7791862",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5795736"
+    },
+    {
+      "id": "tat-6448560",
+      "type": "tatoeba",
+      "text": "Qual è il vostro piano per domani?",
+      "translation": "What's your plan for tomorrow?",
+      "url": "https://tatoeba.org/en/sentences/show/6448560",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6438437"
+    },
+    {
+      "id": "tat-2170788",
+      "type": "tatoeba",
+      "text": "Quanto è lontana dalla prossima città?",
+      "translation": "How far is it to the next town?",
+      "url": "https://tatoeba.org/en/sentences/show/2170788",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1103024"
+    },
+    {
+      "id": "tat-380177",
+      "type": "tatoeba",
+      "text": "La cena sarà pronta presto.",
+      "translation": "Dinner will be ready soon.",
+      "url": "https://tatoeba.org/en/sentences/show/380177",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/32412"
+    },
+    {
+      "id": "tat-4096001",
+      "type": "tatoeba",
+      "text": "Questo può aspettare fino a domani?",
+      "translation": "Can this wait until tomorrow?",
+      "url": "https://tatoeba.org/en/sentences/show/4096001",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2951566"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Future of 'andare' (io):",
+      "type": "gap",
+      "prompt": "Come sarà il tempo ____?",
       "options": [
-        "andrò",
-        "andavo",
-        "sono andato"
+        "domani",
+        "meglio",
+        "prossimo"
       ],
-      "answer": "andrò"
+      "answer": "domani",
+      "sourceId": "tat-3256386"
     },
     {
       "type": "gap",
-      "prompt": "Domani ____ al mare. (noi, andare)",
+      "prompt": "Chi sarà il nostro ____ presidente?",
       "options": [
-        "andremo",
-        "andiamo ieri",
-        "andavamo"
+        "nostro",
+        "quanto",
+        "prossimo"
       ],
-      "answer": "andremo"
+      "answer": "prossimo",
+      "sourceId": "tat-5591856"
     },
     {
       "type": "gap",
-      "prompt": "L'anno prossimo io ____ ventisei anni. (avere)",
+      "prompt": "Possiamo andare sulla luna nel ____ prossimo?",
       "options": [
-        "avrò",
-        "ho",
-        "avevo"
+        "futuro",
+        "altro",
+        "prossimo"
       ],
-      "answer": "avrò"
+      "answer": "futuro",
+      "sourceId": "tat-883347"
     },
     {
       "type": "gap",
-      "prompt": "Tra un mese ____ le vacanze. (iniziare)",
+      "prompt": "Io andrò a Tokyo ____.",
       "options": [
-        "inizieranno",
-        "iniziavano",
-        "hanno iniziato"
+        "dalla",
+        "domani",
+        "prossimo"
       ],
-      "answer": "inizieranno"
+      "answer": "domani",
+      "sourceId": "tat-3252441"
+    },
+    {
+      "type": "gap",
+      "prompt": "Farò meglio la prossima ____.",
+      "options": [
+        "volta",
+        "tempo",
+        "bisogno"
+      ],
+      "answer": "volta",
+      "sourceId": "tat-2074002"
+    },
+    {
+      "type": "gap",
+      "prompt": "Questo è il mio ____ preferito.",
+      "options": [
+        "progetto",
+        "parlare",
+        "sulla"
+      ],
+      "answer": "progetto",
+      "sourceId": "tat-500211"
+    },
+    {
+      "type": "gap",
+      "prompt": "Tu quante settimane di ____ hai?",
+      "options": [
+        "domani",
+        "meglio",
+        "vacanza"
+      ],
+      "answer": "vacanza",
+      "sourceId": "tat-3022773"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io avrò ____ del tuo aiuto.",
+      "options": [
+        "bisogno",
+        "altro",
+        "dalla"
+      ],
+      "answer": "bisogno",
+      "sourceId": "tat-4089359"
     },
     {
       "type": "choice",
-      "prompt": "'Pensare di + infinitive' expresses...",
+      "prompt": "Quanti anni avrai l'anno prossimo?",
       "options": [
-        "a plan or intention",
-        "a past habit",
-        "an order"
+        "How old will you be next year?",
+        "He will make her a good husband.",
+        "Will you be home for Christmas?"
       ],
-      "answer": "a plan or intention"
+      "answer": "How old will you be next year?",
+      "sourceId": "tat-602338"
     },
     {
       "type": "choice",
-      "prompt": "'Dopodomani' means...",
+      "prompt": "Sarà un buon marito per lei.",
       "options": [
-        "the day after tomorrow",
-        "yesterday",
-        "every day"
+        "I want to learn Chinese next year.",
+        "How many weeks of vacation do you have?",
+        "He will make her a good husband."
       ],
-      "answer": "the day after tomorrow"
+      "answer": "He will make her a good husband.",
+      "sourceId": "tat-4904561"
+    },
+    {
+      "type": "choice",
+      "prompt": "Chi sarà il nostro prossimo presidente?",
+      "options": [
+        "Who will be our next president?",
+        "Dinner will be ready soon.",
+        "This is my favorite project."
+      ],
+      "answer": "Who will be our next president?",
+      "sourceId": "tat-5591856"
+    },
+    {
+      "type": "choice",
+      "prompt": "Farò meglio la prossima volta.",
+      "options": [
+        "Dinner will be ready soon.",
+        "I'll do better next time.",
+        "Who will be our next president?"
+      ],
+      "answer": "I'll do better next time.",
+      "sourceId": "tat-2074002"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

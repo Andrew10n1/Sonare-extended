@@ -2,177 +2,599 @@
   "id": "it-a2-u05",
   "language": "it",
   "level": "A2",
-  "title": "Al mercato",
+  "title": "Shopping for food",
   "canDo": "Shop for food, compare prices",
   "vocab": [
     {
-      "it": "il mercato",
-      "en": "market"
+      "it": "carne",
+      "en": "meat, flesh",
+      "example": "Preferisco il pesce alla carne.",
+      "exampleEn": "I prefer fish to meat.",
+      "exampleSourceId": "tat-642681",
+      "source": "https://en.wiktionary.org/wiki/carne#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la frutta",
-      "en": "fruit"
+      "it": "costa",
+      "en": "meanings related to the literal sense:; a cut of meat",
+      "example": "Quanto costa un biglietto per il cinema?",
+      "exampleEn": "How much does a cinema ticket cost?",
+      "exampleSourceId": "tat-861992",
+      "source": "https://en.wiktionary.org/wiki/costa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la verdura",
-      "en": "vegetables"
+      "it": "pesce",
+      "en": "fish; penis",
+      "example": "Preferisco il pesce alla carne.",
+      "exampleEn": "I prefer fish to meat.",
+      "exampleSourceId": "tat-642681",
+      "source": "https://en.wiktionary.org/wiki/pesce#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il formaggio",
-      "en": "cheese"
+      "it": "mercato",
+      "en": "market",
+      "example": "Il pesce è a buon mercato oggi.",
+      "exampleEn": "Fish is cheap today.",
+      "exampleSourceId": "tat-2730678",
+      "source": "https://en.wiktionary.org/wiki/mercato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la carne",
-      "en": "meat"
+      "it": "ancora",
+      "en": "still; again",
+      "example": "Il pesce è ancora vivo?",
+      "exampleEn": "Is the fish still alive?",
+      "exampleSourceId": "tat-1273326",
+      "source": "https://en.wiktionary.org/wiki/ancora#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il pesce",
-      "en": "fish"
+      "it": "casa",
+      "en": "house; home",
+      "example": "La scuola è a cinque chilometri da casa mia.",
+      "exampleEn": "The school is five kilometers from my home.",
+      "exampleSourceId": "tat-906015",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "un chilo di",
-      "en": "a kilo of"
+      "it": "credo",
+      "en": "creed",
+      "example": "Credo che questo pesce sia un pesce d'acqua dolce.",
+      "exampleEn": "I believe this fish is a freshwater fish.",
+      "exampleSourceId": "tat-602388",
+      "source": "https://en.wiktionary.org/wiki/credo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "un etto di",
-      "en": "100 grams of"
+      "it": "quanto",
+      "en": "how much, how many, however much, however many; how much, however much",
+      "example": "Quanto costa un biglietto per il cinema?",
+      "exampleEn": "How much does a cinema ticket cost?",
+      "exampleSourceId": "tat-861992",
+      "source": "https://en.wiktionary.org/wiki/quanto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "fresco",
-      "en": "fresh"
+      "it": "volta",
+      "en": "time, instance, occasion; turn",
+      "example": "Andava al mercato una volta alla settimana.",
+      "exampleEn": "She went to the market once a week.",
+      "exampleSourceId": "tat-1354400",
+      "source": "https://en.wiktionary.org/wiki/volta#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "più caro",
-      "en": "more expensive"
+      "it": "giorno",
+      "en": "day",
+      "example": "Il cane mangia molta carne ogni giorno.",
+      "exampleEn": "The dog eats a lot of meat every day.",
+      "exampleSourceId": "tat-719203",
+      "source": "https://en.wiktionary.org/wiki/giorno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "meno caro",
-      "en": "cheaper"
+      "it": "ogni",
+      "en": "each, every",
+      "example": "Il cane mangia molta carne ogni giorno.",
+      "exampleEn": "The dog eats a lot of meat every day.",
+      "exampleSourceId": "tat-719203",
+      "source": "https://en.wiktionary.org/wiki/ogni#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il migliore",
-      "en": "the best"
+      "it": "grande",
+      "en": "really; great!",
+      "example": "Ho preso un pesce grande ieri.",
+      "exampleEn": "I caught a big fish yesterday.",
+      "exampleSourceId": "tat-1268759",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "costare",
-      "en": "to cost"
+      "it": "oggi",
+      "en": "today",
+      "example": "Il pesce è a buon mercato oggi.",
+      "exampleEn": "Fish is cheap today.",
+      "exampleSourceId": "tat-2730678",
+      "source": "https://en.wiktionary.org/wiki/oggi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "lo prendo",
-      "en": "I'll take it"
+      "it": "preso",
+      "en": "busy, taken up, preoccupied; taken, occupied",
+      "example": "Ho preso un pesce grande ieri.",
+      "exampleEn": "I caught a big fish yesterday.",
+      "exampleSourceId": "tat-1268759",
+      "source": "https://en.wiktionary.org/wiki/preso#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "li prendo",
-      "en": "I'll take them"
+      "it": "testa",
+      "en": "head; obverse",
+      "example": "Costa un occhio della testa.",
+      "exampleEn": "It costs an arm and a leg.",
+      "exampleSourceId": "tat-2986649",
+      "source": "https://en.wiktionary.org/wiki/testa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ne vorrei due",
-      "en": "I'd like two of them"
+      "it": "quale",
+      "en": "what?; which?",
+      "example": "Quale ti piace di più, il pollo o il pesce?",
+      "exampleEn": "Which do you like better, chicken or fish?",
+      "exampleSourceId": "tat-1004010",
+      "source": "https://en.wiktionary.org/wiki/quale#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "un po' di",
-      "en": "some, a little"
+      "it": "settimana",
+      "en": "week",
+      "example": "Andava al mercato una volta alla settimana.",
+      "exampleEn": "She went to the market once a week.",
+      "exampleSourceId": "tat-1354400",
+      "source": "https://en.wiktionary.org/wiki/settimana#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "qualcos'altro?",
-      "en": "anything else?"
-    },
-    {
-      "it": "lo sconto",
-      "en": "discount"
-    },
-    {
-      "it": "il resto",
-      "en": "change"
+      "it": "scuola",
+      "en": "school; class, lesson",
+      "example": "La scuola è a cinque chilometri da casa mia.",
+      "exampleEn": "The school is five kilometers from my home.",
+      "exampleSourceId": "tat-906015",
+      "source": "https://en.wiktionary.org/wiki/scuola#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Al mercato",
-    "text": "Sabato mattina vado sempre al mercato vicino a casa. Là la frutta e la verdura sono più fresche che al supermercato e spesso costano meno. Oggi voglio comprare delle mele e dei pomodori. Chiedo al venditore: Quanto costano le mele? Lui risponde: Due euro al chilo, sono le migliori della zona. Le prendo, dico io, e ne vorrei un chilo. Poi vedo i pomodori: sono più cari delle mele, ma sembrano molto buoni, quindi li prendo. Compro anche un po' di formaggio e un etto di prosciutto. Il venditore mi chiede: Qualcos'altro? Io rispondo: No, grazie, è tutto. Pago dieci euro e il venditore mi dà il resto. Torno a casa contenta con le borse piene e preparo un bel pranzo.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Shopping for food",
+    "text": "Preferisco il pesce alla carne.\nIl pesce è a buon mercato oggi.\nQuanto costa un biglietto per il cinema?\nLa scuola è a cinque chilometri da casa mia.\nCome si chiama questo pesce in inglese?\nIl pesce è ancora vivo?\nChe ne dice di pesce per cena?\nLo spirito è forte, ma la carne è debole.\nHo preso un pesce grande ieri.\nIl libro costa quattro dollari.\nHai mai mangiato carne di cane?\nL'hai comprato al mercato nero?\nAndava al mercato una volta alla settimana.\nIl cane mangia molta carne ogni giorno.\nCosta un occhio della testa.\nQuale ti piace di più, il pollo o il pesce?\nQuesto pesce ha un cattivo odore.\nIl telefono nero costa più di quello bianco.\nMi piacerebbe comprare questo computer, però costa una fortuna!\nCredo che questo pesce sia un pesce d'acqua dolce.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Direct object pronouns replace a noun already mentioned: lo (m.sg), la (f.sg), li (m.pl), le (f.pl). Le mele? Le prendo. Ne = some of it/them: Ne vorrei due. Comparative: più caro di, meno caro di.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Le mele costano due euro al chilo.' Le mele sono...",
-        "options": [
-          "economiche",
-          "carissime"
-        ],
-        "answer": "economiche"
-      },
-      {
-        "prompt": "Il testo dice: 'I pomodori sono più cari delle mele.' Costano...",
-        "options": [
-          "di più",
-          "di meno"
-        ],
-        "answer": "di più"
-      }
-    ]
+  "translations": {
+    "tat-642681": "I prefer fish to meat.",
+    "tat-2730678": "Fish is cheap today.",
+    "tat-861992": "How much does a cinema ticket cost?",
+    "tat-906015": "The school is five kilometers from my home.",
+    "tat-1251688": "What is this fish called in English?",
+    "tat-1273326": "Is the fish still alive?",
+    "tat-2448642": "What about having fish for dinner?",
+    "tat-4683": "The spirit is willing, but the flesh is weak.",
+    "tat-1268759": "I caught a big fish yesterday.",
+    "tat-11706966": "The book costs 4 dollars.",
+    "tat-8161506": "Have you ever eaten dog meat?",
+    "tat-1448200": "Did you buy it on the black market?",
+    "tat-1354400": "She went to the market once a week.",
+    "tat-719203": "The dog eats a lot of meat every day.",
+    "tat-2986649": "It costs an arm and a leg.",
+    "tat-1004010": "Which do you like better, chicken or fish?",
+    "tat-2457131": "This fish smells bad.",
+    "tat-1950065": "The black telephone costs more than the white.",
+    "tat-2908489": "I'd like to buy this computer, but it costs a fortune!",
+    "tat-602388": "I believe this fish is a freshwater fish."
   },
+  "sources": [
+    {
+      "id": "tat-642681",
+      "type": "tatoeba",
+      "text": "Preferisco il pesce alla carne.",
+      "translation": "I prefer fish to meat.",
+      "url": "https://tatoeba.org/en/sentences/show/642681",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/259784"
+    },
+    {
+      "id": "tat-2730678",
+      "type": "tatoeba",
+      "text": "Il pesce è a buon mercato oggi.",
+      "translation": "Fish is cheap today.",
+      "url": "https://tatoeba.org/en/sentences/show/2730678",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/242830"
+    },
+    {
+      "id": "tat-861992",
+      "type": "tatoeba",
+      "text": "Quanto costa un biglietto per il cinema?",
+      "translation": "How much does a cinema ticket cost?",
+      "url": "https://tatoeba.org/en/sentences/show/861992",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/436189"
+    },
+    {
+      "id": "tat-906015",
+      "type": "tatoeba",
+      "text": "La scuola è a cinque chilometri da casa mia.",
+      "translation": "The school is five kilometers from my home.",
+      "url": "https://tatoeba.org/en/sentences/show/906015",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/681030"
+    },
+    {
+      "id": "tat-1251688",
+      "type": "tatoeba",
+      "text": "Come si chiama questo pesce in inglese?",
+      "translation": "What is this fish called in English?",
+      "url": "https://tatoeba.org/en/sentences/show/1251688",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/471458"
+    },
+    {
+      "id": "tat-1273326",
+      "type": "tatoeba",
+      "text": "Il pesce è ancora vivo?",
+      "translation": "Is the fish still alive?",
+      "url": "https://tatoeba.org/en/sentences/show/1273326",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/19354"
+    },
+    {
+      "id": "tat-2448642",
+      "type": "tatoeba",
+      "text": "Che ne dice di pesce per cena?",
+      "translation": "What about having fish for dinner?",
+      "url": "https://tatoeba.org/en/sentences/show/2448642",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/39684"
+    },
+    {
+      "id": "tat-4683",
+      "type": "tatoeba",
+      "text": "Lo spirito è forte, ma la carne è debole.",
+      "translation": "The spirit is willing, but the flesh is weak.",
+      "url": "https://tatoeba.org/en/sentences/show/4683",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2454"
+    },
+    {
+      "id": "tat-1268759",
+      "type": "tatoeba",
+      "text": "Ho preso un pesce grande ieri.",
+      "translation": "I caught a big fish yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/1268759",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/257790"
+    },
+    {
+      "id": "tat-11706966",
+      "type": "tatoeba",
+      "text": "Il libro costa quattro dollari.",
+      "translation": "The book costs 4 dollars.",
+      "url": "https://tatoeba.org/en/sentences/show/11706966",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2168558"
+    },
+    {
+      "id": "tat-8161506",
+      "type": "tatoeba",
+      "text": "Hai mai mangiato carne di cane?",
+      "translation": "Have you ever eaten dog meat?",
+      "url": "https://tatoeba.org/en/sentences/show/8161506",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6263408"
+    },
+    {
+      "id": "tat-1448200",
+      "type": "tatoeba",
+      "text": "L'hai comprato al mercato nero?",
+      "translation": "Did you buy it on the black market?",
+      "url": "https://tatoeba.org/en/sentences/show/1448200",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/16551"
+    },
+    {
+      "id": "tat-1354400",
+      "type": "tatoeba",
+      "text": "Andava al mercato una volta alla settimana.",
+      "translation": "She went to the market once a week.",
+      "url": "https://tatoeba.org/en/sentences/show/1354400",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/314918"
+    },
+    {
+      "id": "tat-719203",
+      "type": "tatoeba",
+      "text": "Il cane mangia molta carne ogni giorno.",
+      "translation": "The dog eats a lot of meat every day.",
+      "url": "https://tatoeba.org/en/sentences/show/719203",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/48216"
+    },
+    {
+      "id": "tat-2986649",
+      "type": "tatoeba",
+      "text": "Costa un occhio della testa.",
+      "translation": "It costs an arm and a leg.",
+      "url": "https://tatoeba.org/en/sentences/show/2986649",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2247"
+    },
+    {
+      "id": "tat-1004010",
+      "type": "tatoeba",
+      "text": "Quale ti piace di più, il pollo o il pesce?",
+      "translation": "Which do you like better, chicken or fish?",
+      "url": "https://tatoeba.org/en/sentences/show/1004010",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/238426"
+    },
+    {
+      "id": "tat-2457131",
+      "type": "tatoeba",
+      "text": "Questo pesce ha un cattivo odore.",
+      "translation": "This fish smells bad.",
+      "url": "https://tatoeba.org/en/sentences/show/2457131",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/59687"
+    },
+    {
+      "id": "tat-1950065",
+      "type": "tatoeba",
+      "text": "Il telefono nero costa più di quello bianco.",
+      "translation": "The black telephone costs more than the white.",
+      "url": "https://tatoeba.org/en/sentences/show/1950065",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/462580"
+    },
+    {
+      "id": "tat-2908489",
+      "type": "tatoeba",
+      "text": "Mi piacerebbe comprare questo computer, però costa una fortuna!",
+      "translation": "I'd like to buy this computer, but it costs a fortune!",
+      "url": "https://tatoeba.org/en/sentences/show/2908489",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1204793"
+    },
+    {
+      "id": "tat-602388",
+      "type": "tatoeba",
+      "text": "Credo che questo pesce sia un pesce d'acqua dolce.",
+      "translation": "I believe this fish is a freshwater fish.",
+      "url": "https://tatoeba.org/en/sentences/show/602388",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/55776"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Replace the noun: 'Compro i pomodori.' → '____ compro.'",
+      "type": "gap",
+      "prompt": "Preferisco il pesce alla ____.",
       "options": [
-        "Li",
-        "Le",
-        "Lo"
+        "carne",
+        "oggi",
+        "quale"
       ],
-      "answer": "Li"
+      "answer": "carne",
+      "sourceId": "tat-642681"
     },
     {
       "type": "gap",
-      "prompt": "Le mele? ____ prendo.",
+      "prompt": "Il ____ è a buon mercato oggi.",
       "options": [
-        "Le",
-        "Li",
-        "La"
+        "carne",
+        "oggi",
+        "pesce"
       ],
-      "answer": "Le"
+      "answer": "pesce",
+      "sourceId": "tat-2730678"
     },
     {
       "type": "gap",
-      "prompt": "Vorrei un chilo di mele. ____ vorrei un chilo.",
+      "prompt": "Quanto ____ un biglietto per il cinema?",
       "options": [
-        "Ne",
-        "Lo",
-        "Li"
+        "costa",
+        "quale",
+        "oggi"
       ],
-      "answer": "Ne"
+      "answer": "costa",
+      "sourceId": "tat-861992"
     },
     {
       "type": "gap",
-      "prompt": "Il pesce costa ____ della carne.",
+      "prompt": "La scuola è a cinque chilometri da ____ mia.",
       "options": [
-        "di più",
-        "più che",
-        "meno più"
+        "casa",
+        "oggi",
+        "scuola"
       ],
-      "answer": "di più"
+      "answer": "casa",
+      "sourceId": "tat-906015"
+    },
+    {
+      "type": "gap",
+      "prompt": "Come si chiama questo ____ in inglese?",
+      "options": [
+        "oggi",
+        "pesce",
+        "volta"
+      ],
+      "answer": "pesce",
+      "sourceId": "tat-1251688"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il ____ è ancora vivo?",
+      "options": [
+        "pesce",
+        "quale",
+        "ancora"
+      ],
+      "answer": "pesce",
+      "sourceId": "tat-1273326"
+    },
+    {
+      "type": "gap",
+      "prompt": "Che ne dice di ____ per cena?",
+      "options": [
+        "pesce",
+        "oggi",
+        "quanto"
+      ],
+      "answer": "pesce",
+      "sourceId": "tat-2448642"
+    },
+    {
+      "type": "gap",
+      "prompt": "Lo spirito è forte, ma la ____ è debole.",
+      "options": [
+        "carne",
+        "oggi",
+        "volta"
+      ],
+      "answer": "carne",
+      "sourceId": "tat-4683"
     },
     {
       "type": "choice",
-      "prompt": "'Un etto' is...",
+      "prompt": "Quanto costa un biglietto per il cinema?",
       "options": [
-        "100 grams",
-        "a kilo",
-        "a litre"
+        "What is this fish called in English?",
+        "How much does a cinema ticket cost?",
+        "Did you buy it on the black market?"
       ],
-      "answer": "100 grams"
+      "answer": "How much does a cinema ticket cost?",
+      "sourceId": "tat-861992"
     },
     {
       "type": "choice",
-      "prompt": "'Qualcos'altro?' means...",
+      "prompt": "Costa un occhio della testa.",
       "options": [
-        "Anything else?",
-        "How much?",
-        "Which one?"
+        "Which do you like better, chicken or fish?",
+        "What about having fish for dinner?",
+        "It costs an arm and a leg."
       ],
-      "answer": "Anything else?"
+      "answer": "It costs an arm and a leg.",
+      "sourceId": "tat-2986649"
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi piacerebbe comprare questo computer, però costa una fortuna!",
+      "options": [
+        "I'd like to buy this computer, but it costs a fortune!",
+        "Which do you like better, chicken or fish?",
+        "The school is five kilometers from my home."
+      ],
+      "answer": "I'd like to buy this computer, but it costs a fortune!",
+      "sourceId": "tat-2908489"
+    },
+    {
+      "type": "choice",
+      "prompt": "Lo spirito è forte, ma la carne è debole.",
+      "options": [
+        "It costs an arm and a leg.",
+        "I believe this fish is a freshwater fish.",
+        "The spirit is willing, but the flesh is weak."
+      ],
+      "answer": "The spirit is willing, but the flesh is weak.",
+      "sourceId": "tat-4683"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

@@ -2,183 +2,385 @@
   "id": "it-a1-u02",
   "language": "it",
   "level": "A1",
-  "title": "Di dove sei?",
+  "title": "Where are you from?",
   "canDo": "Say where you are from and what you speak",
   "vocab": [
     {
-      "it": "di dove sei?",
-      "en": "where are you from? (informal)"
+      "it": "paese",
+      "en": "country; village",
+      "example": "Il mio paese ha bisogno di me.",
+      "exampleEn": "My country needs me.",
+      "exampleSourceId": "tat-7694369",
+      "source": "https://en.wiktionary.org/wiki/paese#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono di...",
-      "en": "I am from..."
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "E da dove vengono i soldi?",
+      "exampleEn": "And where is the money coming from?",
+      "exampleSourceId": "tat-1946316",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'Italia",
-      "en": "Italy"
+      "it": "altro",
+      "en": "other, another, more, further, else; previous, last",
+      "example": "È venuto da un altro paese.",
+      "exampleEn": "He came from another country.",
+      "exampleSourceId": "tat-6552978",
+      "source": "https://en.wiktionary.org/wiki/altro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la Germania",
-      "en": "Germany"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Il mio paese ha bisogno di me.",
+      "exampleEn": "My country needs me.",
+      "exampleSourceId": "tat-7694369",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la Spagna",
-      "en": "Spain"
+      "it": "modo",
+      "en": "manner, way; mood",
+      "example": "Mi piace il modo in cui parli.",
+      "exampleEn": "I like the way you talk.",
+      "exampleSourceId": "tat-1295949",
+      "source": "https://en.wiktionary.org/wiki/modo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la Francia",
-      "en": "France"
+      "it": "successo",
+      "en": "success; hit",
+      "example": "Parliamo di quello che è successo.",
+      "exampleEn": "Let's talk about what happened.",
+      "exampleSourceId": "tat-6463949",
+      "source": "https://en.wiktionary.org/wiki/successo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "italiano / italiana",
-      "en": "Italian (m/f)"
+      "it": "nostro",
+      "en": "our; of ours",
+      "example": "Lui è ben conosciuto nel nostro paese.",
+      "exampleEn": "He is well known in our country.",
+      "exampleSourceId": "tat-2853879",
+      "source": "https://en.wiktionary.org/wiki/nostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "tedesco / tedesca",
-      "en": "German (m/f)"
+      "it": "soldi",
+      "en": "money",
+      "example": "E da dove vengono i soldi?",
+      "exampleEn": "And where is the money coming from?",
+      "exampleSourceId": "tat-1946316",
+      "source": "https://en.wiktionary.org/wiki/soldi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "spagnolo / spagnola",
-      "en": "Spanish (m/f)"
+      "it": "piacere",
+      "en": "to be pleasing to; to be fond of",
+      "example": "Parli più forte, per piacere.",
+      "exampleEn": "Speak louder, please.",
+      "exampleSourceId": "tat-1246722",
+      "source": "https://en.wiktionary.org/wiki/piacere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "inglese",
-      "en": "English"
+      "it": "venuto",
+      "en": "coming; comer",
+      "example": "È venuto da un altro paese.",
+      "exampleEn": "He came from another country.",
+      "exampleSourceId": "tat-6552978",
+      "source": "https://en.wiktionary.org/wiki/venuto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "parlo",
-      "en": "I speak"
+      "it": "forte",
+      "en": "fort, fortress; a strength or talent",
+      "example": "Parli più forte, per piacere.",
+      "exampleEn": "Speak louder, please.",
+      "exampleSourceId": "tat-1246722",
+      "source": "https://en.wiktionary.org/wiki/forte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "parli?",
-      "en": "do you speak?"
-    },
-    {
-      "it": "un po'",
-      "en": "a little"
-    },
-    {
-      "it": "molto",
-      "en": "very / a lot"
-    },
-    {
-      "it": "abito a...",
-      "en": "I live in..."
-    },
-    {
-      "it": "anche",
-      "en": "also"
-    },
-    {
-      "it": "ma",
-      "en": "but"
-    },
-    {
-      "it": "la città",
-      "en": "the city"
-    },
-    {
-      "it": "Roma",
-      "en": "Rome"
-    },
-    {
-      "it": "Milano",
-      "en": "Milan"
+      "it": "conosciuto",
+      "en": "known; well-known",
+      "example": "Lui è ben conosciuto nel nostro paese.",
+      "exampleEn": "He is well known in our country.",
+      "exampleSourceId": "tat-2853879",
+      "source": "https://en.wiktionary.org/wiki/conosciuto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Una nuova amica",
-    "text": "Julia: Ciao, io sono Julia. Di dove sei?\nLuca: Io sono di Milano. Sono italiano. E tu?\nJulia: Io sono di Berlino. Sono tedesca, ma abito a Roma.\nLuca: Parli italiano?\nJulia: Sì, parlo un po' di italiano. E parlo anche inglese.\nLuca: Molto bene! Io parlo italiano, inglese e un po' di spagnolo.\nJulia: Che bello! Piacere, Luca!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Where are you from?",
+    "text": "Di cosa parli?\nIl mio paese ha bisogno di me.\nE da dove vengono i soldi?\nMi piace il modo in cui parli.\nLui è ben conosciuto nel nostro paese.\nParliamo di quello che è successo.\nÈ venuto da un altro paese.\nParli più forte, per piacere.\nTu parli come se fossi il capo.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Nationality agrees with the speaker: italiano / italiana",
-    "structuredInput": [
-      {
-        "prompt": "Julia dice: 'Sono tedesca.' Julia è...",
-        "options": [
-          "una donna",
-          "un uomo"
-        ],
-        "answer": "una donna"
-      },
-      {
-        "prompt": "Luca dice: 'Sono italiano.' Luca è...",
-        "options": [
-          "un uomo",
-          "una donna"
-        ],
-        "answer": "un uomo"
-      }
-    ]
+  "translations": {
+    "tat-388807": "What are you talking about?",
+    "tat-7694369": "My country needs me.",
+    "tat-1946316": "And where is the money coming from?",
+    "tat-1295949": "I like the way you talk.",
+    "tat-2853879": "He is well known in our country.",
+    "tat-6463949": "Let's talk about what happened.",
+    "tat-6552978": "He came from another country.",
+    "tat-1246722": "Speak louder, please.",
+    "tat-1537589": "You talk as if you were the boss."
   },
-  "exercises": [
+  "sources": [
     {
-      "type": "choice",
-      "prompt": "A woman says her nationality is Spanish.",
-      "options": [
-        "Sono spagnola.",
-        "Sono spagnolo.",
-        "Sono spagnoli."
-      ],
-      "answer": "Sono spagnola."
+      "id": "tat-388807",
+      "type": "tatoeba",
+      "text": "Di cosa parli?",
+      "translation": "What are you talking about?",
+      "url": "https://tatoeba.org/en/sentences/show/388807",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2066"
     },
     {
-      "type": "choice",
-      "prompt": "What does 'Di dove sei?' ask?",
-      "options": [
-        "Where are you from?",
-        "How are you?",
-        "What is your name?"
-      ],
-      "answer": "Where are you from?"
+      "id": "tat-7694369",
+      "type": "tatoeba",
+      "text": "Il mio paese ha bisogno di me.",
+      "translation": "My country needs me.",
+      "url": "https://tatoeba.org/en/sentences/show/7694369",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4499950"
     },
     {
-      "type": "gap",
-      "prompt": "Io ____ di Milano.",
-      "options": [
-        "sono",
-        "parlo",
-        "abito"
-      ],
-      "answer": "sono"
+      "id": "tat-1946316",
+      "type": "tatoeba",
+      "text": "E da dove vengono i soldi?",
+      "translation": "And where is the money coming from?",
+      "url": "https://tatoeba.org/en/sentences/show/1946316",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/43033"
     },
     {
-      "type": "gap",
-      "prompt": "Parlo un ____ di italiano.",
-      "options": [
-        "po'",
-        "molto",
-        "bene"
-      ],
-      "answer": "po'"
+      "id": "tat-1295949",
+      "type": "tatoeba",
+      "text": "Mi piace il modo in cui parli.",
+      "translation": "I like the way you talk.",
+      "url": "https://tatoeba.org/en/sentences/show/1295949",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/953520"
     },
     {
-      "type": "gap",
-      "prompt": "Luca è italiano, Sara è ____.",
-      "options": [
-        "italiana",
-        "italiano",
-        "italiane"
-      ],
-      "answer": "italiana"
+      "id": "tat-2853879",
+      "type": "tatoeba",
+      "text": "Lui è ben conosciuto nel nostro paese.",
+      "translation": "He is well known in our country.",
+      "url": "https://tatoeba.org/en/sentences/show/2853879",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/293406"
     },
     {
-      "type": "choice",
-      "prompt": "'Abito a Roma' means...",
-      "options": [
-        "I live in Rome",
-        "I am from Rome",
-        "I like Rome"
-      ],
-      "answer": "I live in Rome"
+      "id": "tat-6463949",
+      "type": "tatoeba",
+      "text": "Parliamo di quello che è successo.",
+      "translation": "Let's talk about what happened.",
+      "url": "https://tatoeba.org/en/sentences/show/6463949",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2007348"
     },
     {
-      "type": "order",
-      "prompt": "Put in order: sono / di / Io / Berlino",
-      "answer": "Io sono di Berlino"
+      "id": "tat-6552978",
+      "type": "tatoeba",
+      "text": "È venuto da un altro paese.",
+      "translation": "He came from another country.",
+      "url": "https://tatoeba.org/en/sentences/show/6552978",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1457362"
+    },
+    {
+      "id": "tat-1246722",
+      "type": "tatoeba",
+      "text": "Parli più forte, per piacere.",
+      "translation": "Speak louder, please.",
+      "url": "https://tatoeba.org/en/sentences/show/1246722",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/30398"
+    },
+    {
+      "id": "tat-1537589",
+      "type": "tatoeba",
+      "text": "Tu parli come se fossi il capo.",
+      "translation": "You talk as if you were the boss.",
+      "url": "https://tatoeba.org/en/sentences/show/1537589",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/32318"
     }
   ],
-  "assets": []
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "Il mio ____ ha bisogno di me.",
+      "options": [
+        "paese",
+        "venuto",
+        "piacere"
+      ],
+      "answer": "paese",
+      "sourceId": "tat-7694369"
+    },
+    {
+      "type": "gap",
+      "prompt": "E da ____ vengono i soldi?",
+      "options": [
+        "bisogno",
+        "modo",
+        "dove"
+      ],
+      "answer": "dove",
+      "sourceId": "tat-1946316"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mi piace il ____ in cui parli.",
+      "options": [
+        "soldi",
+        "paese",
+        "modo"
+      ],
+      "answer": "modo",
+      "sourceId": "tat-1295949"
+    },
+    {
+      "type": "gap",
+      "prompt": "Lui è ben conosciuto nel nostro ____.",
+      "options": [
+        "paese",
+        "altro",
+        "piacere"
+      ],
+      "answer": "paese",
+      "sourceId": "tat-2853879"
+    },
+    {
+      "type": "gap",
+      "prompt": "Parliamo di quello che è ____.",
+      "options": [
+        "nostro",
+        "successo",
+        "conosciuto"
+      ],
+      "answer": "successo",
+      "sourceId": "tat-6463949"
+    },
+    {
+      "type": "gap",
+      "prompt": "È venuto da un altro ____.",
+      "options": [
+        "paese",
+        "nostro",
+        "successo"
+      ],
+      "answer": "paese",
+      "sourceId": "tat-6552978"
+    },
+    {
+      "type": "gap",
+      "prompt": "Parli più forte, per ____.",
+      "options": [
+        "successo",
+        "nostro",
+        "piacere"
+      ],
+      "answer": "piacere",
+      "sourceId": "tat-1246722"
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi piace il modo in cui parli.",
+      "options": [
+        "I like the way you talk.",
+        "And where is the money coming from?",
+        "My country needs me."
+      ],
+      "answer": "I like the way you talk.",
+      "sourceId": "tat-1295949"
+    },
+    {
+      "type": "choice",
+      "prompt": "Di cosa parli?",
+      "options": [
+        "What are you talking about?",
+        "My country needs me.",
+        "I like the way you talk."
+      ],
+      "answer": "What are you talking about?",
+      "sourceId": "tat-388807"
+    },
+    {
+      "type": "choice",
+      "prompt": "Parli più forte, per piacere.",
+      "options": [
+        "Speak louder, please.",
+        "And where is the money coming from?",
+        "He is well known in our country."
+      ],
+      "answer": "Speak louder, please.",
+      "sourceId": "tat-1246722"
+    },
+    {
+      "type": "choice",
+      "prompt": "Lui è ben conosciuto nel nostro paese.",
+      "options": [
+        "He came from another country.",
+        "He is well known in our country.",
+        "What are you talking about?"
+      ],
+      "answer": "He is well known in our country.",
+      "sourceId": "tat-2853879"
+    }
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

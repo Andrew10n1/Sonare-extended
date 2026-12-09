@@ -2,177 +2,612 @@
   "id": "it-a2-u09",
   "language": "it",
   "level": "A2",
-  "title": "Un messaggio e una telefonata",
-  "canDo": "Write a short message, phone calls",
+  "title": "Phone and messages",
+  "canDo": "Phone calls and short messages",
   "vocab": [
     {
-      "it": "pronto?",
-      "en": "hello? (phone)"
+      "it": "pronto",
+      "en": "ready, prepared; willing, prompt, set",
+      "example": "Quando sarai pronto a partire?",
+      "exampleEn": "When will you get ready to leave?",
+      "exampleSourceId": "tat-449081",
+      "source": "https://en.wiktionary.org/wiki/pronto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "chi parla?",
-      "en": "who is speaking?"
+      "it": "chiama",
+      "en": "roll call",
+      "example": "Come si chiama tuo padre?",
+      "exampleEn": "What's your father's name?",
+      "exampleSourceId": "tat-2975132",
+      "source": "https://en.wiktionary.org/wiki/chiama#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono Anna",
-      "en": "it's Anna"
+      "it": "numero",
+      "en": "number; numeral, figure, digit",
+      "example": "Ecco il mio numero di telefono.",
+      "exampleEn": "Here's my telephone number.",
+      "exampleSourceId": "tat-2765830",
+      "source": "https://en.wiktionary.org/wiki/numero#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "posso parlare con...?",
-      "en": "may I speak to...?"
+      "it": "telefono",
+      "en": "telephone, phone",
+      "example": "Ecco il mio numero di telefono.",
+      "exampleEn": "Here's my telephone number.",
+      "exampleSourceId": "tat-2765830",
+      "source": "https://en.wiktionary.org/wiki/telefono#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "un attimo, per favore",
-      "en": "one moment, please"
+      "it": "messaggio",
+      "en": "message",
+      "example": "Chi ha lasciato un messaggio sulla mia scrivania?",
+      "exampleEn": "Who left a message on my desk?",
+      "exampleSourceId": "tat-1078290",
+      "source": "https://en.wiktionary.org/wiki/messaggio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "richiamare",
-      "en": "to call back"
+      "it": "chiamare",
+      "en": "to call; to telephone",
+      "example": "Mi riesce a chiamare un taxi?",
+      "exampleEn": "Can you call me a taxi?",
+      "exampleSourceId": "tat-4001716",
+      "source": "https://en.wiktionary.org/wiki/chiamare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "lasciare un messaggio",
-      "en": "to leave a message"
+      "it": "chiamata",
+      "en": "call; summons",
+      "example": "Puoi prendere questa chiamata per me?",
+      "exampleEn": "Can you take this call for me?",
+      "exampleSourceId": "tat-4394526",
+      "source": "https://en.wiktionary.org/wiki/chiamata#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il numero",
-      "en": "number"
+      "it": "cellulare",
+      "en": "cellular; cellular phone, cell phone, cellular",
+      "example": "Puoi darmi il tuo numero di cellulare?",
+      "exampleEn": "Can you give me your cell number?",
+      "exampleSourceId": "tat-1311327",
+      "source": "https://en.wiktionary.org/wiki/cellulare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la linea",
-      "en": "the line"
+      "it": "rispondere",
+      "en": "to answer, to reply, to respond [with a ‘to’]; to correspond [with a ‘to’]",
+      "example": "È difficile rispondere a questa domanda.",
+      "exampleEn": "It's difficult to answer this question.",
+      "exampleSourceId": "tat-2701807",
+      "source": "https://en.wiktionary.org/wiki/rispondere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "non c'è",
-      "en": "he/she is not here"
+      "it": "scrivania",
+      "en": "desk; synonym of desktop",
+      "example": "Chi ha lasciato un messaggio sulla mia scrivania?",
+      "exampleEn": "Who left a message on my desk?",
+      "exampleSourceId": "tat-1078290",
+      "source": "https://en.wiktionary.org/wiki/scrivania#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "gentile",
-      "en": "kind, dear (formal)"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Dove si trova un telefono pubblico?",
+      "exampleEn": "Where is a public telephone?",
+      "exampleSourceId": "tat-3351446",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "Cordiali saluti",
-      "en": "kind regards"
+      "it": "loro",
+      "en": "they, them; them, to them",
+      "example": "Hanno chiamato il loro figlio John.",
+      "exampleEn": "They named their son John.",
+      "exampleSourceId": "tat-373768",
+      "source": "https://en.wiktionary.org/wiki/loro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "Caro / Cara",
-      "en": "Dear (informal)"
+      "it": "parte",
+      "en": "part; deal",
+      "example": "La maggior parte dei giovani ha un cellulare.",
+      "exampleEn": "Most young people have a mobile phone.",
+      "exampleSourceId": "tat-662792",
+      "source": "https://en.wiktionary.org/wiki/parte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "Gentile signora",
-      "en": "Dear Madam"
+      "it": "padre",
+      "en": "father; God; also, the first person of the Holy Trinity",
+      "example": "Come si chiama tuo padre?",
+      "exampleEn": "What's your father's name?",
+      "exampleSourceId": "tat-2975132",
+      "source": "https://en.wiktionary.org/wiki/padre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ti scrivo per",
-      "en": "I'm writing to you to"
+      "it": "ecco",
+      "en": "used to call someone's attention to a fact or situation; used to introduce an act of handing or gifting; here is...",
+      "example": "Ecco il mio numero di telefono.",
+      "exampleEn": "Here's my telephone number.",
+      "exampleSourceId": "tat-2765830",
+      "source": "https://en.wiktionary.org/wiki/ecco#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "le scrivo per",
-      "en": "I'm writing to you (formal) to"
+      "it": "nuovo",
+      "en": "new",
+      "example": "Qual è il tuo nuovo numero di telefono?",
+      "exampleEn": "What's your new telephone number?",
+      "exampleSourceId": "tat-5489237",
+      "source": "https://en.wiktionary.org/wiki/nuovo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "allegato",
-      "en": "attachment"
+      "it": "sulla",
+      "en": "plant of the genus Sulla, particularly Sulla coronaria.",
+      "example": "Chi ha lasciato un messaggio sulla mia scrivania?",
+      "exampleEn": "Who left a message on my desk?",
+      "exampleSourceId": "tat-1078290",
+      "source": "https://en.wiktionary.org/wiki/sulla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "in attesa di una risposta",
-      "en": "awaiting your reply"
-    },
-    {
-      "it": "a presto",
-      "en": "see you soon"
-    },
-    {
-      "it": "un abbraccio",
-      "en": "a hug (informal sign-off)"
+      "it": "figlio",
+      "en": "son; child",
+      "example": "Hanno chiamato il loro figlio John.",
+      "exampleEn": "They named their son John.",
+      "exampleSourceId": "tat-373768",
+      "source": "https://en.wiktionary.org/wiki/figlio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Un messaggio e una telefonata",
-    "text": "Ieri ho telefonato a una scuola di lingue. Ho detto: Buongiorno, posso parlare con la segretaria? Una voce ha risposto: Un attimo, per favore. Poi: Mi dispiace, la segretaria non c'è. Vuole lasciare un messaggio? Ho risposto di sì e ho lasciato il mio nome e il mio numero. Dopo un'ora ho scritto anche una email formale: Gentile signora, le scrivo per avere informazioni sul corso di inglese di gennaio. Vorrei sapere il prezzo e gli orari. In allegato trova il mio documento. In attesa di una risposta, la ringrazio. Cordiali saluti, Marco Bianchi. Alla mia amica Elisa, invece, ho mandato un messaggio informale: Ciao Eli, ti scrivo per l'aperitivo di sabato. Ci vediamo alle sette? Fammi sapere! A presto, un abbraccio. Elisa ha risposto subito: Va benissimo, a sabato!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Phone and messages",
+    "text": "Ecco il mio numero di telefono.\nMi riesce a chiamare un taxi?\nHo dovuto scrivere il suo nome e il suo numero di telefono.\nChi ha lasciato un messaggio sulla mia scrivania?\nPuoi darmi il tuo numero di cellulare?\nÈ difficile rispondere a questa domanda.\nQuando sarai pronto a partire?\nSe avessi saputo il tuo numero di telefono ti avrei chiamato.\nQual è il tuo nuovo numero di telefono?\nCome si chiama tuo padre?\nAvete imparato il numero a memoria?\nPosso usare il vostro telefono?\nDevo scrivere una lettera. Hai della carta?\nCome si chiama questo pesce in inglese?\nCome si chiamano i tuoi figli?\nHanno chiamato il loro figlio John.\nHo diritto a chiamare il mio avvocato.\nPuoi prendere questa chiamata per me?\nDove si trova un telefono pubblico?\nIl cane risponde al nome di John.\nLa maggior parte dei giovani ha un cellulare.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Formal register uses Lei: Le scrivo, la ringrazio, Cordiali saluti. Informal register uses tu: Ti scrivo, grazie, A presto. Choose the register by the relationship.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Gentile signora, le scrivo per...' Il registro è...",
-        "options": [
-          "formale",
-          "informale"
-        ],
-        "answer": "formale"
-      },
-      {
-        "prompt": "Il testo dice: 'A presto, un abbraccio.' Il messaggio è per...",
-        "options": [
-          "un'amica",
-          "una segretaria"
-        ],
-        "answer": "un'amica"
-      }
-    ]
+  "translations": {
+    "tat-2765830": "Here's my telephone number.",
+    "tat-4001716": "Can you call me a taxi?",
+    "tat-2700463": "I had to write his name and his phone number.",
+    "tat-1078290": "Who left a message on my desk?",
+    "tat-1311327": "Can you give me your cell number?",
+    "tat-2701807": "It's difficult to answer this question.",
+    "tat-449081": "When will you get ready to leave?",
+    "tat-752860": "Had I known your telephone number, I would have called you.",
+    "tat-5489237": "What's your new telephone number?",
+    "tat-2975132": "What's your father's name?",
+    "tat-710776": "Have you learned the number by heart?",
+    "tat-1254090": "May I use your phone?",
+    "tat-399853": "I have to write a letter. Do you have some paper?",
+    "tat-1251688": "What is this fish called in English?",
+    "tat-5795008": "What are your children's names?",
+    "tat-373768": "They named their son John.",
+    "tat-2804509": "I have the right to call my lawyer.",
+    "tat-4394526": "Can you take this call for me?",
+    "tat-3351446": "Where is a public telephone?",
+    "tat-1668555": "The dog answers to the name John.",
+    "tat-662792": "Most young people have a mobile phone."
   },
+  "sources": [
+    {
+      "id": "tat-2765830",
+      "type": "tatoeba",
+      "text": "Ecco il mio numero di telefono.",
+      "translation": "Here's my telephone number.",
+      "url": "https://tatoeba.org/en/sentences/show/2765830",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/56196"
+    },
+    {
+      "id": "tat-4001716",
+      "type": "tatoeba",
+      "text": "Mi riesce a chiamare un taxi?",
+      "translation": "Can you call me a taxi?",
+      "url": "https://tatoeba.org/en/sentences/show/4001716",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/479472"
+    },
+    {
+      "id": "tat-2700463",
+      "type": "tatoeba",
+      "text": "Ho dovuto scrivere il suo nome e il suo numero di telefono.",
+      "translation": "I had to write his name and his phone number.",
+      "url": "https://tatoeba.org/en/sentences/show/2700463",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1798494"
+    },
+    {
+      "id": "tat-1078290",
+      "type": "tatoeba",
+      "text": "Chi ha lasciato un messaggio sulla mia scrivania?",
+      "translation": "Who left a message on my desk?",
+      "url": "https://tatoeba.org/en/sentences/show/1078290",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/13485638"
+    },
+    {
+      "id": "tat-1311327",
+      "type": "tatoeba",
+      "text": "Puoi darmi il tuo numero di cellulare?",
+      "translation": "Can you give me your cell number?",
+      "url": "https://tatoeba.org/en/sentences/show/1311327",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/514714"
+    },
+    {
+      "id": "tat-2701807",
+      "type": "tatoeba",
+      "text": "È difficile rispondere a questa domanda.",
+      "translation": "It's difficult to answer this question.",
+      "url": "https://tatoeba.org/en/sentences/show/2701807",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/523903"
+    },
+    {
+      "id": "tat-449081",
+      "type": "tatoeba",
+      "text": "Quando sarai pronto a partire?",
+      "translation": "When will you get ready to leave?",
+      "url": "https://tatoeba.org/en/sentences/show/449081",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/66003"
+    },
+    {
+      "id": "tat-752860",
+      "type": "tatoeba",
+      "text": "Se avessi saputo il tuo numero di telefono ti avrei chiamato.",
+      "translation": "Had I known your telephone number, I would have called you.",
+      "url": "https://tatoeba.org/en/sentences/show/752860",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/16968"
+    },
+    {
+      "id": "tat-5489237",
+      "type": "tatoeba",
+      "text": "Qual è il tuo nuovo numero di telefono?",
+      "translation": "What's your new telephone number?",
+      "url": "https://tatoeba.org/en/sentences/show/5489237",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1426604"
+    },
+    {
+      "id": "tat-2975132",
+      "type": "tatoeba",
+      "text": "Come si chiama tuo padre?",
+      "translation": "What's your father's name?",
+      "url": "https://tatoeba.org/en/sentences/show/2975132",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2544490"
+    },
+    {
+      "id": "tat-710776",
+      "type": "tatoeba",
+      "text": "Avete imparato il numero a memoria?",
+      "translation": "Have you learned the number by heart?",
+      "url": "https://tatoeba.org/en/sentences/show/710776",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/45976"
+    },
+    {
+      "id": "tat-1254090",
+      "type": "tatoeba",
+      "text": "Posso usare il vostro telefono?",
+      "translation": "May I use your phone?",
+      "url": "https://tatoeba.org/en/sentences/show/1254090",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/16969"
+    },
+    {
+      "id": "tat-399853",
+      "type": "tatoeba",
+      "text": "Devo scrivere una lettera. Hai della carta?",
+      "translation": "I have to write a letter. Do you have some paper?",
+      "url": "https://tatoeba.org/en/sentences/show/399853",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6117"
+    },
+    {
+      "id": "tat-1251688",
+      "type": "tatoeba",
+      "text": "Come si chiama questo pesce in inglese?",
+      "translation": "What is this fish called in English?",
+      "url": "https://tatoeba.org/en/sentences/show/1251688",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/471458"
+    },
+    {
+      "id": "tat-5795008",
+      "type": "tatoeba",
+      "text": "Come si chiamano i tuoi figli?",
+      "translation": "What are your children's names?",
+      "url": "https://tatoeba.org/en/sentences/show/5795008",
+      "author": "Valdast",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/8341072"
+    },
+    {
+      "id": "tat-373768",
+      "type": "tatoeba",
+      "text": "Hanno chiamato il loro figlio John.",
+      "translation": "They named their son John.",
+      "url": "https://tatoeba.org/en/sentences/show/373768",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/307063"
+    },
+    {
+      "id": "tat-2804509",
+      "type": "tatoeba",
+      "text": "Ho diritto a chiamare il mio avvocato.",
+      "translation": "I have the right to call my lawyer.",
+      "url": "https://tatoeba.org/en/sentences/show/2804509",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/249759"
+    },
+    {
+      "id": "tat-4394526",
+      "type": "tatoeba",
+      "text": "Puoi prendere questa chiamata per me?",
+      "translation": "Can you take this call for me?",
+      "url": "https://tatoeba.org/en/sentences/show/4394526",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3730537"
+    },
+    {
+      "id": "tat-3351446",
+      "type": "tatoeba",
+      "text": "Dove si trova un telefono pubblico?",
+      "translation": "Where is a public telephone?",
+      "url": "https://tatoeba.org/en/sentences/show/3351446",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/240476"
+    },
+    {
+      "id": "tat-1668555",
+      "type": "tatoeba",
+      "text": "Il cane risponde al nome di John.",
+      "translation": "The dog answers to the name John.",
+      "url": "https://tatoeba.org/en/sentences/show/1668555",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/48271"
+    },
+    {
+      "id": "tat-662792",
+      "type": "tatoeba",
+      "text": "La maggior parte dei giovani ha un cellulare.",
+      "translation": "Most young people have a mobile phone.",
+      "url": "https://tatoeba.org/en/sentences/show/662792",
+      "author": "rado",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/663913"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Answer a phone call politely:",
+      "type": "gap",
+      "prompt": "Ecco il mio ____ di telefono.",
       "options": [
-        "Pronto? Chi parla?",
-        "Ciao ciao!",
-        "Non c'è nessuno."
+        "numero",
+        "scrivania",
+        "telefono"
       ],
-      "answer": "Pronto? Chi parla?"
+      "answer": "numero",
+      "sourceId": "tat-2765830"
     },
     {
       "type": "gap",
-      "prompt": "____ signora, le scrivo per un'informazione.",
+      "prompt": "Mi riesce a ____ un taxi?",
       "options": [
-        "Gentile",
-        "Caro",
-        "Ciao"
+        "chiamare",
+        "rispondere",
+        "chiamata"
       ],
-      "answer": "Gentile"
+      "answer": "chiamare",
+      "sourceId": "tat-4001716"
     },
     {
       "type": "gap",
-      "prompt": "Cordiali ____, Marco Bianchi",
+      "prompt": "Ho dovuto scrivere il suo nome e il suo ____ di telefono.",
       "options": [
-        "saluti",
-        "salutare",
-        "ciao"
+        "numero",
+        "messaggio",
+        "dove"
       ],
-      "answer": "saluti"
+      "answer": "numero",
+      "sourceId": "tat-2700463"
     },
     {
       "type": "gap",
-      "prompt": "Ti scrivo ____ l'aperitivo di sabato.",
+      "prompt": "Chi ha lasciato un ____ sulla mia scrivania?",
       "options": [
-        "per",
-        "da",
-        "con"
+        "messaggio",
+        "scrivania",
+        "pronto"
       ],
-      "answer": "per"
+      "answer": "messaggio",
+      "sourceId": "tat-1078290"
+    },
+    {
+      "type": "gap",
+      "prompt": "Puoi darmi il tuo ____ di cellulare?",
+      "options": [
+        "chiamata",
+        "numero",
+        "padre"
+      ],
+      "answer": "numero",
+      "sourceId": "tat-1311327"
+    },
+    {
+      "type": "gap",
+      "prompt": "È difficile ____ a questa domanda.",
+      "options": [
+        "chiamare",
+        "chiamata",
+        "rispondere"
+      ],
+      "answer": "rispondere",
+      "sourceId": "tat-2701807"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quando sarai ____ a partire?",
+      "options": [
+        "figlio",
+        "pronto",
+        "cellulare"
+      ],
+      "answer": "pronto",
+      "sourceId": "tat-449081"
+    },
+    {
+      "type": "gap",
+      "prompt": "Se avessi saputo il tuo ____ di telefono ti avrei chiamato.",
+      "options": [
+        "numero",
+        "loro",
+        "chiama"
+      ],
+      "answer": "numero",
+      "sourceId": "tat-752860"
     },
     {
       "type": "choice",
-      "prompt": "Which closing is formal?",
+      "prompt": "Puoi prendere questa chiamata per me?",
       "options": [
-        "Cordiali saluti",
-        "Un abbraccio",
-        "A presto"
+        "Can you call me a taxi?",
+        "What are your children's names?",
+        "Can you take this call for me?"
       ],
-      "answer": "Cordiali saluti"
+      "answer": "Can you take this call for me?",
+      "sourceId": "tat-4394526"
     },
     {
       "type": "choice",
-      "prompt": "'Un attimo, per favore' means...",
+      "prompt": "Chi ha lasciato un messaggio sulla mia scrivania?",
       "options": [
-        "one moment, please",
-        "see you soon",
-        "who is speaking?"
+        "Had I known your telephone number, I would have called you.",
+        "Who left a message on my desk?",
+        "I have to write a letter. Do you have some paper?"
       ],
-      "answer": "one moment, please"
+      "answer": "Who left a message on my desk?",
+      "sourceId": "tat-1078290"
+    },
+    {
+      "type": "choice",
+      "prompt": "Come si chiamano i tuoi figli?",
+      "options": [
+        "It's difficult to answer this question.",
+        "Here's my telephone number.",
+        "What are your children's names?"
+      ],
+      "answer": "What are your children's names?",
+      "sourceId": "tat-5795008"
+    },
+    {
+      "type": "choice",
+      "prompt": "Come si chiama questo pesce in inglese?",
+      "options": [
+        "What's your new telephone number?",
+        "Who left a message on my desk?",
+        "What is this fish called in English?"
+      ],
+      "answer": "What is this fish called in English?",
+      "sourceId": "tat-1251688"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

@@ -2,193 +2,429 @@
   "id": "it-a1-u01",
   "language": "it",
   "level": "A1",
-  "title": "Ciao! Mi chiamo...",
-  "canDo": "Greet, introduce yourself, spell your name",
+  "title": "Greetings and introductions",
+  "canDo": "Greet, introduce yourself, ask how someone is",
   "vocab": [
     {
       "it": "ciao",
-      "en": "hi / bye (informal)"
-    },
-    {
-      "it": "buongiorno",
-      "en": "good morning / good day"
-    },
-    {
-      "it": "buonasera",
-      "en": "good evening"
-    },
-    {
-      "it": "arrivederci",
-      "en": "goodbye"
-    },
-    {
-      "it": "mi chiamo",
-      "en": "my name is"
-    },
-    {
-      "it": "come ti chiami?",
-      "en": "what is your name? (informal)"
-    },
-    {
-      "it": "come si chiama?",
-      "en": "what is your name? (formal)"
-    },
-    {
-      "it": "io sono",
-      "en": "I am"
-    },
-    {
-      "it": "piacere",
-      "en": "nice to meet you"
-    },
-    {
-      "it": "come stai?",
-      "en": "how are you? (informal)"
-    },
-    {
-      "it": "bene",
-      "en": "well, fine"
-    },
-    {
-      "it": "grazie",
-      "en": "thank you"
+      "en": "hello!; goodbye!",
+      "example": "Ciao! Come stai?",
+      "exampleEn": "Hi! How are you?",
+      "exampleSourceId": "tat-381807",
+      "source": "https://en.wiktionary.org/wiki/ciao#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "prego",
-      "en": "you're welcome"
+      "en": "prayer; you're welcome, don't mention it etc.",
+      "example": "Prego per un futuro migliore.",
+      "exampleEn": "I pray for a better future.",
+      "exampleSourceId": "tat-5208714",
+      "source": "https://en.wiktionary.org/wiki/prego#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "per favore",
-      "en": "please"
+      "it": "salve",
+      "en": "hello!; hi!; hail!; greetings",
+      "example": "Salve, c'è qualcuno lì?",
+      "exampleEn": "Hello, is there anybody there?",
+      "exampleSourceId": "tat-1564185",
+      "source": "https://en.wiktionary.org/wiki/salve#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "scusa",
-      "en": "sorry / excuse me (informal)"
+      "it": "buongiorno",
+      "en": "good day; good morning",
+      "example": "Buongiorno, come posso aiutarti?",
+      "exampleEn": "Good day, how may I help you?",
+      "exampleSourceId": "tat-7154219",
+      "source": "https://en.wiktionary.org/wiki/buongiorno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sì",
-      "en": "yes"
+      "it": "qualcuno",
+      "en": "someone, somebody; anyone, anybody",
+      "example": "Salve, c'è qualcuno lì?",
+      "exampleEn": "Hello, is there anybody there?",
+      "exampleSourceId": "tat-1564185",
+      "source": "https://en.wiktionary.org/wiki/qualcuno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "no",
-      "en": "no"
+      "it": "venire",
+      "en": "to come; to arrive",
+      "example": "Ti piacerebbe venire?",
+      "exampleEn": "Would you like to come?",
+      "exampleSourceId": "tat-4624",
+      "source": "https://en.wiktionary.org/wiki/venire#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "e",
-      "en": "and"
+      "it": "aiuto",
+      "en": "help, assistance, aid; support",
+      "example": "Grazie per il vostro aiuto.",
+      "exampleEn": "Thank you for your assistance.",
+      "exampleSourceId": "tat-1465188",
+      "source": "https://en.wiktionary.org/wiki/aiuto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "tu",
-      "en": "you (informal)"
+      "it": "vostro",
+      "en": "your; plural and polite forms; yours",
+      "example": "Grazie per il vostro aiuto.",
+      "exampleEn": "Thank you for your assistance.",
+      "exampleSourceId": "tat-1465188",
+      "source": "https://en.wiktionary.org/wiki/vostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "lei",
-      "en": "you (formal) / she"
+      "it": "diavolo",
+      "en": "devil, demon, fiend, Satan; devil, devilish person",
+      "example": "Cosa diavolo stai facendo qua?",
+      "exampleEn": "What on earth are you doing here?",
+      "exampleSourceId": "tat-617651",
+      "source": "https://en.wiktionary.org/wiki/diavolo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "migliore",
+      "en": "better; the best",
+      "example": "Prego per un futuro migliore.",
+      "exampleEn": "I pray for a better future.",
+      "exampleSourceId": "tat-5208714",
+      "source": "https://en.wiktionary.org/wiki/migliore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "bagno",
+      "en": "bath; swim, bathe",
+      "example": "Scusate, dov'è il bagno degli uomini?",
+      "exampleEn": "Excuse me, where's the Gents?",
+      "exampleSourceId": "tat-3122334",
+      "source": "https://en.wiktionary.org/wiki/bagno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "futuro",
+      "en": "future; soon-to-be",
+      "example": "Prego per un futuro migliore.",
+      "exampleEn": "I pray for a better future.",
+      "exampleSourceId": "tat-5208714",
+      "source": "https://en.wiktionary.org/wiki/futuro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "viaggio",
+      "en": "journey, trip, tour, voyage; travels, travel, travelling/traveling",
+      "example": "Come stai? Hai fatto un buon viaggio?",
+      "exampleEn": "How are you? Did you have a good trip?",
+      "exampleSourceId": "tat-4452",
+      "source": "https://en.wiktionary.org/wiki/viaggio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "aiutarti",
+      "en": "compound of the infinitive aiutare with ti",
+      "example": "Buongiorno, come posso aiutarti?",
+      "exampleEn": "Good day, how may I help you?",
+      "exampleSourceId": "tat-7154219",
+      "source": "https://en.wiktionary.org/wiki/aiutarti#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Al caffè",
-    "text": "Anna: Buongiorno! Mi chiamo Anna. E tu, come ti chiami?\nMarco: Ciao, Anna! Io sono Marco. Piacere!\nAnna: Piacere! Come stai?\nMarco: Bene, grazie. E tu?\nAnna: Bene, grazie. Scusa, come si chiama lei?\nMarco: Lei si chiama Sara. Ciao, Sara!\nSara: Ciao, Marco! Piacere!\nAnna: Arrivederci, Marco! Arrivederci, Sara!\nMarco: Arrivederci, Anna!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Greetings and introductions",
+    "text": "Ciao! Come stai?\nGrazie per il vostro aiuto.\nScusate, dov'è il bagno degli uomini?\nTi piacerebbe venire?\nMi chiamo Jack.\nSalve, c'è qualcuno lì?\nPrego per un futuro migliore.\nBuongiorno, come posso aiutarti?\nCome stai? Hai fatto un buon viaggio?\nCosa diavolo stai facendo qua?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "essere: io sono, tu sei, lui/lei è",
-    "structuredInput": [
-      {
-        "prompt": "Marco dice: 'Io sono Marco.' Chi parla?",
-        "options": [
-          "Marco",
-          "Anna"
-        ],
-        "answer": "Marco"
-      },
-      {
-        "prompt": "Anna dice: 'Tu sei Marco.' Parla con...",
-        "options": [
-          "Marco",
-          "se stessa"
-        ],
-        "answer": "Marco"
-      }
-    ]
+  "translations": {
+    "tat-381807": "Hi! How are you?",
+    "tat-1465188": "Thank you for your assistance.",
+    "tat-3122334": "Excuse me, where's the Gents?",
+    "tat-4624": "Would you like to come?",
+    "tat-4418": "My name is Jack.",
+    "tat-1564185": "Hello, is there anybody there?",
+    "tat-5208714": "I pray for a better future.",
+    "tat-7154219": "Good day, how may I help you?",
+    "tat-4452": "How are you? Did you have a good trip?",
+    "tat-617651": "What on earth are you doing here?"
   },
-  "exercises": [
+  "sources": [
     {
-      "type": "choice",
-      "prompt": "How do you say 'good morning'?",
-      "options": [
-        "buongiorno",
-        "arrivederci",
-        "grazie"
-      ],
-      "answer": "buongiorno"
+      "id": "tat-381807",
+      "type": "tatoeba",
+      "text": "Ciao! Come stai?",
+      "translation": "Hi! How are you?",
+      "url": "https://tatoeba.org/en/sentences/show/381807",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/30316"
     },
     {
-      "type": "choice",
-      "prompt": "What does 'arrivederci' mean?",
-      "options": [
-        "hello",
-        "goodbye",
-        "please"
-      ],
-      "answer": "goodbye"
+      "id": "tat-1465188",
+      "type": "tatoeba",
+      "text": "Grazie per il vostro aiuto.",
+      "translation": "Thank you for your assistance.",
+      "url": "https://tatoeba.org/en/sentences/show/1465188",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/64407"
     },
     {
-      "type": "choice",
-      "prompt": "You meet someone and want to say 'nice to meet you'.",
-      "options": [
-        "prego",
-        "piacere",
-        "scusa"
-      ],
-      "answer": "piacere"
+      "id": "tat-3122334",
+      "type": "tatoeba",
+      "text": "Scusate, dov'è il bagno degli uomini?",
+      "translation": "Excuse me, where's the Gents?",
+      "url": "https://tatoeba.org/en/sentences/show/3122334",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3122301"
     },
     {
-      "type": "gap",
-      "prompt": "Mi ____ Anna.",
-      "options": [
-        "chiamo",
-        "sono",
-        "bene"
-      ],
-      "answer": "chiamo"
+      "id": "tat-4624",
+      "type": "tatoeba",
+      "text": "Ti piacerebbe venire?",
+      "translation": "Would you like to come?",
+      "url": "https://tatoeba.org/en/sentences/show/4624",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2398"
     },
     {
-      "type": "gap",
-      "prompt": "Io ____ Marco.",
-      "options": [
-        "sono",
-        "chiami",
-        "stai"
-      ],
-      "answer": "sono"
+      "id": "tat-4418",
+      "type": "tatoeba",
+      "text": "Mi chiamo Jack.",
+      "translation": "My name is Jack.",
+      "url": "https://tatoeba.org/en/sentences/show/4418",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1646"
     },
     {
-      "type": "gap",
-      "prompt": "Come ____ ? - Bene, grazie.",
-      "options": [
-        "stai",
-        "sono",
-        "chiamo"
-      ],
-      "answer": "stai"
+      "id": "tat-1564185",
+      "type": "tatoeba",
+      "text": "Salve, c'è qualcuno lì?",
+      "translation": "Hello, is there anybody there?",
+      "url": "https://tatoeba.org/en/sentences/show/1564185",
+      "author": "ninuzzo",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1444766"
     },
     {
-      "type": "choice",
-      "prompt": "Formal: 'What is your name?'",
-      "options": [
-        "come ti chiami?",
-        "come si chiama?",
-        "come stai?"
-      ],
-      "answer": "come si chiama?"
+      "id": "tat-5208714",
+      "type": "tatoeba",
+      "text": "Prego per un futuro migliore.",
+      "translation": "I pray for a better future.",
+      "url": "https://tatoeba.org/en/sentences/show/5208714",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1399929"
     },
     {
-      "type": "order",
-      "prompt": "Put in order: chiamo / Mi / Marco",
-      "answer": "Mi chiamo Marco"
+      "id": "tat-7154219",
+      "type": "tatoeba",
+      "text": "Buongiorno, come posso aiutarti?",
+      "translation": "Good day, how may I help you?",
+      "url": "https://tatoeba.org/en/sentences/show/7154219",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/399628"
+    },
+    {
+      "id": "tat-4452",
+      "type": "tatoeba",
+      "text": "Come stai? Hai fatto un buon viaggio?",
+      "translation": "How are you? Did you have a good trip?",
+      "url": "https://tatoeba.org/en/sentences/show/4452",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1716"
+    },
+    {
+      "id": "tat-617651",
+      "type": "tatoeba",
+      "text": "Cosa diavolo stai facendo qua?",
+      "translation": "What on earth are you doing here?",
+      "url": "https://tatoeba.org/en/sentences/show/617651",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/27504"
     }
   ],
-  "assets": []
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "____! Come stai?",
+      "options": [
+        "Venire",
+        "Ciao",
+        "Salve"
+      ],
+      "answer": "Ciao",
+      "sourceId": "tat-381807"
+    },
+    {
+      "type": "gap",
+      "prompt": "Grazie per il vostro ____.",
+      "options": [
+        "aiuto",
+        "vostro",
+        "venire"
+      ],
+      "answer": "aiuto",
+      "sourceId": "tat-1465188"
+    },
+    {
+      "type": "gap",
+      "prompt": "Scusate, dov'è il ____ degli uomini?",
+      "options": [
+        "bagno",
+        "vostro",
+        "diavolo"
+      ],
+      "answer": "bagno",
+      "sourceId": "tat-3122334"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ti piacerebbe ____?",
+      "options": [
+        "qualcuno",
+        "venire",
+        "migliore"
+      ],
+      "answer": "venire",
+      "sourceId": "tat-4624"
+    },
+    {
+      "type": "gap",
+      "prompt": "____, c'è qualcuno lì?",
+      "options": [
+        "Migliore",
+        "Salve",
+        "Prego"
+      ],
+      "answer": "Salve",
+      "sourceId": "tat-1564185"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ per un futuro migliore.",
+      "options": [
+        "Migliore",
+        "Qualcuno",
+        "Prego"
+      ],
+      "answer": "Prego",
+      "sourceId": "tat-5208714"
+    },
+    {
+      "type": "gap",
+      "prompt": "____, come posso aiutarti?",
+      "options": [
+        "Aiutarti",
+        "Buongiorno",
+        "Qualcuno"
+      ],
+      "answer": "Buongiorno",
+      "sourceId": "tat-7154219"
+    },
+    {
+      "type": "gap",
+      "prompt": "Come stai? Hai fatto un buon ____?",
+      "options": [
+        "salve",
+        "viaggio",
+        "bagno"
+      ],
+      "answer": "viaggio",
+      "sourceId": "tat-4452"
+    },
+    {
+      "type": "choice",
+      "prompt": "Come stai? Hai fatto un buon viaggio?",
+      "options": [
+        "Would you like to come?",
+        "How are you? Did you have a good trip?",
+        "Thank you for your assistance."
+      ],
+      "answer": "How are you? Did you have a good trip?",
+      "sourceId": "tat-4452"
+    },
+    {
+      "type": "choice",
+      "prompt": "Cosa diavolo stai facendo qua?",
+      "options": [
+        "What on earth are you doing here?",
+        "Would you like to come?",
+        "Hi! How are you?"
+      ],
+      "answer": "What on earth are you doing here?",
+      "sourceId": "tat-617651"
+    },
+    {
+      "type": "choice",
+      "prompt": "Grazie per il vostro aiuto.",
+      "options": [
+        "How are you? Did you have a good trip?",
+        "My name is Jack.",
+        "Thank you for your assistance."
+      ],
+      "answer": "Thank you for your assistance.",
+      "sourceId": "tat-1465188"
+    },
+    {
+      "type": "choice",
+      "prompt": "Mi chiamo Jack.",
+      "options": [
+        "Hi! How are you?",
+        "My name is Jack.",
+        "What on earth are you doing here?"
+      ],
+      "answer": "My name is Jack.",
+      "sourceId": "tat-4418"
+    }
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

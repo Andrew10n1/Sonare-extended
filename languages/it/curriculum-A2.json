@@ -1,7 +1,7 @@
 {
   "language": "it",
   "level": "A2",
-  "basis": "CEFR A2 can-do (Council of Europe 2020). First draft of order and content; vocabulary target 1500-2500 lemmas cumulative (design, see docs/research/LEVEL-NEEDS.md).",
+  "basis": "CEFR A2 can-do (Council of Europe 2020). First draft of order and content; vocabulary target 1500-2500 lemmas cumulative (design, see docs/research/LEVEL-NEEDS.md). Content is assembled from human-authored sources only (docs/research/CONTENT-SOURCES.md); no AI-written Italian.",
   "units": [
     {
       "id": "it-a2-u01",
@@ -9,7 +9,7 @@
       "canDo": "Narrate yesterday and last week",
       "vocabThemes": "daily, life, past",
       "grammarFocus": "passato prossimo con essere e avere, participi irregolari",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u02",
@@ -17,7 +17,7 @@
       "canDo": "Describe how things used to be",
       "vocabThemes": "childhood",
       "grammarFocus": "imperfetto, expressions of habit",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u03",
@@ -25,7 +25,7 @@
       "canDo": "Describe symptoms, see a doctor",
       "vocabThemes": "health",
       "grammarFocus": "parti del corpo, mi fa male, imperativo informale",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u04",
@@ -33,7 +33,7 @@
       "canDo": "Talk about plans and arrangements",
       "vocabThemes": "future, plans",
       "grammarFocus": "futuro semplice, stare per, pensare di",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u05",
@@ -41,7 +41,7 @@
       "canDo": "Shop for food, compare prices",
       "vocabThemes": "shopping, food",
       "grammarFocus": "partitivo, pronomi diretti lo/la/li/le, comparativi",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u06",
@@ -49,7 +49,7 @@
       "canDo": "Order a full meal, make requests",
       "vocabThemes": "restaurant",
       "grammarFocus": "condizionale di cortesia, ne, quantita",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u07",
@@ -57,7 +57,7 @@
       "canDo": "Book a room, ask for information",
       "vocabThemes": "travel, hotel",
       "grammarFocus": "pronomi indiretti, preposizioni di luogo, ci",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u08",
@@ -65,7 +65,7 @@
       "canDo": "Talk about weather and seasons",
       "vocabThemes": "weather, seasons",
       "grammarFocus": "impersonali, stare + gerundio, mesi e stagioni",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u09",
@@ -73,7 +73,7 @@
       "canDo": "Write a short message, phone calls",
       "vocabThemes": "phone, email",
       "grammarFocus": "registro formale/informale, imperativo formale",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u10",
@@ -81,7 +81,7 @@
       "canDo": "Describe your city, give advice",
       "vocabThemes": "city, life",
       "grammarFocus": "dovere/potere, consigli con dovresti, comparativi e superlativi",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u11",
@@ -89,7 +89,7 @@
       "canDo": "Talk about free time and media",
       "vocabThemes": "hobbies, media",
       "grammarFocus": "verbi riflessivi al passato, piacere (mi piacciono)",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a2-u12",
@@ -97,7 +97,7 @@
       "canDo": "Consolidate A2: short stories and messages",
       "vocabThemes": "review, a2",
       "grammarFocus": "passato prossimo vs imperfetto, pronomi",
-      "status": "written"
+      "status": "sourced-sentences"
     }
   ]
 }

@@ -2,177 +2,638 @@
   "id": "it-a2-u06",
   "language": "it",
   "level": "A2",
-  "title": "A cena fuori",
+  "title": "Eating out",
   "canDo": "Order a full meal, make requests",
   "vocab": [
     {
-      "it": "il menù",
-      "en": "menu"
+      "it": "conto",
+      "en": "calculation; account",
+      "example": "Le porto subito il conto.",
+      "exampleEn": "I'll bring you the bill immediately.",
+      "exampleSourceId": "tat-4642",
+      "source": "https://en.wiktionary.org/wiki/conto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'antipasto",
-      "en": "starter"
+      "it": "dolce",
+      "en": "sweet; gentle, mild",
+      "example": "Questa torta è troppo dolce.",
+      "exampleEn": "This cake tastes too sweet.",
+      "exampleSourceId": "tat-1548292",
+      "source": "https://en.wiktionary.org/wiki/dolce#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il primo",
-      "en": "first course (pasta, rice)"
+      "it": "tavolo",
+      "en": "table, board, desk; board, panel",
+      "example": "Il gatto è sotto il tavolo.",
+      "exampleEn": "The cat is under the table.",
+      "exampleSourceId": "tat-801732",
+      "source": "https://en.wiktionary.org/wiki/tavolo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il secondo",
-      "en": "main course"
+      "it": "ristorante",
+      "en": "restaurant",
+      "example": "Ho trovato questo ristorante per caso.",
+      "exampleEn": "I found this restaurant by chance.",
+      "exampleSourceId": "tat-373702",
+      "source": "https://en.wiktionary.org/wiki/ristorante#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il contorno",
-      "en": "side dish"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Sai dove si trova il ristorante?",
+      "exampleEn": "Do you know where the restaurant is?",
+      "exampleSourceId": "tat-6722393",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il dolce",
-      "en": "dessert"
+      "it": "andare",
+      "en": "to go; to attend",
+      "example": "Io vorrei andare in Francia un giorno.",
+      "exampleEn": "I'd like to go to France one day.",
+      "exampleSourceId": "tat-2395775",
+      "source": "https://en.wiktionary.org/wiki/andare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il vino della casa",
-      "en": "house wine"
+      "it": "qualcuno",
+      "en": "someone, somebody; anyone, anybody",
+      "example": "Qualcuno deve pagare il conto.",
+      "exampleEn": "Someone has to pay the bill.",
+      "exampleSourceId": "tat-3241456",
+      "source": "https://en.wiktionary.org/wiki/qualcuno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "prenotare un tavolo",
-      "en": "to book a table"
-    },
-    {
-      "it": "potrei avere...?",
-      "en": "could I have...?"
-    },
-    {
-      "it": "vorrei",
-      "en": "I would like"
-    },
-    {
-      "it": "mi porta...?",
-      "en": "could you bring me...?"
+      "it": "giorno",
+      "en": "day",
+      "example": "Io vorrei andare in Francia un giorno.",
+      "exampleEn": "I'd like to go to France one day.",
+      "exampleSourceId": "tat-2395775",
+      "source": "https://en.wiktionary.org/wiki/giorno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "senza",
-      "en": "without"
+      "en": "without; without, -less",
+      "example": "Vorrei venire con te, ma sono senza soldi.",
+      "exampleEn": "I'd like to go with you, but I'm broke.",
+      "exampleSourceId": "tat-643069",
+      "source": "https://en.wiktionary.org/wiki/senza#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "al sangue",
-      "en": "rare"
+      "it": "qualche",
+      "en": "few; some, any",
+      "example": "Conosci qualche buon ristorante qui vicino?",
+      "exampleEn": "Do you know any good restaurants near here?",
+      "exampleSourceId": "tat-1021060",
+      "source": "https://en.wiktionary.org/wiki/qualche#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ben cotto",
-      "en": "well done"
+      "it": "dalla",
+      "en": "a surname",
+      "example": "Il ristorante era lontano dalla stazione.",
+      "exampleEn": "The restaurant was far from the station.",
+      "exampleSourceId": "tat-1991272",
+      "source": "https://en.wiktionary.org/wiki/dalla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il conto, per favore",
-      "en": "the bill, please"
+      "it": "troppo",
+      "en": "too much, too many; too much",
+      "example": "Questa torta è troppo dolce.",
+      "exampleEn": "This cake tastes too sweet.",
+      "exampleSourceId": "tat-1548292",
+      "source": "https://en.wiktionary.org/wiki/troppo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "è compreso il servizio?",
-      "en": "is service included?"
+      "it": "favore",
+      "en": "favour/favor",
+      "example": "Posso avere il conto, per favore?",
+      "exampleEn": "May I have the check, please?",
+      "exampleSourceId": "tat-5722797",
+      "source": "https://en.wiktionary.org/wiki/favore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la mancia",
-      "en": "tip"
+      "it": "avere",
+      "en": "to have; property, substance",
+      "example": "Posso avere il conto, per favore?",
+      "exampleEn": "May I have the check, please?",
+      "exampleSourceId": "tat-5722797",
+      "source": "https://en.wiktionary.org/wiki/avere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "buon appetito",
-      "en": "enjoy your meal"
+      "it": "nostro",
+      "en": "our; of ours",
+      "example": "Il nostro ristorante è il migliore.",
+      "exampleEn": "Our restaurant is the best.",
+      "exampleSourceId": "tat-435554",
+      "source": "https://en.wiktionary.org/wiki/nostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "squisito",
-      "en": "delicious"
+      "it": "soldi",
+      "en": "money",
+      "example": "Vorrei venire con te, ma sono senza soldi.",
+      "exampleEn": "I'd like to go with you, but I'm broke.",
+      "exampleSourceId": "tat-643069",
+      "source": "https://en.wiktionary.org/wiki/soldi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono allergico a",
-      "en": "I am allergic to"
+      "it": "trovato",
+      "en": "discovery; invention",
+      "example": "Ho trovato questo ristorante per caso.",
+      "exampleEn": "I found this restaurant by chance.",
+      "exampleSourceId": "tat-373702",
+      "source": "https://en.wiktionary.org/wiki/trovato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "caso",
+      "en": "chance, fate; chance, coincidence, accident",
+      "example": "Ho trovato questo ristorante per caso.",
+      "exampleEn": "I found this restaurant by chance.",
+      "exampleSourceId": "tat-373702",
+      "source": "https://en.wiktionary.org/wiki/caso#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "A cena fuori",
-    "text": "Venerdì sera io e mia sorella abbiamo prenotato un tavolo in una trattoria del centro. Il cameriere ci ha portato il menù e ci ha chiesto: Che cosa prendete da bere? Abbiamo ordinato una bottiglia d'acqua e un quarto di vino della casa. Come antipasto abbiamo preso un tagliere di formaggi. Poi io ho scelto le tagliatelle al ragù e mia sorella, che è allergica alle noci, ha chiesto un risotto senza noci. Come secondo io avrei voluto il pesce, ma ho preso la carne, perché il pesce era finito. Potrei avere anche un contorno di verdure?, ho chiesto. Certo, ha risposto il cameriere. Tutto era squisito. Alla fine abbiamo diviso un dolce e abbiamo chiesto il conto. Il servizio era compreso, ma abbiamo lasciato una piccola mancia.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Eating out",
+    "text": "Ho trovato questo ristorante per caso.\nLe porto subito il conto.\nVorrei rimanere per una notte.\nIl gatto è sotto il tavolo.\nQuesta torta è troppo dolce.\nIl nostro ristorante è il migliore.\nVorrei un tavolo vicino alla finestra.\nConosci qualche buon ristorante qui vicino?\nQual è il vostro ristorante preferito a Boston?\nIl libro che ho comprato è sul tavolo.\nVorrei un bicchiere di vino.\nSai dove si trova il ristorante?\nQualcuno deve pagare il conto.\nNoi dovremmo prendere un tavolo?\nVoi venite spesso in questo ristorante?\nPosso avere il conto, per favore?\nIo vorrei andare in Francia un giorno.\nUn tavolo ha quattro gambe.\nIl cibo è buono in questo ristorante?\nIl ristorante si trova al piano terra.\nVorrei venire con te, ma sono senza soldi.\nVorrei lavorare in un ospedale.\nIl ristorante era lontano dalla stazione.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Polite requests with the conditional: vorrei (I would like), potrei avere...? (could I have...?), mi porterebbe...? (would you bring me...?). Avrei voluto = I would have liked.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Il pesce era finito.' L'autrice ha preso...",
-        "options": [
-          "la carne",
-          "il pesce"
-        ],
-        "answer": "la carne"
-      },
-      {
-        "prompt": "Il testo dice: 'La sorella è allergica alle noci.' Il risotto è...",
-        "options": [
-          "senza noci",
-          "con noci"
-        ],
-        "answer": "senza noci"
-      }
-    ]
+  "translations": {
+    "tat-373702": "I found this restaurant by chance.",
+    "tat-4642": "I'll bring you the bill immediately.",
+    "tat-4431": "I'd like to stay for one night.",
+    "tat-801732": "The cat is under the table.",
+    "tat-1548292": "This cake tastes too sweet.",
+    "tat-435554": "Our restaurant is the best.",
+    "tat-1642444": "I'd like a table by the window.",
+    "tat-1021060": "Do you know any good restaurants near here?",
+    "tat-2189148": "What's your favorite restaurant in Boston?",
+    "tat-4265975": "The book that I bought is on the table.",
+    "tat-382143": "I'd like to have a glass of wine.",
+    "tat-6722393": "Do you know where the restaurant is?",
+    "tat-3241456": "Someone has to pay the bill.",
+    "tat-4956934": "Should we get a table?",
+    "tat-5289429": "Do you come to this restaurant often?",
+    "tat-5722797": "May I have the check, please?",
+    "tat-2395775": "I'd like to go to France one day.",
+    "tat-3608434": "A table has four legs.",
+    "tat-2053657": "Is the food good in this restaurant?",
+    "tat-3770323": "The restaurant is on the ground floor.",
+    "tat-643069": "I'd like to go with you, but I'm broke.",
+    "tat-2894535": "I'd like to work at a hospital.",
+    "tat-1991272": "The restaurant was far from the station."
   },
+  "sources": [
+    {
+      "id": "tat-373702",
+      "type": "tatoeba",
+      "text": "Ho trovato questo ristorante per caso.",
+      "translation": "I found this restaurant by chance.",
+      "url": "https://tatoeba.org/en/sentences/show/373702",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1290637"
+    },
+    {
+      "id": "tat-4642",
+      "type": "tatoeba",
+      "text": "Le porto subito il conto.",
+      "translation": "I'll bring you the bill immediately.",
+      "url": "https://tatoeba.org/en/sentences/show/4642",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2420"
+    },
+    {
+      "id": "tat-4431",
+      "type": "tatoeba",
+      "text": "Vorrei rimanere per una notte.",
+      "translation": "I'd like to stay for one night.",
+      "url": "https://tatoeba.org/en/sentences/show/4431",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1660"
+    },
+    {
+      "id": "tat-801732",
+      "type": "tatoeba",
+      "text": "Il gatto è sotto il tavolo.",
+      "translation": "The cat is under the table.",
+      "url": "https://tatoeba.org/en/sentences/show/801732",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/801731"
+    },
+    {
+      "id": "tat-1548292",
+      "type": "tatoeba",
+      "text": "Questa torta è troppo dolce.",
+      "translation": "This cake tastes too sweet.",
+      "url": "https://tatoeba.org/en/sentences/show/1548292",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/245642"
+    },
+    {
+      "id": "tat-435554",
+      "type": "tatoeba",
+      "text": "Il nostro ristorante è il migliore.",
+      "translation": "Our restaurant is the best.",
+      "url": "https://tatoeba.org/en/sentences/show/435554",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/431117"
+    },
+    {
+      "id": "tat-1642444",
+      "type": "tatoeba",
+      "text": "Vorrei un tavolo vicino alla finestra.",
+      "translation": "I'd like a table by the window.",
+      "url": "https://tatoeba.org/en/sentences/show/1642444",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/274247"
+    },
+    {
+      "id": "tat-1021060",
+      "type": "tatoeba",
+      "text": "Conosci qualche buon ristorante qui vicino?",
+      "translation": "Do you know any good restaurants near here?",
+      "url": "https://tatoeba.org/en/sentences/show/1021060",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/680220"
+    },
+    {
+      "id": "tat-2189148",
+      "type": "tatoeba",
+      "text": "Qual è il vostro ristorante preferito a Boston?",
+      "translation": "What's your favorite restaurant in Boston?",
+      "url": "https://tatoeba.org/en/sentences/show/2189148",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/906858"
+    },
+    {
+      "id": "tat-4265975",
+      "type": "tatoeba",
+      "text": "Il libro che ho comprato è sul tavolo.",
+      "translation": "The book that I bought is on the table.",
+      "url": "https://tatoeba.org/en/sentences/show/4265975",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4265823"
+    },
+    {
+      "id": "tat-382143",
+      "type": "tatoeba",
+      "text": "Vorrei un bicchiere di vino.",
+      "translation": "I'd like to have a glass of wine.",
+      "url": "https://tatoeba.org/en/sentences/show/382143",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/29220"
+    },
+    {
+      "id": "tat-6722393",
+      "type": "tatoeba",
+      "text": "Sai dove si trova il ristorante?",
+      "translation": "Do you know where the restaurant is?",
+      "url": "https://tatoeba.org/en/sentences/show/6722393",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/7957835"
+    },
+    {
+      "id": "tat-3241456",
+      "type": "tatoeba",
+      "text": "Qualcuno deve pagare il conto.",
+      "translation": "Someone has to pay the bill.",
+      "url": "https://tatoeba.org/en/sentences/show/3241456",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1617924"
+    },
+    {
+      "id": "tat-4956934",
+      "type": "tatoeba",
+      "text": "Noi dovremmo prendere un tavolo?",
+      "translation": "Should we get a table?",
+      "url": "https://tatoeba.org/en/sentences/show/4956934",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2891831"
+    },
+    {
+      "id": "tat-5289429",
+      "type": "tatoeba",
+      "text": "Voi venite spesso in questo ristorante?",
+      "translation": "Do you come to this restaurant often?",
+      "url": "https://tatoeba.org/en/sentences/show/5289429",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5288258"
+    },
+    {
+      "id": "tat-5722797",
+      "type": "tatoeba",
+      "text": "Posso avere il conto, per favore?",
+      "translation": "May I have the check, please?",
+      "url": "https://tatoeba.org/en/sentences/show/5722797",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/21104"
+    },
+    {
+      "id": "tat-2395775",
+      "type": "tatoeba",
+      "text": "Io vorrei andare in Francia un giorno.",
+      "translation": "I'd like to go to France one day.",
+      "url": "https://tatoeba.org/en/sentences/show/2395775",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/785630"
+    },
+    {
+      "id": "tat-3608434",
+      "type": "tatoeba",
+      "text": "Un tavolo ha quattro gambe.",
+      "translation": "A table has four legs.",
+      "url": "https://tatoeba.org/en/sentences/show/3608434",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/39636"
+    },
+    {
+      "id": "tat-2053657",
+      "type": "tatoeba",
+      "text": "Il cibo è buono in questo ristorante?",
+      "translation": "Is the food good in this restaurant?",
+      "url": "https://tatoeba.org/en/sentences/show/2053657",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2053621"
+    },
+    {
+      "id": "tat-3770323",
+      "type": "tatoeba",
+      "text": "Il ristorante si trova al piano terra.",
+      "translation": "The restaurant is on the ground floor.",
+      "url": "https://tatoeba.org/en/sentences/show/3770323",
+      "author": "valealb",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/462900"
+    },
+    {
+      "id": "tat-643069",
+      "type": "tatoeba",
+      "text": "Vorrei venire con te, ma sono senza soldi.",
+      "translation": "I'd like to go with you, but I'm broke.",
+      "url": "https://tatoeba.org/en/sentences/show/643069",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/642869"
+    },
+    {
+      "id": "tat-2894535",
+      "type": "tatoeba",
+      "text": "Vorrei lavorare in un ospedale.",
+      "translation": "I'd like to work at a hospital.",
+      "url": "https://tatoeba.org/en/sentences/show/2894535",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2894529"
+    },
+    {
+      "id": "tat-1991272",
+      "type": "tatoeba",
+      "text": "Il ristorante era lontano dalla stazione.",
+      "translation": "The restaurant was far from the station.",
+      "url": "https://tatoeba.org/en/sentences/show/1991272",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/509605"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Politely ask for the bill:",
+      "type": "gap",
+      "prompt": "Ho trovato questo ____ per caso.",
       "options": [
-        "Il conto, per favore.",
-        "Dammi il conto!",
-        "Io conto."
+        "trovato",
+        "qualche",
+        "ristorante"
       ],
-      "answer": "Il conto, per favore."
+      "answer": "ristorante",
+      "sourceId": "tat-373702"
     },
     {
       "type": "gap",
-      "prompt": "____ avere un altro bicchiere?",
+      "prompt": "Le porto subito il ____.",
       "options": [
-        "Potrei",
-        "Posso io",
-        "Potevo"
+        "andare",
+        "conto",
+        "dolce"
       ],
-      "answer": "Potrei"
+      "answer": "conto",
+      "sourceId": "tat-4642"
     },
     {
       "type": "gap",
-      "prompt": "Un risotto ____ noci, per favore.",
+      "prompt": "Il gatto è sotto il ____.",
       "options": [
+        "soldi",
         "senza",
-        "con senza",
-        "sotto"
+        "tavolo"
       ],
-      "answer": "senza"
+      "answer": "tavolo",
+      "sourceId": "tat-801732"
     },
     {
       "type": "gap",
-      "prompt": "Il cameriere ci ____ il menù. (portare, passato prossimo)",
+      "prompt": "Questa torta è troppo ____.",
       "options": [
-        "ha portato",
-        "porta ieri",
-        "portava ora"
+        "dolce",
+        "avere",
+        "caso"
       ],
-      "answer": "ha portato"
+      "answer": "dolce",
+      "sourceId": "tat-1548292"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il nostro ____ è il migliore.",
+      "options": [
+        "trovato",
+        "ristorante",
+        "qualche"
+      ],
+      "answer": "ristorante",
+      "sourceId": "tat-435554"
+    },
+    {
+      "type": "gap",
+      "prompt": "Vorrei un ____ vicino alla finestra.",
+      "options": [
+        "tavolo",
+        "andare",
+        "qualche"
+      ],
+      "answer": "tavolo",
+      "sourceId": "tat-1642444"
+    },
+    {
+      "type": "gap",
+      "prompt": "Conosci qualche buon ____ qui vicino?",
+      "options": [
+        "trovato",
+        "ristorante",
+        "qualche"
+      ],
+      "answer": "ristorante",
+      "sourceId": "tat-1021060"
+    },
+    {
+      "type": "gap",
+      "prompt": "Qual è il vostro ____ preferito a Boston?",
+      "options": [
+        "ristorante",
+        "qualche",
+        "qualcuno"
+      ],
+      "answer": "ristorante",
+      "sourceId": "tat-2189148"
     },
     {
       "type": "choice",
-      "prompt": "'Il secondo' on a menu is...",
+      "prompt": "Vorrei venire con te, ma sono senza soldi.",
       "options": [
-        "the main course",
-        "the second glass",
-        "the side dish"
+        "I'd like to go with you, but I'm broke.",
+        "The cat is under the table.",
+        "I'd like a table by the window."
       ],
-      "answer": "the main course"
+      "answer": "I'd like to go with you, but I'm broke.",
+      "sourceId": "tat-643069"
     },
     {
       "type": "choice",
-      "prompt": "'Buon appetito' is said...",
+      "prompt": "Posso avere il conto, per favore?",
       "options": [
-        "before eating",
-        "when paying",
-        "when leaving"
+        "A table has four legs.",
+        "I found this restaurant by chance.",
+        "May I have the check, please?"
       ],
-      "answer": "before eating"
+      "answer": "May I have the check, please?",
+      "sourceId": "tat-5722797"
+    },
+    {
+      "type": "choice",
+      "prompt": "Vorrei rimanere per una notte.",
+      "options": [
+        "The restaurant is on the ground floor.",
+        "The book that I bought is on the table.",
+        "I'd like to stay for one night."
+      ],
+      "answer": "I'd like to stay for one night.",
+      "sourceId": "tat-4431"
+    },
+    {
+      "type": "choice",
+      "prompt": "Vorrei lavorare in un ospedale.",
+      "options": [
+        "I'd like to work at a hospital.",
+        "I'll bring you the bill immediately.",
+        "The restaurant was far from the station."
+      ],
+      "answer": "I'd like to work at a hospital.",
+      "sourceId": "tat-2894535"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

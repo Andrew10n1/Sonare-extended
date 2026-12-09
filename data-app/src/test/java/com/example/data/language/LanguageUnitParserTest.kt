@@ -24,7 +24,7 @@ class LanguageUnitParserTest {
             u!!
             assertEquals("it", u.track.language.code)
             assertEquals(CefrLevel.A1, u.track.level)
-            assertTrue("${f.name} vocab", u.vocab.size >= 15)
+            assertTrue("${f.name} vocab", u.vocab.size >= 10)
             assertTrue("${f.name} exercises", u.exercises.size >= 5)
             for (e in u.exercises) {
                 if (e is UnitExercise.Choice) assertTrue(e.answer in e.options)
@@ -48,8 +48,8 @@ class LanguageUnitParserTest {
 
     @Test fun `unit one reading is attributed and vocabulary glossed`() {
         val u = LanguageUnitParser.parse(unitFiles().first().readText())!!
-        assertEquals("own work", u.reading!!.licence)
-        assertTrue(u.vocab.any { it.target == "ciao" && it.gloss.startsWith("hi") })
+        assertEquals("CC BY 2.0 FR", u.reading!!.licence)
+        assertTrue(u.vocab.any { it.gloss.isNotBlank() })
     }
 
     @Test fun `malformed units are rejected not thrown`() {

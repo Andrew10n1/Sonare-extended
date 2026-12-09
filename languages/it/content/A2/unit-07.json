@@ -2,177 +2,651 @@
   "id": "it-a2-u07",
   "language": "it",
   "level": "A2",
-  "title": "In albergo",
+  "title": "Hotels and travel",
   "canDo": "Book a room, ask for information",
   "vocab": [
     {
-      "it": "la camera singola",
-      "en": "single room"
+      "it": "notte",
+      "en": "night",
+      "example": "Dove hai dormito la scorsa notte?",
+      "exampleEn": "Where did you sleep last night?",
+      "exampleSourceId": "tat-2414593",
+      "source": "https://en.wiktionary.org/wiki/notte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la camera doppia",
-      "en": "double room"
+      "it": "camera",
+      "en": "room; chamber; bedroom",
+      "example": "La chiave è stata lasciata nella camera.",
+      "exampleEn": "The key was left in the room.",
+      "exampleSourceId": "tat-1518561",
+      "source": "https://en.wiktionary.org/wiki/camera#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la prenotazione",
-      "en": "reservation"
+      "it": "viaggio",
+      "en": "journey, trip, tour, voyage; travels, travel, travelling/traveling",
+      "example": "Come stai? Hai fatto un buon viaggio?",
+      "exampleEn": "How are you? Did you have a good trip?",
+      "exampleSourceId": "tat-4452",
+      "source": "https://en.wiktionary.org/wiki/viaggio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la notte",
-      "en": "night"
+      "it": "chiave",
+      "en": "key; spanner/wrench",
+      "example": "La chiave è stata lasciata nella camera.",
+      "exampleEn": "The key was left in the room.",
+      "exampleSourceId": "tat-1518561",
+      "source": "https://en.wiktionary.org/wiki/chiave#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la colazione inclusa",
-      "en": "breakfast included"
+      "it": "hotel",
+      "en": "hotel; the letter H in the Italian spelling alphabet",
+      "example": "Noi siamo nello stesso hotel?",
+      "exampleEn": "Are we in the same hotel?",
+      "exampleSourceId": "tat-5067305",
+      "source": "https://en.wiktionary.org/wiki/hotel#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il piano",
-      "en": "floor"
+      "it": "aeroporto",
+      "en": "airport, airfield",
+      "example": "Ho una foto di un aeroporto.",
+      "exampleEn": "I have a picture of an airport.",
+      "exampleSourceId": "tat-374246",
+      "source": "https://en.wiktionary.org/wiki/aeroporto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'ascensore",
-      "en": "lift"
+      "it": "albergo",
+      "en": "hotel, inn",
+      "example": "Noi siamo nello stesso albergo?",
+      "exampleEn": "Are we in the same hotel?",
+      "exampleSourceId": "tat-5067303",
+      "source": "https://en.wiktionary.org/wiki/albergo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la chiave",
-      "en": "key"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Dove hai dormito la scorsa notte?",
+      "exampleEn": "Where did you sleep last night?",
+      "exampleSourceId": "tat-2414593",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il wi-fi",
-      "en": "Wi-Fi"
+      "it": "vero",
+      "en": "true; real, genuine",
+      "example": "Avete perso la vostra chiave, vero?",
+      "exampleEn": "You lost your key, didn't you?",
+      "exampleSourceId": "tat-10984760",
+      "source": "https://en.wiktionary.org/wiki/vero#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la password",
-      "en": "password"
+      "it": "vedere",
+      "en": "to see; to look at",
+      "example": "Posso vedere la camera, per favore?",
+      "exampleEn": "Could I see the room please?",
+      "exampleSourceId": "tat-486235",
+      "source": "https://en.wiktionary.org/wiki/vedere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il check-in",
-      "en": "check-in"
+      "it": "ecco",
+      "en": "used to call someone's attention to a fact or situation; used to introduce an act of handing or gifting; here is...",
+      "example": "Ecco la chiave, ecco il contratto.",
+      "exampleEn": "Here's the key, here's the contract.",
+      "exampleSourceId": "tat-3231691",
+      "source": "https://en.wiktionary.org/wiki/ecco#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il check-out",
-      "en": "check-out"
+      "it": "favore",
+      "en": "favour/favor",
+      "example": "Posso vedere la camera, per favore?",
+      "exampleEn": "Could I see the room please?",
+      "exampleSourceId": "tat-486235",
+      "source": "https://en.wiktionary.org/wiki/favore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mi può dare...?",
-      "en": "can you give me...?"
+      "it": "successo",
+      "en": "success; hit",
+      "example": "Qual è la chiave per il successo?",
+      "exampleEn": "What's the key to success?",
+      "exampleSourceId": "tat-13172820",
+      "source": "https://en.wiktionary.org/wiki/successo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ci sono camere libere?",
-      "en": "are there free rooms?"
+      "it": "sulla",
+      "en": "plant of the genus Sulla, particularly Sulla coronaria.",
+      "example": "C'è una chiave sulla scrivania.",
+      "exampleEn": "There is a key on the desk.",
+      "exampleSourceId": "tat-571364",
+      "source": "https://en.wiktionary.org/wiki/sulla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "a che ora?",
-      "en": "at what time?"
+      "it": "soldi",
+      "en": "money",
+      "example": "Avete abbastanza soldi per il viaggio?",
+      "exampleEn": "Do you have enough money for the trip?",
+      "exampleSourceId": "tat-3038999",
+      "source": "https://en.wiktionary.org/wiki/soldi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "le ho prenotato",
-      "en": "I booked for you"
+      "it": "trovato",
+      "en": "discovery; invention",
+      "example": "Dove avete trovato la chiave?",
+      "exampleEn": "Where did you find the key?",
+      "exampleSourceId": "tat-3158831",
+      "source": "https://en.wiktionary.org/wiki/trovato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "gli ho scritto",
-      "en": "I wrote to him"
+      "it": "insieme",
+      "en": "together; at the same time",
+      "example": "Hanno passato la notte insieme.",
+      "exampleEn": "They spent the night together.",
+      "exampleSourceId": "tat-4711086",
+      "source": "https://en.wiktionary.org/wiki/insieme#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ci vuole",
-      "en": "it takes"
-    },
-    {
-      "it": "vicino alla stazione",
-      "en": "near the station"
-    },
-    {
-      "it": "il prezzo per notte",
-      "en": "price per night"
+      "it": "stesso",
+      "en": "same, equal; -self, myself, yourself, himself, itself, myself",
+      "example": "Noi siamo nello stesso albergo?",
+      "exampleEn": "Are we in the same hotel?",
+      "exampleSourceId": "tat-5067303",
+      "source": "https://en.wiktionary.org/wiki/stesso#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "In albergo",
-    "text": "Buonasera, ho prenotato una camera doppia per tre notti a nome Rossi. Ho scritto all'albergo due settimane fa e mi hanno risposto subito. Il receptionist controlla il computer e mi dice: Sì, signora, la sua camera è al terzo piano. Le do la chiave e le spiego tutto. La colazione è inclusa nel prezzo e si serve dalle sette alle dieci. Il wi-fi è gratuito: le scrivo la password su questo foglio. Gli chiedo: A che ora devo lasciare la camera? Mi risponde: Il check-out è entro le undici. Poi chiedo come arrivare in centro. Mi dice che ci vogliono dieci minuti a piedi e mi indica la strada sulla mappa. Lo ringrazio, prendo l'ascensore e vado in camera. È pulita, luminosa e molto tranquilla. Sono contenta di aver scelto questo albergo vicino alla stazione.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Hotels and travel",
+    "text": "Come stai? Hai fatto un buon viaggio?\nLa chiave è stata lasciata nella camera.\nDove hai dormito la scorsa notte?\nNoi siamo nello stesso albergo?\nDov'è la stazione più vicina?\nNoi siamo nello stesso hotel?\nHo una foto di un aeroporto.\nLa porta è chiusa a chiave.\nVorrei rimanere per una notte.\nDove avete trovato la chiave?\nLa mia camera è al quarto piano.\nQual è la chiave per il successo?\nAvete perso la vostra chiave, vero?\nCosa vi tiene alzati la notte?\nHo fatto uno strano sogno la scorsa notte.\nHa chiuso le porte a chiave?\nIl treno stava per lasciare la stazione.\nAvete abbastanza soldi per il viaggio?\nPreferisco un albergo vicino all'aeroporto.\nC'è una chiave sulla scrivania.\nPosso vedere la camera, per favore?\nHanno passato la notte insieme.\nEcco la chiave, ecco il contratto.\nIo ho lavorato tutta la notte.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Indirect object pronouns (to him/her/me/us): mi, ti, gli, le, ci, vi, gli. Gli scrivo = I write to him. Le do la chiave = I give her the key. Ci vuole / ci vogliono = it takes (time).",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Ho prenotato per tre notti.' Quanto resta?",
-        "options": [
-          "tre notti",
-          "tre settimane"
-        ],
-        "answer": "tre notti"
-      },
-      {
-        "prompt": "Il testo dice: 'Il check-out è entro le undici.' Bisogna lasciare la camera...",
-        "options": [
-          "entro le 11",
-          "dopo le 11"
-        ],
-        "answer": "entro le 11"
-      }
-    ]
+  "translations": {
+    "tat-4452": "How are you? Did you have a good trip?",
+    "tat-1518561": "The key was left in the room.",
+    "tat-2414593": "Where did you sleep last night?",
+    "tat-5067303": "Are we in the same hotel?",
+    "tat-3234639": "Where's the closest train station?",
+    "tat-5067305": "Are we in the same hotel?",
+    "tat-374246": "I have a picture of an airport.",
+    "tat-2582631": "The door is locked.",
+    "tat-4431": "I'd like to stay for one night.",
+    "tat-3158831": "Where did you find the key?",
+    "tat-422370": "My apartment is on the fourth floor.",
+    "tat-13172820": "What's the key to success?",
+    "tat-10984760": "You lost your key, didn't you?",
+    "tat-2347809": "What keeps you up at night?",
+    "tat-617639": "I had a strange dream last night.",
+    "tat-6470078": "Did you lock the doors?",
+    "tat-6933472": "The train was about to leave the station.",
+    "tat-3038999": "Do you have enough money for the trip?",
+    "tat-1996725": "I prefer a hotel by the airport.",
+    "tat-571364": "There is a key on the desk.",
+    "tat-486235": "Could I see the room please?",
+    "tat-4711086": "They spent the night together.",
+    "tat-3231691": "Here's the key, here's the contract.",
+    "tat-3250592": "I worked all night."
   },
+  "sources": [
+    {
+      "id": "tat-4452",
+      "type": "tatoeba",
+      "text": "Come stai? Hai fatto un buon viaggio?",
+      "translation": "How are you? Did you have a good trip?",
+      "url": "https://tatoeba.org/en/sentences/show/4452",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1716"
+    },
+    {
+      "id": "tat-1518561",
+      "type": "tatoeba",
+      "text": "La chiave è stata lasciata nella camera.",
+      "translation": "The key was left in the room.",
+      "url": "https://tatoeba.org/en/sentences/show/1518561",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/239411"
+    },
+    {
+      "id": "tat-2414593",
+      "type": "tatoeba",
+      "text": "Dove hai dormito la scorsa notte?",
+      "translation": "Where did you sleep last night?",
+      "url": "https://tatoeba.org/en/sentences/show/2414593",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1628152"
+    },
+    {
+      "id": "tat-5067303",
+      "type": "tatoeba",
+      "text": "Noi siamo nello stesso albergo?",
+      "translation": "Are we in the same hotel?",
+      "url": "https://tatoeba.org/en/sentences/show/5067303",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1449092"
+    },
+    {
+      "id": "tat-3234639",
+      "type": "tatoeba",
+      "text": "Dov'è la stazione più vicina?",
+      "translation": "Where's the closest train station?",
+      "url": "https://tatoeba.org/en/sentences/show/3234639",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/508381"
+    },
+    {
+      "id": "tat-5067305",
+      "type": "tatoeba",
+      "text": "Noi siamo nello stesso hotel?",
+      "translation": "Are we in the same hotel?",
+      "url": "https://tatoeba.org/en/sentences/show/5067305",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1449092"
+    },
+    {
+      "id": "tat-374246",
+      "type": "tatoeba",
+      "text": "Ho una foto di un aeroporto.",
+      "translation": "I have a picture of an airport.",
+      "url": "https://tatoeba.org/en/sentences/show/374246",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/257002"
+    },
+    {
+      "id": "tat-2582631",
+      "type": "tatoeba",
+      "text": "La porta è chiusa a chiave.",
+      "translation": "The door is locked.",
+      "url": "https://tatoeba.org/en/sentences/show/2582631",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1112479"
+    },
+    {
+      "id": "tat-4431",
+      "type": "tatoeba",
+      "text": "Vorrei rimanere per una notte.",
+      "translation": "I'd like to stay for one night.",
+      "url": "https://tatoeba.org/en/sentences/show/4431",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1660"
+    },
+    {
+      "id": "tat-3158831",
+      "type": "tatoeba",
+      "text": "Dove avete trovato la chiave?",
+      "translation": "Where did you find the key?",
+      "url": "https://tatoeba.org/en/sentences/show/3158831",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/38200"
+    },
+    {
+      "id": "tat-422370",
+      "type": "tatoeba",
+      "text": "La mia camera è al quarto piano.",
+      "translation": "My apartment is on the fourth floor.",
+      "url": "https://tatoeba.org/en/sentences/show/422370",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/251775"
+    },
+    {
+      "id": "tat-13172820",
+      "type": "tatoeba",
+      "text": "Qual è la chiave per il successo?",
+      "translation": "What's the key to success?",
+      "url": "https://tatoeba.org/en/sentences/show/13172820",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/12459203"
+    },
+    {
+      "id": "tat-10984760",
+      "type": "tatoeba",
+      "text": "Avete perso la vostra chiave, vero?",
+      "translation": "You lost your key, didn't you?",
+      "url": "https://tatoeba.org/en/sentences/show/10984760",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6259841"
+    },
+    {
+      "id": "tat-2347809",
+      "type": "tatoeba",
+      "text": "Cosa vi tiene alzati la notte?",
+      "translation": "What keeps you up at night?",
+      "url": "https://tatoeba.org/en/sentences/show/2347809",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2171125"
+    },
+    {
+      "id": "tat-617639",
+      "type": "tatoeba",
+      "text": "Ho fatto uno strano sogno la scorsa notte.",
+      "translation": "I had a strange dream last night.",
+      "url": "https://tatoeba.org/en/sentences/show/617639",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/257805"
+    },
+    {
+      "id": "tat-6470078",
+      "type": "tatoeba",
+      "text": "Ha chiuso le porte a chiave?",
+      "translation": "Did you lock the doors?",
+      "url": "https://tatoeba.org/en/sentences/show/6470078",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6466714"
+    },
+    {
+      "id": "tat-6933472",
+      "type": "tatoeba",
+      "text": "Il treno stava per lasciare la stazione.",
+      "translation": "The train was about to leave the station.",
+      "url": "https://tatoeba.org/en/sentences/show/6933472",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/20256"
+    },
+    {
+      "id": "tat-3038999",
+      "type": "tatoeba",
+      "text": "Avete abbastanza soldi per il viaggio?",
+      "translation": "Do you have enough money for the trip?",
+      "url": "https://tatoeba.org/en/sentences/show/3038999",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1341112"
+    },
+    {
+      "id": "tat-1996725",
+      "type": "tatoeba",
+      "text": "Preferisco un albergo vicino all'aeroporto.",
+      "translation": "I prefer a hotel by the airport.",
+      "url": "https://tatoeba.org/en/sentences/show/1996725",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/18203"
+    },
+    {
+      "id": "tat-571364",
+      "type": "tatoeba",
+      "text": "C'è una chiave sulla scrivania.",
+      "translation": "There is a key on the desk.",
+      "url": "https://tatoeba.org/en/sentences/show/571364",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/20558"
+    },
+    {
+      "id": "tat-486235",
+      "type": "tatoeba",
+      "text": "Posso vedere la camera, per favore?",
+      "translation": "Could I see the room please?",
+      "url": "https://tatoeba.org/en/sentences/show/486235",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/319590"
+    },
+    {
+      "id": "tat-4711086",
+      "type": "tatoeba",
+      "text": "Hanno passato la notte insieme.",
+      "translation": "They spent the night together.",
+      "url": "https://tatoeba.org/en/sentences/show/4711086",
+      "author": "oskrocha",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2292437"
+    },
+    {
+      "id": "tat-3231691",
+      "type": "tatoeba",
+      "text": "Ecco la chiave, ecco il contratto.",
+      "translation": "Here's the key, here's the contract.",
+      "url": "https://tatoeba.org/en/sentences/show/3231691",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/56323"
+    },
+    {
+      "id": "tat-3250592",
+      "type": "tatoeba",
+      "text": "Io ho lavorato tutta la notte.",
+      "translation": "I worked all night.",
+      "url": "https://tatoeba.org/en/sentences/show/3250592",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/278741"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'Ho prenotato una camera' means...",
+      "type": "gap",
+      "prompt": "Come stai? Hai fatto un buon ____?",
       "options": [
-        "I booked a room",
-        "I cleaned a room",
-        "I left a room"
+        "hotel",
+        "insieme",
+        "viaggio"
       ],
-      "answer": "I booked a room"
+      "answer": "viaggio",
+      "sourceId": "tat-4452"
     },
     {
       "type": "gap",
-      "prompt": "Il receptionist ____ dà la chiave. (a me)",
+      "prompt": "La chiave è stata lasciata nella ____.",
       "options": [
-        "mi",
-        "gli",
-        "le"
+        "chiave",
+        "vedere",
+        "camera"
       ],
-      "answer": "mi"
+      "answer": "camera",
+      "sourceId": "tat-1518561"
     },
     {
       "type": "gap",
-      "prompt": "Scrivo all'albergo: ____ scrivo una email. (to it/him)",
+      "prompt": "Dove hai dormito la scorsa ____?",
       "options": [
-        "gli",
-        "li",
-        "lo"
+        "successo",
+        "notte",
+        "camera"
       ],
-      "answer": "gli"
+      "answer": "notte",
+      "sourceId": "tat-2414593"
     },
     {
       "type": "gap",
-      "prompt": "Per arrivare in centro ____ dieci minuti.",
+      "prompt": "Noi siamo nello stesso ____?",
       "options": [
-        "ci vogliono",
-        "ci vuole",
-        "si voglio"
+        "favore",
+        "albergo",
+        "soldi"
       ],
-      "answer": "ci vogliono"
+      "answer": "albergo",
+      "sourceId": "tat-5067303"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi siamo nello stesso ____?",
+      "options": [
+        "albergo",
+        "hotel",
+        "trovato"
+      ],
+      "answer": "hotel",
+      "sourceId": "tat-5067305"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ho una foto di un ____.",
+      "options": [
+        "successo",
+        "aeroporto",
+        "camera"
+      ],
+      "answer": "aeroporto",
+      "sourceId": "tat-374246"
+    },
+    {
+      "type": "gap",
+      "prompt": "La porta è chiusa a ____.",
+      "options": [
+        "albergo",
+        "chiave",
+        "sulla"
+      ],
+      "answer": "chiave",
+      "sourceId": "tat-2582631"
+    },
+    {
+      "type": "gap",
+      "prompt": "Vorrei rimanere per una ____.",
+      "options": [
+        "albergo",
+        "notte",
+        "soldi"
+      ],
+      "answer": "notte",
+      "sourceId": "tat-4431"
     },
     {
       "type": "choice",
-      "prompt": "'Il piano' in a hotel is...",
+      "prompt": "Qual è la chiave per il successo?",
       "options": [
-        "the floor",
-        "the plan",
-        "the key"
+        "How are you? Did you have a good trip?",
+        "Where did you sleep last night?",
+        "What's the key to success?"
       ],
-      "answer": "the floor"
+      "answer": "What's the key to success?",
+      "sourceId": "tat-13172820"
     },
     {
       "type": "choice",
-      "prompt": "Ask whether there are rooms:",
+      "prompt": "Noi siamo nello stesso albergo?",
       "options": [
-        "Ci sono camere libere?",
-        "Sono camere libere?",
-        "Ho camere libere?"
+        "There is a key on the desk.",
+        "Are we in the same hotel?",
+        "What's the key to success?"
       ],
-      "answer": "Ci sono camere libere?"
+      "answer": "Are we in the same hotel?",
+      "sourceId": "tat-5067303"
+    },
+    {
+      "type": "choice",
+      "prompt": "Avete abbastanza soldi per il viaggio?",
+      "options": [
+        "Do you have enough money for the trip?",
+        "Where did you sleep last night?",
+        "The door is locked."
+      ],
+      "answer": "Do you have enough money for the trip?",
+      "sourceId": "tat-3038999"
+    },
+    {
+      "type": "choice",
+      "prompt": "Preferisco un albergo vicino all'aeroporto.",
+      "options": [
+        "I worked all night.",
+        "I have a picture of an airport.",
+        "I prefer a hotel by the airport."
+      ],
+      "answer": "I prefer a hotel by the airport.",
+      "sourceId": "tat-1996725"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

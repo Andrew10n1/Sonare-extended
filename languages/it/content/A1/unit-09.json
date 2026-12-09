@@ -2,177 +2,426 @@
   "id": "it-a1-u09",
   "language": "it",
   "level": "A1",
-  "title": "La mia casa",
+  "title": "Home",
   "canDo": "Describe your home",
   "vocab": [
     {
-      "it": "la casa",
-      "en": "house, home"
+      "it": "casa",
+      "en": "house; home",
+      "example": "La cucina di questa casa è molto grande.",
+      "exampleEn": "The kitchen of this house is very large.",
+      "exampleSourceId": "tat-5452325",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'appartamento",
-      "en": "flat"
+      "it": "letto",
+      "en": "bed; riverbed",
+      "example": "Ho letto il tuo libro. È molto interessante.",
+      "exampleEn": "I have read your book. It's very interesting.",
+      "exampleSourceId": "tat-2041952",
+      "source": "https://en.wiktionary.org/wiki/letto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la cucina",
-      "en": "kitchen"
+      "it": "stanza",
+      "en": "room; stanza",
+      "example": "È stato visto entrare nella stanza.",
+      "exampleEn": "He was seen to enter the room.",
+      "exampleSourceId": "tat-1113651",
+      "source": "https://en.wiktionary.org/wiki/stanza#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il bagno",
-      "en": "bathroom"
+      "it": "portare",
+      "en": "to bring, fetch, take, carry; to transmit; to relay",
+      "example": "La posso portare a casa.",
+      "exampleEn": "I can take her home.",
+      "exampleSourceId": "tat-5949533",
+      "source": "https://en.wiktionary.org/wiki/portare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la camera da letto",
-      "en": "bedroom"
+      "it": "bagno",
+      "en": "bath; swim, bathe",
+      "example": "Dov'è il bagno?",
+      "exampleEn": "Where is the bathroom?",
+      "exampleSourceId": "tat-394302",
+      "source": "https://en.wiktionary.org/wiki/bagno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il soggiorno",
-      "en": "living room"
+      "it": "camera",
+      "en": "room; chamber; bedroom",
+      "example": "Questa è la vostra camera da letto.",
+      "exampleEn": "This is your bedroom.",
+      "exampleSourceId": "tat-3544256",
+      "source": "https://en.wiktionary.org/wiki/camera#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il balcone",
-      "en": "balcony"
+      "it": "appartamento",
+      "en": "apartment, flat",
+      "example": "Avete già trovato un appartamento?",
+      "exampleEn": "Have you found an apartment yet?",
+      "exampleSourceId": "tat-8161851",
+      "source": "https://en.wiktionary.org/wiki/appartamento#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il tavolo",
-      "en": "table"
+      "it": "cucina",
+      "en": "kitchen; cooking, cookery, cuisine, food",
+      "example": "La cucina di questa casa è molto grande.",
+      "exampleEn": "The kitchen of this house is very large.",
+      "exampleSourceId": "tat-5452325",
+      "source": "https://en.wiktionary.org/wiki/cucina#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la sedia",
-      "en": "chair"
-    },
-    {
-      "it": "il letto",
-      "en": "bed"
-    },
-    {
-      "it": "il divano",
-      "en": "sofa"
-    },
-    {
-      "it": "l'armadio",
-      "en": "wardrobe"
-    },
-    {
-      "it": "sul tavolo",
-      "en": "on the table"
-    },
-    {
-      "it": "sotto",
-      "en": "under"
-    },
-    {
-      "it": "dentro",
-      "en": "inside"
-    },
-    {
-      "it": "fuori",
-      "en": "outside"
+      "it": "visto",
+      "en": "visa",
+      "example": "È stato visto entrare nella stanza.",
+      "exampleEn": "He was seen to enter the room.",
+      "exampleSourceId": "tat-1113651",
+      "source": "https://en.wiktionary.org/wiki/visto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "grande",
-      "en": "big"
+      "en": "really; great!",
+      "example": "La cucina di questa casa è molto grande.",
+      "exampleEn": "The kitchen of this house is very large.",
+      "exampleSourceId": "tat-5452325",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "piccolo",
-      "en": "small"
+      "it": "trovato",
+      "en": "discovery; invention",
+      "example": "Avete già trovato un appartamento?",
+      "exampleEn": "Have you found an apartment yet?",
+      "exampleSourceId": "tat-8161851",
+      "source": "https://en.wiktionary.org/wiki/trovato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ci sono",
-      "en": "there are"
+      "it": "faccia",
+      "en": "face; countenance, expression, face",
+      "example": "Faccia come se fosse a casa sua.",
+      "exampleEn": "Make yourself at home.",
+      "exampleSourceId": "tat-4611",
+      "source": "https://en.wiktionary.org/wiki/faccia#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "al primo piano",
-      "en": "on the first floor"
+      "it": "entrare",
+      "en": "to enter, to go in; to fit, to be contained",
+      "example": "È stato visto entrare nella stanza.",
+      "exampleEn": "He was seen to enter the room.",
+      "exampleSourceId": "tat-1113651",
+      "source": "https://en.wiktionary.org/wiki/entrare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "libro",
+      "en": "book; phloem; foliage",
+      "example": "Ho letto il tuo libro. È molto interessante.",
+      "exampleEn": "I have read your book. It's very interesting.",
+      "exampleSourceId": "tat-2041952",
+      "source": "https://en.wiktionary.org/wiki/libro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "interessante",
+      "en": "interesting",
+      "example": "Ho letto il tuo libro. È molto interessante.",
+      "exampleEn": "I have read your book. It's very interesting.",
+      "exampleSourceId": "tat-2041952",
+      "source": "https://en.wiktionary.org/wiki/interessante#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "La mia casa",
-    "text": "Abito in un appartamento al primo piano. L'appartamento è piccolo ma molto luminoso. Ci sono tre stanze: la camera da letto, il soggiorno e la cucina. C'è anche un bagno e un balcone. Nel soggiorno ci sono un divano e un tavolo. Sul tavolo c'è una pianta verde. La cucina è piccola, ma mi piace molto. Nella camera da letto c'è un letto grande e un armadio. Amo la mia casa.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Home",
+    "text": "La cucina di questa casa è molto grande.\nDov'è il bagno?\nHo letto il tuo libro. È molto interessante.\nLa posso portare a casa.\nQuesta è la vostra camera da letto.\nÈ stato visto entrare nella stanza.\nAvete già trovato un appartamento?\nFaccia come se fosse a casa sua.\nScusate, dov'è il bagno degli uomini?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "C'è + singular, ci sono + plural. Place words: sul tavolo, nella camera, sotto il letto.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Ci sono tre stanze.' Quante stanze ci sono?",
-        "options": [
-          "tre",
-          "due"
-        ],
-        "answer": "tre"
-      },
-      {
-        "prompt": "Il testo dice: 'L'appartamento è piccolo.' L'appartamento è...",
-        "options": [
-          "piccolo",
-          "grande"
-        ],
-        "answer": "piccolo"
-      }
-    ]
+  "translations": {
+    "tat-5452325": "The kitchen of this house is very large.",
+    "tat-394302": "Where is the bathroom?",
+    "tat-2041952": "I have read your book. It's very interesting.",
+    "tat-5949533": "I can take her home.",
+    "tat-3544256": "This is your bedroom.",
+    "tat-1113651": "He was seen to enter the room.",
+    "tat-8161851": "Have you found an apartment yet?",
+    "tat-4611": "Make yourself at home.",
+    "tat-3122334": "Excuse me, where's the Gents?"
   },
+  "sources": [
+    {
+      "id": "tat-5452325",
+      "type": "tatoeba",
+      "text": "La cucina di questa casa è molto grande.",
+      "translation": "The kitchen of this house is very large.",
+      "url": "https://tatoeba.org/en/sentences/show/5452325",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/60168"
+    },
+    {
+      "id": "tat-394302",
+      "type": "tatoeba",
+      "text": "Dov'è il bagno?",
+      "translation": "Where is the bathroom?",
+      "url": "https://tatoeba.org/en/sentences/show/394302",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2136"
+    },
+    {
+      "id": "tat-2041952",
+      "type": "tatoeba",
+      "text": "Ho letto il tuo libro. È molto interessante.",
+      "translation": "I have read your book. It's very interesting.",
+      "url": "https://tatoeba.org/en/sentences/show/2041952",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1745046"
+    },
+    {
+      "id": "tat-5949533",
+      "type": "tatoeba",
+      "text": "La posso portare a casa.",
+      "translation": "I can take her home.",
+      "url": "https://tatoeba.org/en/sentences/show/5949533",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3909211"
+    },
+    {
+      "id": "tat-3544256",
+      "type": "tatoeba",
+      "text": "Questa è la vostra camera da letto.",
+      "translation": "This is your bedroom.",
+      "url": "https://tatoeba.org/en/sentences/show/3544256",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2647048"
+    },
+    {
+      "id": "tat-1113651",
+      "type": "tatoeba",
+      "text": "È stato visto entrare nella stanza.",
+      "translation": "He was seen to enter the room.",
+      "url": "https://tatoeba.org/en/sentences/show/1113651",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/284158"
+    },
+    {
+      "id": "tat-8161851",
+      "type": "tatoeba",
+      "text": "Avete già trovato un appartamento?",
+      "translation": "Have you found an apartment yet?",
+      "url": "https://tatoeba.org/en/sentences/show/8161851",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6889375"
+    },
+    {
+      "id": "tat-4611",
+      "type": "tatoeba",
+      "text": "Faccia come se fosse a casa sua.",
+      "translation": "Make yourself at home.",
+      "url": "https://tatoeba.org/en/sentences/show/4611",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2378"
+    },
+    {
+      "id": "tat-3122334",
+      "type": "tatoeba",
+      "text": "Scusate, dov'è il bagno degli uomini?",
+      "translation": "Excuse me, where's the Gents?",
+      "url": "https://tatoeba.org/en/sentences/show/3122334",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3122301"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'Il soggiorno' is...",
+      "type": "gap",
+      "prompt": "La cucina di questa ____ è molto grande.",
       "options": [
-        "the living room",
-        "the bathroom",
-        "the balcony"
+        "bagno",
+        "casa",
+        "entrare"
       ],
-      "answer": "the living room"
-    },
-    {
-      "type": "choice",
-      "prompt": "'Sotto' means...",
-      "options": [
-        "under",
-        "inside",
-        "outside"
-      ],
-      "answer": "under"
+      "answer": "casa",
+      "sourceId": "tat-5452325"
     },
     {
       "type": "gap",
-      "prompt": "Nella cucina ____ un tavolo.",
+      "prompt": "Dov'è il ____?",
       "options": [
-        "c'è",
-        "ci sono",
-        "sono"
+        "bagno",
+        "visto",
+        "libro"
       ],
-      "answer": "c'è"
+      "answer": "bagno",
+      "sourceId": "tat-394302"
     },
     {
       "type": "gap",
-      "prompt": "Nel soggiorno ____ due sedie.",
+      "prompt": "Ho ____ il tuo libro. È molto interessante.",
       "options": [
-        "ci sono",
-        "c'è",
-        "è"
+        "grande",
+        "letto",
+        "cucina"
       ],
-      "answer": "ci sono"
+      "answer": "letto",
+      "sourceId": "tat-2041952"
     },
     {
       "type": "gap",
-      "prompt": "Il libro è ____ tavolo.",
+      "prompt": "La posso portare a ____.",
       "options": [
-        "sul",
-        "sotto il letto",
-        "in"
+        "libro",
+        "casa",
+        "entrare"
       ],
-      "answer": "sul"
+      "answer": "casa",
+      "sourceId": "tat-5949533"
+    },
+    {
+      "type": "gap",
+      "prompt": "Questa è la vostra camera da ____.",
+      "options": [
+        "letto",
+        "casa",
+        "portare"
+      ],
+      "answer": "letto",
+      "sourceId": "tat-3544256"
+    },
+    {
+      "type": "gap",
+      "prompt": "È stato visto entrare nella ____.",
+      "options": [
+        "bagno",
+        "camera",
+        "stanza"
+      ],
+      "answer": "stanza",
+      "sourceId": "tat-1113651"
+    },
+    {
+      "type": "gap",
+      "prompt": "Faccia come se fosse a ____ sua.",
+      "options": [
+        "entrare",
+        "casa",
+        "camera"
+      ],
+      "answer": "casa",
+      "sourceId": "tat-4611"
+    },
+    {
+      "type": "gap",
+      "prompt": "Scusate, dov'è il ____ degli uomini?",
+      "options": [
+        "bagno",
+        "entrare",
+        "stanza"
+      ],
+      "answer": "bagno",
+      "sourceId": "tat-3122334"
     },
     {
       "type": "choice",
-      "prompt": "Say: I live on the first floor.",
+      "prompt": "Dov'è il bagno?",
       "options": [
-        "Abito al primo piano.",
-        "Ho il primo piano.",
-        "Sono primo piano."
+        "The kitchen of this house is very large.",
+        "I have read your book. It's very interesting.",
+        "Where is the bathroom?"
       ],
-      "answer": "Abito al primo piano."
+      "answer": "Where is the bathroom?",
+      "sourceId": "tat-394302"
+    },
+    {
+      "type": "choice",
+      "prompt": "Scusate, dov'è il bagno degli uomini?",
+      "options": [
+        "This is your bedroom.",
+        "He was seen to enter the room.",
+        "Excuse me, where's the Gents?"
+      ],
+      "answer": "Excuse me, where's the Gents?",
+      "sourceId": "tat-3122334"
+    },
+    {
+      "type": "choice",
+      "prompt": "Questa è la vostra camera da letto.",
+      "options": [
+        "Where is the bathroom?",
+        "This is your bedroom.",
+        "The kitchen of this house is very large."
+      ],
+      "answer": "This is your bedroom.",
+      "sourceId": "tat-3544256"
+    },
+    {
+      "type": "choice",
+      "prompt": "È stato visto entrare nella stanza.",
+      "options": [
+        "This is your bedroom.",
+        "I can take her home.",
+        "He was seen to enter the room."
+      ],
+      "answer": "He was seen to enter the room.",
+      "sourceId": "tat-1113651"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

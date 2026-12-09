@@ -1,7 +1,7 @@
 {
   "language": "it",
   "level": "A1",
-  "basis": "CEFR A1 can-do (Council of Europe 2020). Unit order and content are a first draft; vocabulary target 0-1500 lemmas overall, A1 core about 600-800 (design, see docs/research/LEVEL-NEEDS.md).",
+  "basis": "CEFR A1 can-do (Council of Europe 2020). Unit order and content are a first draft; vocabulary target 0-1500 lemmas overall, A1 core about 600-800 (design, see docs/research/LEVEL-NEEDS.md). Content is assembled from human-authored sources only (docs/research/CONTENT-SOURCES.md); no AI-written Italian.",
   "units": [
     {
       "id": "it-a1-u01",
@@ -9,7 +9,7 @@
       "canDo": "Greet, introduce yourself, spell your name",
       "vocabThemes": "ciao, buongiorno, mi chiamo, sono, di dove sei",
       "grammarFocus": "essere (io/tu/lui), pronomi soggetto, alfabeto",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u02",
@@ -17,7 +17,7 @@
       "canDo": "Say where you are from and what you speak",
       "vocabThemes": "paesi, nazionalita, lingue",
       "grammarFocus": "essere + nazionalita, accordo maschile/femminile",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u03",
@@ -25,7 +25,7 @@
       "canDo": "Numbers 0-100, age, phone numbers",
       "vocabThemes": "numeri, eta, telefono",
       "grammarFocus": "avere, c'e/ci sono",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u04",
@@ -33,7 +33,7 @@
       "canDo": "Talk about your family",
       "vocabThemes": "famiglia, aggettivi possessivi base",
       "grammarFocus": "possessivi con famiglia, avere, articoli un/una/il/la",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u05",
@@ -41,7 +41,7 @@
       "canDo": "Order in a cafe and bar",
       "vocabThemes": "caffe, cornetto, prezzi",
       "grammarFocus": "vorrei, articoli determinativi, plurali regolari",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u06",
@@ -49,7 +49,7 @@
       "canDo": "Describe your day, tell the time",
       "vocabThemes": "ore, giorni, verbi quotidiani",
       "grammarFocus": "presente -are/-ere/-ire, verbi riflessivi base",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u07",
@@ -57,7 +57,7 @@
       "canDo": "Ask and give simple directions",
       "vocabThemes": "luoghi, direzioni",
       "grammarFocus": "preposizioni semplici, dov'e, imperativo base",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u08",
@@ -65,7 +65,7 @@
       "canDo": "Buy things, say what you like",
       "vocabThemes": "vestiti, colori, taglie",
       "grammarFocus": "questo/quello, mi piace, preposizioni articolate (intro)",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u09",
@@ -73,7 +73,7 @@
       "canDo": "Describe your home",
       "vocabThemes": "stanze, mobili",
       "grammarFocus": "c'e/ci sono, preposizioni di luogo",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u10",
@@ -81,7 +81,7 @@
       "canDo": "Say what you do for work or study",
       "vocabThemes": "professioni, orari",
       "grammarFocus": "presente irregolare: fare, andare, stare",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u11",
@@ -89,7 +89,7 @@
       "canDo": "Say what you did at the weekend",
       "vocabThemes": "weekend, hobby",
       "grammarFocus": "passato prossimo con avere (intro)",
-      "status": "written"
+      "status": "sourced-sentences"
     },
     {
       "id": "it-a1-u12",
@@ -97,7 +97,7 @@
       "canDo": "Buy a ticket and travel",
       "vocabThemes": "stazione, biglietto, orari",
       "grammarFocus": "volere/potere/dovere, numeri e orari",
-      "status": "written"
+      "status": "sourced-sentences"
     }
   ]
 }

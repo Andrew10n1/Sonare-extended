@@ -2,183 +2,449 @@
   "id": "it-a1-u04",
   "language": "it",
   "level": "A1",
-  "title": "La mia famiglia",
+  "title": "Family and people",
   "canDo": "Talk about your family",
   "vocab": [
     {
-      "it": "la famiglia",
-      "en": "the family"
+      "it": "padre",
+      "en": "father; God; also, the first person of the Holy Trinity",
+      "example": "Suo padre è un medico?",
+      "exampleEn": "Is his father a doctor?",
+      "exampleSourceId": "tat-608992",
+      "source": "https://en.wiktionary.org/wiki/padre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la madre / la mamma",
-      "en": "mother / mum"
+      "it": "amico",
+      "en": "friend, companion, partner; boyfriend",
+      "example": "È il mio migliore amico.",
+      "exampleEn": "He is my best friend.",
+      "exampleSourceId": "tat-1149144",
+      "source": "https://en.wiktionary.org/wiki/amico#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il padre / il papà",
-      "en": "father / dad"
+      "it": "madre",
+      "en": "mother",
+      "example": "Sono la madre di un figlio di puttana.",
+      "exampleEn": "I'm the mother of a son of a bitch.",
+      "exampleSourceId": "tat-1664116",
+      "source": "https://en.wiktionary.org/wiki/madre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il fratello",
-      "en": "brother"
+      "it": "figlio",
+      "en": "son; child",
+      "example": "Sono la madre di un figlio di puttana.",
+      "exampleEn": "I'm the mother of a son of a bitch.",
+      "exampleSourceId": "tat-1664116",
+      "source": "https://en.wiktionary.org/wiki/figlio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la sorella",
-      "en": "sister"
+      "it": "famiglia",
+      "en": "family; household",
+      "example": "Mio fratello ha una piccola famiglia.",
+      "exampleEn": "My brother has a small family.",
+      "exampleSourceId": "tat-7554295",
+      "source": "https://en.wiktionary.org/wiki/famiglia#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il figlio",
-      "en": "son"
+      "it": "moglie",
+      "en": "wife",
+      "example": "Noi siamo marito e moglie.",
+      "exampleEn": "We are husband and wife.",
+      "exampleSourceId": "tat-2983601",
+      "source": "https://en.wiktionary.org/wiki/moglie#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la figlia",
-      "en": "daughter"
+      "it": "fratello",
+      "en": "brother, sibling; brother",
+      "example": "Siamo fratello e sorella.",
+      "exampleEn": "We are brother and sister.",
+      "exampleSourceId": "tat-384854",
+      "source": "https://en.wiktionary.org/wiki/fratello#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il nonno",
-      "en": "grandfather"
+      "it": "marito",
+      "en": "husband",
+      "example": "Noi siamo marito e moglie.",
+      "exampleEn": "We are husband and wife.",
+      "exampleSourceId": "tat-2983601",
+      "source": "https://en.wiktionary.org/wiki/marito#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la nonna",
-      "en": "grandmother"
+      "it": "sorella",
+      "en": "sister",
+      "example": "Siamo fratello e sorella.",
+      "exampleEn": "We are brother and sister.",
+      "exampleSourceId": "tat-384854",
+      "source": "https://en.wiktionary.org/wiki/sorella#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mio / mia",
-      "en": "my (m/f)"
+      "it": "nonno",
+      "en": "grandfather; grandparents",
+      "example": "Quanti anni ha tuo nonno?",
+      "exampleEn": "How old is your grandfather?",
+      "exampleSourceId": "tat-1147137",
+      "source": "https://en.wiktionary.org/wiki/nonno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "tuo / tua",
-      "en": "your (m/f)"
+      "it": "tuoi",
+      "en": "\"your parents\"",
+      "example": "Come stanno i tuoi genitori?",
+      "exampleEn": "How are your parents?",
+      "exampleSourceId": "tat-3049908",
+      "source": "https://en.wiktionary.org/wiki/tuoi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho un fratello",
-      "en": "I have a brother"
+      "it": "migliore",
+      "en": "better; the best",
+      "example": "È il mio migliore amico.",
+      "exampleEn": "He is my best friend.",
+      "exampleSourceId": "tat-1149144",
+      "source": "https://en.wiktionary.org/wiki/migliore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "non ho",
-      "en": "I do not have"
+      "it": "piccola",
+      "en": "a small glass of beer",
+      "example": "Mio fratello ha una piccola famiglia.",
+      "exampleEn": "My brother has a small family.",
+      "exampleSourceId": "tat-7554295",
+      "source": "https://en.wiktionary.org/wiki/piccola#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "si chiama",
-      "en": "he/she is called"
+      "it": "quanti",
+      "en": "synonym of chi sg: those who",
+      "example": "Quanti anni ha tuo nonno?",
+      "exampleEn": "How old is your grandfather?",
+      "exampleSourceId": "tat-1147137",
+      "source": "https://en.wiktionary.org/wiki/quanti#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "anni",
-      "en": "years"
+      "it": "puttana",
+      "en": "whore, slut, hooker, harlot, tart; bitch",
+      "example": "Sono la madre di un figlio di puttana.",
+      "exampleEn": "I'm the mother of a son of a bitch.",
+      "exampleSourceId": "tat-1664116",
+      "source": "https://en.wiktionary.org/wiki/puttana#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "grande",
-      "en": "big, old"
-    },
-    {
-      "it": "piccolo / piccola",
-      "en": "small, young"
-    },
-    {
-      "it": "vive a...",
-      "en": "lives in..."
-    },
-    {
-      "it": "un / una",
-      "en": "a (m / f)"
-    },
-    {
-      "it": "il / la",
-      "en": "the (m / f)"
+      "it": "medico",
+      "en": "medical; doctor, physician",
+      "example": "Suo padre è un medico?",
+      "exampleEn": "Is his father a doctor?",
+      "exampleSourceId": "tat-608992",
+      "source": "https://en.wiktionary.org/wiki/medico#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "La famiglia di Marco",
-    "text": "Questa è la mia famiglia. Mia madre si chiama Elena e mio padre si chiama Paolo. Ho una sorella e un fratello. Mia sorella si chiama Giulia e ha venti anni. Mio fratello è piccolo, si chiama Tommaso e ha dieci anni. Mia nonna vive a Roma. Non ho figli, ma ho una famiglia grande!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Family and people",
+    "text": "Suo padre è un medico?\nSono la madre di un figlio di puttana.\nSiamo fratello e sorella.\nNoi siamo marito e moglie.\nIl fratello di mia madre è mio zio.\nCome stanno i tuoi genitori?\nMio fratello ha una piccola famiglia.\nQuanti anni ha tuo nonno?\nÈ il mio migliore amico.\nSarà un buon marito per lei.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "mio padre, mia madre: the possessive matches the noun (m/f); un fratello, una sorella",
-    "structuredInput": [
-      {
-        "prompt": "'Mia sorella ha venti anni.' Chi ha venti anni?",
-        "options": [
-          "la sorella",
-          "il fratello"
-        ],
-        "answer": "la sorella"
-      },
-      {
-        "prompt": "'Mio fratello è piccolo.' Il fratello è...",
-        "options": [
-          "giovane",
-          "vecchio"
-        ],
-        "answer": "giovane"
-      }
-    ]
+  "translations": {
+    "tat-608992": "Is his father a doctor?",
+    "tat-1664116": "I'm the mother of a son of a bitch.",
+    "tat-384854": "We are brother and sister.",
+    "tat-2983601": "We are husband and wife.",
+    "tat-2437717": "The brother of my mother is my uncle.",
+    "tat-3049908": "How are your parents?",
+    "tat-7554295": "My brother has a small family.",
+    "tat-1147137": "How old is your grandfather?",
+    "tat-1149144": "He is my best friend.",
+    "tat-4904561": "He will make her a good husband."
   },
-  "exercises": [
+  "sources": [
     {
-      "type": "choice",
-      "prompt": "Which is correct?",
-      "options": [
-        "mia madre",
-        "mio madre",
-        "mia padre"
-      ],
-      "answer": "mia madre"
+      "id": "tat-608992",
+      "type": "tatoeba",
+      "text": "Suo padre è un medico?",
+      "translation": "Is his father a doctor?",
+      "url": "https://tatoeba.org/en/sentences/show/608992",
+      "author": "rado",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/287430"
     },
     {
-      "type": "choice",
-      "prompt": "'La nonna' is...",
-      "options": [
-        "grandmother",
-        "sister",
-        "daughter"
-      ],
-      "answer": "grandmother"
+      "id": "tat-1664116",
+      "type": "tatoeba",
+      "text": "Sono la madre di un figlio di puttana.",
+      "translation": "I'm the mother of a son of a bitch.",
+      "url": "https://tatoeba.org/en/sentences/show/1664116",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/937044"
     },
     {
-      "type": "gap",
-      "prompt": "Ho ____ fratello.",
-      "options": [
-        "un",
-        "una",
-        "il"
-      ],
-      "answer": "un"
+      "id": "tat-384854",
+      "type": "tatoeba",
+      "text": "Siamo fratello e sorella.",
+      "translation": "We are brother and sister.",
+      "url": "https://tatoeba.org/en/sentences/show/384854",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/248611"
     },
     {
-      "type": "gap",
-      "prompt": "Ho ____ sorella.",
-      "options": [
-        "una",
-        "un",
-        "mio"
-      ],
-      "answer": "una"
+      "id": "tat-2983601",
+      "type": "tatoeba",
+      "text": "Noi siamo marito e moglie.",
+      "translation": "We are husband and wife.",
+      "url": "https://tatoeba.org/en/sentences/show/2983601",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/263263"
     },
     {
-      "type": "gap",
-      "prompt": "Mio padre ____ Paolo.",
-      "options": [
-        "si chiama",
-        "mi chiamo",
-        "ti chiami"
-      ],
-      "answer": "si chiama"
+      "id": "tat-2437717",
+      "type": "tatoeba",
+      "text": "Il fratello di mia madre è mio zio.",
+      "translation": "The brother of my mother is my uncle.",
+      "url": "https://tatoeba.org/en/sentences/show/2437717",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1809400"
     },
     {
-      "type": "choice",
-      "prompt": "'Non ho figli' means...",
-      "options": [
-        "I have no children",
-        "I have a daughter",
-        "I am a son"
-      ],
-      "answer": "I have no children"
+      "id": "tat-3049908",
+      "type": "tatoeba",
+      "text": "Come stanno i tuoi genitori?",
+      "translation": "How are your parents?",
+      "url": "https://tatoeba.org/en/sentences/show/3049908",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/984500"
     },
     {
-      "type": "order",
-      "prompt": "Put in order: sorella / ho / Una",
-      "answer": "Ho una sorella"
+      "id": "tat-7554295",
+      "type": "tatoeba",
+      "text": "Mio fratello ha una piccola famiglia.",
+      "translation": "My brother has a small family.",
+      "url": "https://tatoeba.org/en/sentences/show/7554295",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/13425477"
+    },
+    {
+      "id": "tat-1147137",
+      "type": "tatoeba",
+      "text": "Quanti anni ha tuo nonno?",
+      "translation": "How old is your grandfather?",
+      "url": "https://tatoeba.org/en/sentences/show/1147137",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/71000"
+    },
+    {
+      "id": "tat-1149144",
+      "type": "tatoeba",
+      "text": "È il mio migliore amico.",
+      "translation": "He is my best friend.",
+      "url": "https://tatoeba.org/en/sentences/show/1149144",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/297783"
+    },
+    {
+      "id": "tat-4904561",
+      "type": "tatoeba",
+      "text": "Sarà un buon marito per lei.",
+      "translation": "He will make her a good husband.",
+      "url": "https://tatoeba.org/en/sentences/show/4904561",
+      "author": "Mauro86web",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/302664"
     }
   ],
-  "assets": []
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "Suo ____ è un medico?",
+      "options": [
+        "padre",
+        "figlio",
+        "amico"
+      ],
+      "answer": "padre",
+      "sourceId": "tat-608992"
+    },
+    {
+      "type": "gap",
+      "prompt": "Sono la ____ di un figlio di puttana.",
+      "options": [
+        "madre",
+        "famiglia",
+        "puttana"
+      ],
+      "answer": "madre",
+      "sourceId": "tat-1664116"
+    },
+    {
+      "type": "gap",
+      "prompt": "Siamo ____ e sorella.",
+      "options": [
+        "fratello",
+        "sorella",
+        "migliore"
+      ],
+      "answer": "fratello",
+      "sourceId": "tat-384854"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi siamo marito e ____.",
+      "options": [
+        "nonno",
+        "moglie",
+        "madre"
+      ],
+      "answer": "moglie",
+      "sourceId": "tat-2983601"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il fratello di mia ____ è mio zio.",
+      "options": [
+        "marito",
+        "madre",
+        "medico"
+      ],
+      "answer": "madre",
+      "sourceId": "tat-2437717"
+    },
+    {
+      "type": "gap",
+      "prompt": "Come stanno i ____ genitori?",
+      "options": [
+        "moglie",
+        "tuoi",
+        "piccola"
+      ],
+      "answer": "tuoi",
+      "sourceId": "tat-3049908"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mio fratello ha una piccola ____.",
+      "options": [
+        "medico",
+        "fratello",
+        "famiglia"
+      ],
+      "answer": "famiglia",
+      "sourceId": "tat-7554295"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quanti anni ha tuo ____?",
+      "options": [
+        "figlio",
+        "nonno",
+        "sorella"
+      ],
+      "answer": "nonno",
+      "sourceId": "tat-1147137"
+    },
+    {
+      "type": "choice",
+      "prompt": "Sarà un buon marito per lei.",
+      "options": [
+        "He will make her a good husband.",
+        "How old is your grandfather?",
+        "The brother of my mother is my uncle."
+      ],
+      "answer": "He will make her a good husband.",
+      "sourceId": "tat-4904561"
+    },
+    {
+      "type": "choice",
+      "prompt": "Quanti anni ha tuo nonno?",
+      "options": [
+        "How are your parents?",
+        "He will make her a good husband.",
+        "How old is your grandfather?"
+      ],
+      "answer": "How old is your grandfather?",
+      "sourceId": "tat-1147137"
+    },
+    {
+      "type": "choice",
+      "prompt": "Il fratello di mia madre è mio zio.",
+      "options": [
+        "I'm the mother of a son of a bitch.",
+        "He will make her a good husband.",
+        "The brother of my mother is my uncle."
+      ],
+      "answer": "The brother of my mother is my uncle.",
+      "sourceId": "tat-2437717"
+    },
+    {
+      "type": "choice",
+      "prompt": "Suo padre è un medico?",
+      "options": [
+        "My brother has a small family.",
+        "He will make her a good husband.",
+        "Is his father a doctor?"
+      ],
+      "answer": "Is his father a doctor?",
+      "sourceId": "tat-608992"
+    }
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

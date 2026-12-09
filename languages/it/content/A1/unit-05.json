@@ -2,173 +2,456 @@
   "id": "it-a1-u05",
   "language": "it",
   "level": "A1",
-  "title": "Al bar",
-  "canDo": "Order in a cafe and bar",
+  "title": "Food and drink",
+  "canDo": "Order and talk about food and drink",
   "vocab": [
     {
-      "it": "il caffè",
-      "en": "coffee (espresso)"
+      "it": "acqua",
+      "en": "water; stretch or expanse of water; body of water",
+      "example": "Penso che abbiamo bisogno di più acqua.",
+      "exampleEn": "I think we need more water.",
+      "exampleSourceId": "tat-2412195",
+      "source": "https://en.wiktionary.org/wiki/acqua#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il cappuccino",
-      "en": "cappuccino"
+      "it": "conto",
+      "en": "calculation; account",
+      "example": "Le porto subito il conto.",
+      "exampleEn": "I'll bring you the bill immediately.",
+      "exampleSourceId": "tat-4642",
+      "source": "https://en.wiktionary.org/wiki/conto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il tè",
-      "en": "tea"
+      "it": "mangiare",
+      "en": "to eat; to tuck in, to start to eat",
+      "example": "La cena è pronta da mangiare.",
+      "exampleEn": "Dinner is ready to eat.",
+      "exampleSourceId": "tat-3116180",
+      "source": "https://en.wiktionary.org/wiki/mangiare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'acqua",
-      "en": "water"
+      "it": "cena",
+      "en": "dinner",
+      "example": "La cena è pronta da mangiare.",
+      "exampleEn": "Dinner is ready to eat.",
+      "exampleSourceId": "tat-3116180",
+      "source": "https://en.wiktionary.org/wiki/cena#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il cornetto",
-      "en": "croissant"
+      "it": "bere",
+      "en": "to drink",
+      "example": "Sono andato bere una birra con degli amici.",
+      "exampleEn": "I went to drink a beer with friends.",
+      "exampleSourceId": "tat-4631",
+      "source": "https://en.wiktionary.org/wiki/bere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il panino",
-      "en": "sandwich"
+      "it": "pranzo",
+      "en": "lunch or dinner",
+      "example": "La casa ha una sala da pranzo?",
+      "exampleEn": "Has the house got a dining room?",
+      "exampleSourceId": "tat-726378",
+      "source": "https://en.wiktionary.org/wiki/pranzo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il conto",
-      "en": "the bill"
+      "it": "qualcosa",
+      "en": "something; anything",
+      "example": "Hai qualcosa di più forte da bere?",
+      "exampleEn": "Do you have something stronger to drink?",
+      "exampleSourceId": "tat-3509322",
+      "source": "https://en.wiktionary.org/wiki/qualcosa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "vorrei",
-      "en": "I would like"
+      "it": "casa",
+      "en": "house; home",
+      "example": "La casa ha una sala da pranzo?",
+      "exampleEn": "Has the house got a dining room?",
+      "exampleSourceId": "tat-726378",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "un caffè, per favore",
-      "en": "a coffee, please"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Dove possiamo mangiare?",
+      "exampleEn": "Where can we eat?",
+      "exampleSourceId": "tat-7016965",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "che cosa prende?",
-      "en": "what will you have? (formal)"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Penso che abbiamo bisogno di più acqua.",
+      "exampleEn": "I think we need more water.",
+      "exampleSourceId": "tat-2412195",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ecco",
-      "en": "here you are"
+      "it": "subito",
+      "en": "at once, immediately, as soon as possible, shortly",
+      "example": "Le porto subito il conto.",
+      "exampleEn": "I'll bring you the bill immediately.",
+      "exampleSourceId": "tat-4642",
+      "source": "https://en.wiktionary.org/wiki/subito#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "quanto costa?",
-      "en": "how much is it?"
+      "it": "dato",
+      "en": "datum; given value",
+      "example": "Ho dato da mangiare al cane.",
+      "exampleEn": "I fed the dog.",
+      "exampleSourceId": "tat-374212",
+      "source": "https://en.wiktionary.org/wiki/dato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "costa",
-      "en": "it costs"
+      "it": "presto",
+      "en": "ready; fast; quick; nimble",
+      "example": "La cena sarà pronta presto.",
+      "exampleEn": "Dinner will be ready soon.",
+      "exampleSourceId": "tat-380177",
+      "source": "https://en.wiktionary.org/wiki/presto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "anche",
-      "en": "also"
+      "it": "forte",
+      "en": "fort, fortress; a strength or talent",
+      "example": "Hai qualcosa di più forte da bere?",
+      "exampleEn": "Do you have something stronger to drink?",
+      "exampleSourceId": "tat-3509322",
+      "source": "https://en.wiktionary.org/wiki/forte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "niente altro",
-      "en": "nothing else"
+      "it": "cane",
+      "en": "dog, male dog; hammer",
+      "example": "Ho dato da mangiare al cane.",
+      "exampleEn": "I fed the dog.",
+      "exampleSourceId": "tat-374212",
+      "source": "https://en.wiktionary.org/wiki/cane#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "va bene",
-      "en": "okay"
+      "it": "porto",
+      "en": "port, harbour/harbor; port",
+      "example": "Le porto subito il conto.",
+      "exampleEn": "I'll bring you the bill immediately.",
+      "exampleSourceId": "tat-4642",
+      "source": "https://en.wiktionary.org/wiki/porto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "naturale / frizzante",
-      "en": "still / sparkling"
+      "it": "sala",
+      "en": "room; hall",
+      "example": "La casa ha una sala da pranzo?",
+      "exampleEn": "Has the house got a dining room?",
+      "exampleSourceId": "tat-726378",
+      "source": "https://en.wiktionary.org/wiki/sala#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il bicchiere",
-      "en": "glass"
-    },
-    {
-      "it": "pago io",
-      "en": "I'll pay"
-    },
-    {
-      "it": "grazie mille",
-      "en": "thanks a lot"
+      "it": "birra",
+      "en": "beer; beer, glass of beer",
+      "example": "Sono andato bere una birra con degli amici.",
+      "exampleEn": "I went to drink a beer with friends.",
+      "exampleSourceId": "tat-4631",
+      "source": "https://en.wiktionary.org/wiki/birra#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Al bar",
-    "text": "Cameriere: Buongiorno! Che cosa prende?\nLucia: Buongiorno. Vorrei un cappuccino e un cornetto, per favore.\nCameriere: Ecco! Altro?\nLucia: Un bicchiere d'acqua, per favore. Naturale.\nCameriere: Va bene. Sono tre euro e cinquanta.\nLucia: Ecco a lei. Grazie mille!\nCameriere: Prego, buona giornata!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Food and drink",
+    "text": "La casa ha una sala da pranzo?\nLe porto subito il conto.\nSono andato bere una birra con degli amici.\nLa cena è pronta da mangiare.\nPenso che abbiamo bisogno di più acqua.\nDove possiamo mangiare?\nHo dato da mangiare al cane.\nHai qualcosa di più forte da bere?\nLa cena sarà pronta presto.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Vorrei + noun is the polite way to ask: Vorrei un caffè.",
-    "structuredInput": [
-      {
-        "prompt": "Lucia dice: 'Vorrei un cappuccino.' Lucia...",
-        "options": [
-          "ordina",
-          "paga"
-        ],
-        "answer": "ordina"
-      },
-      {
-        "prompt": "Il cameriere dice: 'Sono tre euro e cinquanta.' Il cameriere dice...",
-        "options": [
-          "il prezzo",
-          "l'età"
-        ],
-        "answer": "il prezzo"
-      }
-    ]
+  "translations": {
+    "tat-726378": "Has the house got a dining room?",
+    "tat-4642": "I'll bring you the bill immediately.",
+    "tat-4631": "I went to drink a beer with friends.",
+    "tat-3116180": "Dinner is ready to eat.",
+    "tat-2412195": "I think we need more water.",
+    "tat-7016965": "Where can we eat?",
+    "tat-374212": "I fed the dog.",
+    "tat-3509322": "Do you have something stronger to drink?",
+    "tat-380177": "Dinner will be ready soon."
   },
-  "exercises": [
+  "sources": [
     {
-      "type": "choice",
-      "prompt": "Politely ask for a coffee.",
-      "options": [
-        "Vorrei un caffè, per favore.",
-        "Io caffè.",
-        "Sono un caffè."
-      ],
-      "answer": "Vorrei un caffè, per favore."
+      "id": "tat-726378",
+      "type": "tatoeba",
+      "text": "La casa ha una sala da pranzo?",
+      "translation": "Has the house got a dining room?",
+      "url": "https://tatoeba.org/en/sentences/show/726378",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/726354"
     },
     {
-      "type": "choice",
-      "prompt": "'Il conto' is...",
-      "options": [
-        "the bill",
-        "the glass",
-        "the water"
-      ],
-      "answer": "the bill"
+      "id": "tat-4642",
+      "type": "tatoeba",
+      "text": "Le porto subito il conto.",
+      "translation": "I'll bring you the bill immediately.",
+      "url": "https://tatoeba.org/en/sentences/show/4642",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2420"
     },
     {
-      "type": "gap",
-      "prompt": "____ un panino, per favore.",
-      "options": [
-        "Vorrei",
-        "Sono",
-        "Hai"
-      ],
-      "answer": "Vorrei"
+      "id": "tat-4631",
+      "type": "tatoeba",
+      "text": "Sono andato bere una birra con degli amici.",
+      "translation": "I went to drink a beer with friends.",
+      "url": "https://tatoeba.org/en/sentences/show/4631",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2409"
     },
     {
-      "type": "gap",
-      "prompt": "Quanto ____ il caffè?",
-      "options": [
-        "costa",
-        "chiama",
-        "parla"
-      ],
-      "answer": "costa"
+      "id": "tat-3116180",
+      "type": "tatoeba",
+      "text": "La cena è pronta da mangiare.",
+      "translation": "Dinner is ready to eat.",
+      "url": "https://tatoeba.org/en/sentences/show/3116180",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1830632"
     },
     {
-      "type": "choice",
-      "prompt": "'Acqua frizzante' is...",
-      "options": [
-        "sparkling water",
-        "still water",
-        "tea"
-      ],
-      "answer": "sparkling water"
+      "id": "tat-2412195",
+      "type": "tatoeba",
+      "text": "Penso che abbiamo bisogno di più acqua.",
+      "translation": "I think we need more water.",
+      "url": "https://tatoeba.org/en/sentences/show/2412195",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2408441"
     },
     {
-      "type": "order",
-      "prompt": "Put in order: per favore / Vorrei / un tè",
-      "answer": "Vorrei un tè, per favore"
+      "id": "tat-7016965",
+      "type": "tatoeba",
+      "text": "Dove possiamo mangiare?",
+      "translation": "Where can we eat?",
+      "url": "https://tatoeba.org/en/sentences/show/7016965",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6358121"
+    },
+    {
+      "id": "tat-374212",
+      "type": "tatoeba",
+      "text": "Ho dato da mangiare al cane.",
+      "translation": "I fed the dog.",
+      "url": "https://tatoeba.org/en/sentences/show/374212",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1988362"
+    },
+    {
+      "id": "tat-3509322",
+      "type": "tatoeba",
+      "text": "Hai qualcosa di più forte da bere?",
+      "translation": "Do you have something stronger to drink?",
+      "url": "https://tatoeba.org/en/sentences/show/3509322",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2064597"
+    },
+    {
+      "id": "tat-380177",
+      "type": "tatoeba",
+      "text": "La cena sarà pronta presto.",
+      "translation": "Dinner will be ready soon.",
+      "url": "https://tatoeba.org/en/sentences/show/380177",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/32412"
     }
   ],
-  "assets": []
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "La casa ha una sala da ____?",
+      "options": [
+        "bere",
+        "dove",
+        "pranzo"
+      ],
+      "answer": "pranzo",
+      "sourceId": "tat-726378"
+    },
+    {
+      "type": "gap",
+      "prompt": "Le porto subito il ____.",
+      "options": [
+        "sala",
+        "conto",
+        "bisogno"
+      ],
+      "answer": "conto",
+      "sourceId": "tat-4642"
+    },
+    {
+      "type": "gap",
+      "prompt": "Sono andato ____ una birra con degli amici.",
+      "options": [
+        "bere",
+        "conto",
+        "forte"
+      ],
+      "answer": "bere",
+      "sourceId": "tat-4631"
+    },
+    {
+      "type": "gap",
+      "prompt": "La cena è pronta da ____.",
+      "options": [
+        "mangiare",
+        "forte",
+        "presto"
+      ],
+      "answer": "mangiare",
+      "sourceId": "tat-3116180"
+    },
+    {
+      "type": "gap",
+      "prompt": "Penso che abbiamo bisogno di più ____.",
+      "options": [
+        "conto",
+        "dato",
+        "acqua"
+      ],
+      "answer": "acqua",
+      "sourceId": "tat-2412195"
+    },
+    {
+      "type": "gap",
+      "prompt": "Dove possiamo ____?",
+      "options": [
+        "mangiare",
+        "pranzo",
+        "birra"
+      ],
+      "answer": "mangiare",
+      "sourceId": "tat-7016965"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ho dato da ____ al cane.",
+      "options": [
+        "mangiare",
+        "forte",
+        "conto"
+      ],
+      "answer": "mangiare",
+      "sourceId": "tat-374212"
+    },
+    {
+      "type": "gap",
+      "prompt": "Hai qualcosa di più forte da ____?",
+      "options": [
+        "bere",
+        "dove",
+        "acqua"
+      ],
+      "answer": "bere",
+      "sourceId": "tat-3509322"
+    },
+    {
+      "type": "choice",
+      "prompt": "La cena è pronta da mangiare.",
+      "options": [
+        "Has the house got a dining room?",
+        "Dinner is ready to eat.",
+        "Dinner will be ready soon."
+      ],
+      "answer": "Dinner is ready to eat.",
+      "sourceId": "tat-3116180"
+    },
+    {
+      "type": "choice",
+      "prompt": "Le porto subito il conto.",
+      "options": [
+        "I went to drink a beer with friends.",
+        "I fed the dog.",
+        "I'll bring you the bill immediately."
+      ],
+      "answer": "I'll bring you the bill immediately.",
+      "sourceId": "tat-4642"
+    },
+    {
+      "type": "choice",
+      "prompt": "Sono andato bere una birra con degli amici.",
+      "options": [
+        "Dinner will be ready soon.",
+        "I went to drink a beer with friends.",
+        "I'll bring you the bill immediately."
+      ],
+      "answer": "I went to drink a beer with friends.",
+      "sourceId": "tat-4631"
+    },
+    {
+      "type": "choice",
+      "prompt": "Dove possiamo mangiare?",
+      "options": [
+        "Where can we eat?",
+        "I think we need more water.",
+        "I fed the dog."
+      ],
+      "answer": "Where can we eat?",
+      "sourceId": "tat-7016965"
+    }
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

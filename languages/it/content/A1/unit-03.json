@@ -2,173 +2,436 @@
   "id": "it-a1-u03",
   "language": "it",
   "level": "A1",
-  "title": "I numeri e l'età",
-  "canDo": "Numbers 0-100, age, phone numbers",
+  "title": "Numbers and age",
+  "canDo": "Numbers, age, phone numbers",
   "vocab": [
     {
-      "it": "zero",
-      "en": "0"
+      "it": "numero",
+      "en": "number; numeral, figure, digit",
+      "example": "Ecco il mio numero di telefono.",
+      "exampleEn": "Here's my telephone number.",
+      "exampleSourceId": "tat-2765830",
+      "source": "https://en.wiktionary.org/wiki/numero#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "uno",
-      "en": "1"
-    },
-    {
-      "it": "due",
-      "en": "2"
-    },
-    {
-      "it": "tre",
-      "en": "3"
-    },
-    {
-      "it": "quattro",
-      "en": "4"
+      "it": "telefono",
+      "en": "telephone, phone",
+      "example": "Ecco il mio numero di telefono.",
+      "exampleEn": "Here's my telephone number.",
+      "exampleSourceId": "tat-2765830",
+      "source": "https://en.wiktionary.org/wiki/telefono#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "cinque",
-      "en": "5"
+      "en": "five; a surname",
+      "example": "Cinque più tre fa otto.",
+      "exampleEn": "Five plus three is eight.",
+      "exampleSourceId": "tat-2147623",
+      "source": "https://en.wiktionary.org/wiki/cinque#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sei",
-      "en": "6"
-    },
-    {
-      "it": "sette",
-      "en": "7"
-    },
-    {
-      "it": "otto",
-      "en": "8"
-    },
-    {
-      "it": "nove",
-      "en": "9"
+      "it": "quattro",
+      "en": "four",
+      "example": "Io ho quattro anni oggi.",
+      "exampleEn": "Today I am four years old.",
+      "exampleSourceId": "tat-1905044",
+      "source": "https://en.wiktionary.org/wiki/quattro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
       "it": "dieci",
-      "en": "10"
+      "en": "ten",
+      "example": "Io lo conosco da più di dieci anni.",
+      "exampleEn": "I have known him for more than ten years.",
+      "exampleSourceId": "tat-2459067",
+      "source": "https://en.wiktionary.org/wiki/dieci#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "venti",
-      "en": "20"
+      "it": "mille",
+      "en": "thousand, one thousand",
+      "example": "Grazie mille per il vostro regalo.",
+      "exampleEn": "Thank you very much for your present.",
+      "exampleSourceId": "tat-1664532",
+      "source": "https://en.wiktionary.org/wiki/mille#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "trenta",
-      "en": "30"
+      "it": "giorno",
+      "en": "day",
+      "example": "In un giorno ci sono ventiquattr'ore.",
+      "exampleEn": "There are twenty-four hours in a day.",
+      "exampleSourceId": "tat-653769",
+      "source": "https://en.wiktionary.org/wiki/giorno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "cento",
-      "en": "100"
+      "it": "ecco",
+      "en": "used to call someone's attention to a fact or situation; used to introduce an act of handing or gifting; here is...",
+      "example": "Ecco il mio numero di telefono.",
+      "exampleEn": "Here's my telephone number.",
+      "exampleSourceId": "tat-2765830",
+      "source": "https://en.wiktionary.org/wiki/ecco#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "quanti anni hai?",
-      "en": "how old are you? (informal)"
+      "it": "nuovo",
+      "en": "new",
+      "example": "Qual è il vostro nuovo numero di telefono?",
+      "exampleEn": "What's your new telephone number?",
+      "exampleSourceId": "tat-5529212",
+      "source": "https://en.wiktionary.org/wiki/nuovo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho ... anni",
-      "en": "I am ... years old"
+      "it": "oggi",
+      "en": "today",
+      "example": "Io ho quattro anni oggi.",
+      "exampleEn": "Today I am four years old.",
+      "exampleSourceId": "tat-1905044",
+      "source": "https://en.wiktionary.org/wiki/oggi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il numero di telefono",
-      "en": "phone number"
+      "it": "vostro",
+      "en": "your; plural and polite forms; yours",
+      "example": "Grazie mille per il vostro regalo.",
+      "exampleEn": "Thank you very much for your present.",
+      "exampleSourceId": "tat-1664532",
+      "source": "https://en.wiktionary.org/wiki/vostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "quanto costa?",
-      "en": "how much is it?"
+      "it": "quanti",
+      "en": "synonym of chi sg: those who",
+      "example": "Quanti anni ha tuo nonno?",
+      "exampleEn": "How old is your grandfather?",
+      "exampleSourceId": "tat-1147137",
+      "source": "https://en.wiktionary.org/wiki/quanti#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "euro",
-      "en": "euro"
+      "it": "usare",
+      "en": "to use; to do",
+      "example": "Posso usare il vostro telefono?",
+      "exampleEn": "May I use your phone?",
+      "exampleSourceId": "tat-1254090",
+      "source": "https://en.wiktionary.org/wiki/usare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "hai",
-      "en": "you have"
+      "it": "otto",
+      "en": "eight",
+      "example": "Cinque più tre fa otto.",
+      "exampleEn": "Five plus three is eight.",
+      "exampleSourceId": "tat-2147623",
+      "source": "https://en.wiktionary.org/wiki/otto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "regalo",
+      "en": "present, gift",
+      "example": "Grazie mille per il vostro regalo.",
+      "exampleEn": "Thank you very much for your present.",
+      "exampleSourceId": "tat-1664532",
+      "source": "https://en.wiktionary.org/wiki/regalo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "nonno",
+      "en": "grandfather; grandparents",
+      "example": "Quanti anni ha tuo nonno?",
+      "exampleEn": "How old is your grandfather?",
+      "exampleSourceId": "tat-1147137",
+      "source": "https://en.wiktionary.org/wiki/nonno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Quanti anni hai?",
-    "text": "Sara: Ciao Luca! Quanti anni hai?\nLuca: Ho venticinque anni. E tu?\nSara: Io ho trenta anni.\nLuca: Qual è il tuo numero di telefono?\nSara: È tre tre otto, uno due tre, quattro cinque sei.\nLuca: Grazie, Sara! Il caffè costa due euro.\nSara: Va bene, ciao!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Numbers and age",
+    "text": "Ecco il mio numero di telefono.\nCinque più tre fa otto.\nIo lo conosco da più di dieci anni.\nIo ho quattro anni oggi.\nGrazie mille per il vostro regalo.\nIn un giorno ci sono ventiquattr'ore.\nQual è il vostro nuovo numero di telefono?\nQuanti anni ha tuo nonno?\nPosso usare il vostro telefono?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "avere: io ho, tu hai, lui/lei ha (age uses avere, not essere)",
-    "structuredInput": [
-      {
-        "prompt": "Luca dice: 'Ho venticinque anni.' Luca ha...",
-        "options": [
-          "25 anni",
-          "52 anni"
-        ],
-        "answer": "25 anni"
-      },
-      {
-        "prompt": "Sara dice: 'Ho trenta anni.' Sara ha...",
-        "options": [
-          "30 anni",
-          "13 anni"
-        ],
-        "answer": "30 anni"
-      }
-    ]
+  "translations": {
+    "tat-2765830": "Here's my telephone number.",
+    "tat-2147623": "Five plus three is eight.",
+    "tat-2459067": "I have known him for more than ten years.",
+    "tat-1905044": "Today I am four years old.",
+    "tat-1664532": "Thank you very much for your present.",
+    "tat-653769": "There are twenty-four hours in a day.",
+    "tat-5529212": "What's your new telephone number?",
+    "tat-1147137": "How old is your grandfather?",
+    "tat-1254090": "May I use your phone?"
   },
-  "exercises": [
+  "sources": [
     {
-      "type": "choice",
-      "prompt": "How do you say 'I am 20 years old'?",
-      "options": [
-        "Ho venti anni.",
-        "Sono venti anni.",
-        "Ho venti."
-      ],
-      "answer": "Ho venti anni."
+      "id": "tat-2765830",
+      "type": "tatoeba",
+      "text": "Ecco il mio numero di telefono.",
+      "translation": "Here's my telephone number.",
+      "url": "https://tatoeba.org/en/sentences/show/2765830",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/56196"
     },
     {
-      "type": "choice",
-      "prompt": "What number is 'sette'?",
-      "options": [
-        "7",
-        "6",
-        "17"
-      ],
-      "answer": "7"
+      "id": "tat-2147623",
+      "type": "tatoeba",
+      "text": "Cinque più tre fa otto.",
+      "translation": "Five plus three is eight.",
+      "url": "https://tatoeba.org/en/sentences/show/2147623",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/867320"
     },
     {
-      "type": "gap",
-      "prompt": "Quanti anni ____ ?",
-      "options": [
-        "hai",
-        "sei",
-        "ho"
-      ],
-      "answer": "hai"
+      "id": "tat-2459067",
+      "type": "tatoeba",
+      "text": "Io lo conosco da più di dieci anni.",
+      "translation": "I have known him for more than ten years.",
+      "url": "https://tatoeba.org/en/sentences/show/2459067",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/252412"
     },
     {
-      "type": "gap",
-      "prompt": "Io ____ trenta anni.",
-      "options": [
-        "ho",
-        "sono",
-        "hai"
-      ],
-      "answer": "ho"
+      "id": "tat-1905044",
+      "type": "tatoeba",
+      "text": "Io ho quattro anni oggi.",
+      "translation": "Today I am four years old.",
+      "url": "https://tatoeba.org/en/sentences/show/1905044",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1905091"
     },
     {
-      "type": "choice",
-      "prompt": "'Quanto costa?' asks...",
-      "options": [
-        "the price",
-        "the time",
-        "the age"
-      ],
-      "answer": "the price"
+      "id": "tat-1664532",
+      "type": "tatoeba",
+      "text": "Grazie mille per il vostro regalo.",
+      "translation": "Thank you very much for your present.",
+      "url": "https://tatoeba.org/en/sentences/show/1664532",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/274354"
     },
     {
-      "type": "order",
-      "prompt": "Put in order: anni / Ho / venti",
-      "answer": "Ho venti anni"
+      "id": "tat-653769",
+      "type": "tatoeba",
+      "text": "In un giorno ci sono ventiquattr'ore.",
+      "translation": "There are twenty-four hours in a day.",
+      "url": "https://tatoeba.org/en/sentences/show/653769",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/653144"
+    },
+    {
+      "id": "tat-5529212",
+      "type": "tatoeba",
+      "text": "Qual è il vostro nuovo numero di telefono?",
+      "translation": "What's your new telephone number?",
+      "url": "https://tatoeba.org/en/sentences/show/5529212",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1426604"
+    },
+    {
+      "id": "tat-1147137",
+      "type": "tatoeba",
+      "text": "Quanti anni ha tuo nonno?",
+      "translation": "How old is your grandfather?",
+      "url": "https://tatoeba.org/en/sentences/show/1147137",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/71000"
+    },
+    {
+      "id": "tat-1254090",
+      "type": "tatoeba",
+      "text": "Posso usare il vostro telefono?",
+      "translation": "May I use your phone?",
+      "url": "https://tatoeba.org/en/sentences/show/1254090",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/16969"
     }
   ],
-  "assets": []
+  "exercises": [
+    {
+      "type": "gap",
+      "prompt": "Ecco il mio ____ di telefono.",
+      "options": [
+        "otto",
+        "nuovo",
+        "numero"
+      ],
+      "answer": "numero",
+      "sourceId": "tat-2765830"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ più tre fa otto.",
+      "options": [
+        "Cinque",
+        "Mille",
+        "Quattro"
+      ],
+      "answer": "Cinque",
+      "sourceId": "tat-2147623"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io lo conosco da più di ____ anni.",
+      "options": [
+        "dieci",
+        "regalo",
+        "quanti"
+      ],
+      "answer": "dieci",
+      "sourceId": "tat-2459067"
+    },
+    {
+      "type": "gap",
+      "prompt": "Io ho ____ anni oggi.",
+      "options": [
+        "quattro",
+        "cinque",
+        "nonno"
+      ],
+      "answer": "quattro",
+      "sourceId": "tat-1905044"
+    },
+    {
+      "type": "gap",
+      "prompt": "Grazie ____ per il vostro regalo.",
+      "options": [
+        "nuovo",
+        "mille",
+        "numero"
+      ],
+      "answer": "mille",
+      "sourceId": "tat-1664532"
+    },
+    {
+      "type": "gap",
+      "prompt": "In un ____ ci sono ventiquattr'ore.",
+      "options": [
+        "regalo",
+        "oggi",
+        "giorno"
+      ],
+      "answer": "giorno",
+      "sourceId": "tat-653769"
+    },
+    {
+      "type": "gap",
+      "prompt": "Qual è il vostro nuovo ____ di telefono?",
+      "options": [
+        "quanti",
+        "numero",
+        "oggi"
+      ],
+      "answer": "numero",
+      "sourceId": "tat-5529212"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ anni ha tuo nonno?",
+      "options": [
+        "Cinque",
+        "Regalo",
+        "Quanti"
+      ],
+      "answer": "Quanti",
+      "sourceId": "tat-1147137"
+    },
+    {
+      "type": "choice",
+      "prompt": "Qual è il vostro nuovo numero di telefono?",
+      "options": [
+        "There are twenty-four hours in a day.",
+        "How old is your grandfather?",
+        "What's your new telephone number?"
+      ],
+      "answer": "What's your new telephone number?",
+      "sourceId": "tat-5529212"
+    },
+    {
+      "type": "choice",
+      "prompt": "Cinque più tre fa otto.",
+      "options": [
+        "What's your new telephone number?",
+        "Here's my telephone number.",
+        "Five plus three is eight."
+      ],
+      "answer": "Five plus three is eight.",
+      "sourceId": "tat-2147623"
+    },
+    {
+      "type": "choice",
+      "prompt": "Quanti anni ha tuo nonno?",
+      "options": [
+        "Here's my telephone number.",
+        "How old is your grandfather?",
+        "Thank you very much for your present."
+      ],
+      "answer": "How old is your grandfather?",
+      "sourceId": "tat-1147137"
+    },
+    {
+      "type": "choice",
+      "prompt": "Posso usare il vostro telefono?",
+      "options": [
+        "May I use your phone?",
+        "How old is your grandfather?",
+        "I have known him for more than ten years."
+      ],
+      "answer": "May I use your phone?",
+      "sourceId": "tat-1254090"
+    }
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

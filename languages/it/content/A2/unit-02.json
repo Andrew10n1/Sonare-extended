@@ -2,194 +2,638 @@
   "id": "it-a2-u02",
   "language": "it",
   "level": "A2",
-  "title": "Quando ero piccolo",
+  "title": "When I was a child",
   "canDo": "Describe how things used to be",
   "vocab": [
     {
-      "it": "l'infanzia",
-      "en": "childhood"
-    },
-    {
-      "it": "da piccolo",
-      "en": "as a child"
-    },
-    {
-      "it": "una volta",
-      "en": "once, in the past"
-    },
-    {
-      "it": "di solito",
-      "en": "usually"
-    },
-    {
-      "it": "spesso",
-      "en": "often"
-    },
-    {
-      "it": "sempre",
-      "en": "always"
-    },
-    {
-      "it": "mai",
-      "en": "never"
-    },
-    {
-      "it": "ero",
-      "en": "I was"
-    },
-    {
-      "it": "avevo",
-      "en": "I had"
-    },
-    {
-      "it": "abitavo",
-      "en": "I lived"
-    },
-    {
-      "it": "giocavo",
-      "en": "I played"
-    },
-    {
-      "it": "andavo",
-      "en": "I went"
-    },
-    {
-      "it": "mi piaceva",
-      "en": "I liked"
-    },
-    {
-      "it": "il nonno",
-      "en": "grandfather"
-    },
-    {
-      "it": "la nonna",
-      "en": "grandmother"
-    },
-    {
-      "it": "il cortile",
-      "en": "courtyard"
-    },
-    {
-      "it": "il paese",
-      "en": "village"
-    },
-    {
-      "it": "la bicicletta",
-      "en": "bicycle"
-    },
-    {
-      "it": "d'estate",
-      "en": "in summer"
-    },
-    {
-      "it": "ogni domenica",
-      "en": "every Sunday"
-    },
-    {
       "it": "allora",
-      "en": "back then"
+      "en": "then; at the time, back then",
+      "example": "Nessuno l'ha più visto da allora.",
+      "exampleEn": "Nobody has seen him ever since.",
+      "exampleSourceId": "tat-635226",
+      "source": "https://en.wiktionary.org/wiki/allora#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mi ricordo",
-      "en": "I remember"
+      "it": "niente",
+      "en": "nothing; anything",
+      "example": "Io non avevo niente da nascondere.",
+      "exampleEn": "I had nothing to hide.",
+      "exampleSourceId": "tat-3172592",
+      "source": "https://en.wiktionary.org/wiki/niente#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "così",
+      "en": "so; like this/that",
+      "example": "Non avevo idea che tu fossi così stupida.",
+      "exampleEn": "I had no idea you were so stupid.",
+      "exampleSourceId": "tat-2814594",
+      "source": "https://en.wiktionary.org/wiki/cos%C3%AC#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "casa",
+      "en": "house; home",
+      "example": "Avevo fretta di andare a casa.",
+      "exampleEn": "I was in a hurry to get home.",
+      "exampleSourceId": "tat-12264348",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "altro",
+      "en": "other, another, more, further, else; previous, last",
+      "example": "Allora, che altro c'è di nuovo?",
+      "exampleEn": "So, what else is new?",
+      "exampleSourceId": "tat-564020",
+      "source": "https://en.wiktionary.org/wiki/altro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "andare",
+      "en": "to go; to attend",
+      "example": "Avevo fretta di andare a casa.",
+      "exampleEn": "I was in a hurry to get home.",
+      "exampleSourceId": "tat-12264348",
+      "source": "https://en.wiktionary.org/wiki/andare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "loro",
+      "en": "they, them; them, to them",
+      "example": "Non avevo nulla da dire a loro.",
+      "exampleEn": "I had nothing to say to them.",
+      "exampleSourceId": "tat-6094956",
+      "source": "https://en.wiktionary.org/wiki/loro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "tempo",
+      "en": "time; time, age, period",
+      "example": "Io non avevo tempo per mangiare.",
+      "exampleEn": "I had no time to eat.",
+      "exampleSourceId": "tat-1656506",
+      "source": "https://en.wiktionary.org/wiki/tempo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "vita",
+      "en": "life; waist",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/vita#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "visto",
+      "en": "visa",
+      "example": "Nessuno l'ha più visto da allora.",
+      "exampleEn": "Nobody has seen him ever since.",
+      "exampleSourceId": "tat-635226",
+      "source": "https://en.wiktionary.org/wiki/visto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "qualcuno",
+      "en": "someone, somebody; anyone, anybody",
+      "example": "Avevo voglia di parlare con qualcuno.",
+      "exampleEn": "I felt like talking to someone.",
+      "exampleSourceId": "tat-2733773",
+      "source": "https://en.wiktionary.org/wiki/qualcuno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "lavoro",
+      "en": "work; labour/labor",
+      "example": "Avevo intenzione di finire il lavoro.",
+      "exampleEn": "I intended to have finished the work.",
+      "exampleSourceId": "tat-383778",
+      "source": "https://en.wiktionary.org/wiki/lavoro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "volta",
+      "en": "time, instance, occasion; turn",
+      "example": "Una volta avevo una di quelle.",
+      "exampleEn": "I used to have one of those.",
+      "exampleSourceId": "tat-2692077",
+      "source": "https://en.wiktionary.org/wiki/volta#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "padre",
+      "en": "father; God; also, the first person of the Holy Trinity",
+      "example": "Io avevo paura di mio padre.",
+      "exampleEn": "I was afraid of my father.",
+      "exampleSourceId": "tat-5234059",
+      "source": "https://en.wiktionary.org/wiki/padre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Dov'ero quando avevo più bisogno di me?",
+      "exampleEn": "Where was I when I needed myself most?",
+      "exampleSourceId": "tat-526847",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "nessuno",
+      "en": "no, any; none",
+      "example": "Nessuno l'ha più visto da allora.",
+      "exampleEn": "Nobody has seen him ever since.",
+      "exampleSourceId": "tat-635226",
+      "source": "https://en.wiktionary.org/wiki/nessuno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "parlare",
+      "en": "to talk, to speak; to cant",
+      "example": "Avevo voglia di parlare con qualcuno.",
+      "exampleEn": "I felt like talking to someone.",
+      "exampleSourceId": "tat-2733773",
+      "source": "https://en.wiktionary.org/wiki/parlare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
+    },
+    {
+      "it": "nuovo",
+      "en": "new",
+      "example": "Allora, che altro c'è di nuovo?",
+      "exampleEn": "So, what else is new?",
+      "exampleSourceId": "tat-564020",
+      "source": "https://en.wiktionary.org/wiki/nuovo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Quando ero piccolo",
-    "text": "Quando ero piccolo abitavo in un paese vicino a Bologna. Ogni estate andavo dai nonni in campagna. La casa dei nonni era grande e aveva un cortile con un albero di fichi. Di solito mi svegliavo presto, perché la nonna preparava la colazione e il profumo del pane arrivava fino alla mia camera. Dopo colazione giocavo in cortile con mio cugino oppure andavamo in bicicletta fino al fiume. Il nonno raccontava sempre storie divertenti e noi ridevamo molto. Non avevamo il telefono e non guardavamo la televisione tutto il giorno, ma non ci annoiavamo mai. Ogni domenica mangiavamo tutti insieme sotto l'albero. Mi ricordo ancora il sapore della pasta fatta in casa. Allora la vita era semplice e io ero molto felice.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "When I was a child",
+    "text": "Dov'ero quando avevo più bisogno di me?\nNessuno l'ha più visto da allora.\nAllora, che altro c'è di nuovo?\nQual è il piano, allora?\nAllora, come va la vita nella grande città?\nAvevo un terribile mal di stomaco.\nAvevo voglia di parlare con qualcuno.\nAvevo intenzione di finire il lavoro.\nAvevo bisogno di prendere aria.\nL'ho mangiato perché avevo fame.\nEro giovane e avevo bisogno dei soldi.\nSuppongo che fosse felice allora.\nUna volta avevo una di quelle.\nAvevo un vestito bianco fatto da mia madre.\nImmagino che eravamo felici allora.\nIo avevo paura di mio padre.\nAvevo fretta di andare a casa.\nNon avevo bisogno del vostro aiuto.\nIo non avevo niente da nascondere.\nNon avevo nulla da dire a loro.\nNon avevo veramente voglia di uscire.\nIo non avevo tempo per mangiare.\nNon avevo idea che tu fossi così stupida.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Imperfetto for habits and descriptions in the past: -are → -avo (giocavo), -ere → -evo (avevo), -ire → -ivo (dormivo). Irregular: essere → ero, fare → facevo.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Ogni estate andavo dai nonni.' Quando?",
-        "options": [
-          "in estate",
-          "in inverno"
-        ],
-        "answer": "in estate"
-      },
-      {
-        "prompt": "Il testo dice: 'Non ci annoiavamo mai.' I bambini...",
-        "options": [
-          "si divertivano",
-          "si annoiavano"
-        ],
-        "answer": "si divertivano"
-      }
-    ]
+  "translations": {
+    "tat-526847": "Where was I when I needed myself most?",
+    "tat-635226": "Nobody has seen him ever since.",
+    "tat-564020": "So, what else is new?",
+    "tat-3833766": "What's the plan, then?",
+    "tat-3342738": "So, how is life in the big city?",
+    "tat-2347101": "I had a terrible stomachache.",
+    "tat-2733773": "I felt like talking to someone.",
+    "tat-383778": "I intended to have finished the work.",
+    "tat-6947376": "I needed to get some air.",
+    "tat-877079": "I ate it because I was hungry.",
+    "tat-5161286": "I was young and I needed the money.",
+    "tat-2737779": "I suppose that she was happy then.",
+    "tat-2692077": "I used to have one of those.",
+    "tat-4612894": "I had a white dress made by my mother.",
+    "tat-2349700": "I guess we were happy back then.",
+    "tat-5234059": "I was afraid of my father.",
+    "tat-12264348": "I was in a hurry to get home.",
+    "tat-2795387": "I didn't need your help.",
+    "tat-3172592": "I had nothing to hide.",
+    "tat-6094956": "I had nothing to say to them.",
+    "tat-1539211": "I wasn't really in the mood to go out.",
+    "tat-1656506": "I had no time to eat.",
+    "tat-2814594": "I had no idea you were so stupid."
   },
+  "sources": [
+    {
+      "id": "tat-526847",
+      "type": "tatoeba",
+      "text": "Dov'ero quando avevo più bisogno di me?",
+      "translation": "Where was I when I needed myself most?",
+      "url": "https://tatoeba.org/en/sentences/show/526847",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/528692"
+    },
+    {
+      "id": "tat-635226",
+      "type": "tatoeba",
+      "text": "Nessuno l'ha più visto da allora.",
+      "translation": "Nobody has seen him ever since.",
+      "url": "https://tatoeba.org/en/sentences/show/635226",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/43174"
+    },
+    {
+      "id": "tat-564020",
+      "type": "tatoeba",
+      "text": "Allora, che altro c'è di nuovo?",
+      "translation": "So, what else is new?",
+      "url": "https://tatoeba.org/en/sentences/show/564020",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/564018"
+    },
+    {
+      "id": "tat-3833766",
+      "type": "tatoeba",
+      "text": "Qual è il piano, allora?",
+      "translation": "What's the plan, then?",
+      "url": "https://tatoeba.org/en/sentences/show/3833766",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2032982"
+    },
+    {
+      "id": "tat-3342738",
+      "type": "tatoeba",
+      "text": "Allora, come va la vita nella grande città?",
+      "translation": "So, how is life in the big city?",
+      "url": "https://tatoeba.org/en/sentences/show/3342738",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3342735"
+    },
+    {
+      "id": "tat-2347101",
+      "type": "tatoeba",
+      "text": "Avevo un terribile mal di stomaco.",
+      "translation": "I had a terrible stomachache.",
+      "url": "https://tatoeba.org/en/sentences/show/2347101",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1152593"
+    },
+    {
+      "id": "tat-2733773",
+      "type": "tatoeba",
+      "text": "Avevo voglia di parlare con qualcuno.",
+      "translation": "I felt like talking to someone.",
+      "url": "https://tatoeba.org/en/sentences/show/2733773",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/276257"
+    },
+    {
+      "id": "tat-383778",
+      "type": "tatoeba",
+      "text": "Avevo intenzione di finire il lavoro.",
+      "translation": "I intended to have finished the work.",
+      "url": "https://tatoeba.org/en/sentences/show/383778",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/254380"
+    },
+    {
+      "id": "tat-6947376",
+      "type": "tatoeba",
+      "text": "Avevo bisogno di prendere aria.",
+      "translation": "I needed to get some air.",
+      "url": "https://tatoeba.org/en/sentences/show/6947376",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6269333"
+    },
+    {
+      "id": "tat-877079",
+      "type": "tatoeba",
+      "text": "L'ho mangiato perché avevo fame.",
+      "translation": "I ate it because I was hungry.",
+      "url": "https://tatoeba.org/en/sentences/show/877079",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/9790866"
+    },
+    {
+      "id": "tat-5161286",
+      "type": "tatoeba",
+      "text": "Ero giovane e avevo bisogno dei soldi.",
+      "translation": "I was young and I needed the money.",
+      "url": "https://tatoeba.org/en/sentences/show/5161286",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2195184"
+    },
+    {
+      "id": "tat-2737779",
+      "type": "tatoeba",
+      "text": "Suppongo che fosse felice allora.",
+      "translation": "I suppose that she was happy then.",
+      "url": "https://tatoeba.org/en/sentences/show/2737779",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/279952"
+    },
+    {
+      "id": "tat-2692077",
+      "type": "tatoeba",
+      "text": "Una volta avevo una di quelle.",
+      "translation": "I used to have one of those.",
+      "url": "https://tatoeba.org/en/sentences/show/2692077",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2543788"
+    },
+    {
+      "id": "tat-4612894",
+      "type": "tatoeba",
+      "text": "Avevo un vestito bianco fatto da mia madre.",
+      "translation": "I had a white dress made by my mother.",
+      "url": "https://tatoeba.org/en/sentences/show/4612894",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/261689"
+    },
+    {
+      "id": "tat-2349700",
+      "type": "tatoeba",
+      "text": "Immagino che eravamo felici allora.",
+      "translation": "I guess we were happy back then.",
+      "url": "https://tatoeba.org/en/sentences/show/2349700",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2044770"
+    },
+    {
+      "id": "tat-5234059",
+      "type": "tatoeba",
+      "text": "Io avevo paura di mio padre.",
+      "translation": "I was afraid of my father.",
+      "url": "https://tatoeba.org/en/sentences/show/5234059",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2638648"
+    },
+    {
+      "id": "tat-12264348",
+      "type": "tatoeba",
+      "text": "Avevo fretta di andare a casa.",
+      "translation": "I was in a hurry to get home.",
+      "url": "https://tatoeba.org/en/sentences/show/12264348",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/12264565"
+    },
+    {
+      "id": "tat-2795387",
+      "type": "tatoeba",
+      "text": "Non avevo bisogno del vostro aiuto.",
+      "translation": "I didn't need your help.",
+      "url": "https://tatoeba.org/en/sentences/show/2795387",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1887199"
+    },
+    {
+      "id": "tat-3172592",
+      "type": "tatoeba",
+      "text": "Io non avevo niente da nascondere.",
+      "translation": "I had nothing to hide.",
+      "url": "https://tatoeba.org/en/sentences/show/3172592",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2331706"
+    },
+    {
+      "id": "tat-6094956",
+      "type": "tatoeba",
+      "text": "Non avevo nulla da dire a loro.",
+      "translation": "I had nothing to say to them.",
+      "url": "https://tatoeba.org/en/sentences/show/6094956",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3906906"
+    },
+    {
+      "id": "tat-1539211",
+      "type": "tatoeba",
+      "text": "Non avevo veramente voglia di uscire.",
+      "translation": "I wasn't really in the mood to go out.",
+      "url": "https://tatoeba.org/en/sentences/show/1539211",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/855771"
+    },
+    {
+      "id": "tat-1656506",
+      "type": "tatoeba",
+      "text": "Io non avevo tempo per mangiare.",
+      "translation": "I had no time to eat.",
+      "url": "https://tatoeba.org/en/sentences/show/1656506",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/249928"
+    },
+    {
+      "id": "tat-2814594",
+      "type": "tatoeba",
+      "text": "Non avevo idea che tu fossi così stupida.",
+      "translation": "I had no idea you were so stupid.",
+      "url": "https://tatoeba.org/en/sentences/show/2814594",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2331691"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "The imperfetto of 'abitare' (io):",
+      "type": "gap",
+      "prompt": "Dov'ero quando avevo più ____ di me?",
       "options": [
-        "abitavo",
-        "abitato",
-        "abito"
+        "così",
+        "bisogno",
+        "andare"
       ],
-      "answer": "abitavo"
+      "answer": "bisogno",
+      "sourceId": "tat-526847"
     },
     {
       "type": "gap",
-      "prompt": "Da piccolo ____ in bicicletta ogni giorno.",
+      "prompt": "Nessuno l'ha più visto da ____.",
       "options": [
-        "andavo",
-        "sono andato",
-        "vado"
+        "casa",
+        "allora",
+        "tempo"
       ],
-      "answer": "andavo"
+      "answer": "allora",
+      "sourceId": "tat-635226"
     },
     {
       "type": "gap",
-      "prompt": "Quando ____ piccola, avevo i capelli lunghi.",
+      "prompt": "____, che altro c'è di nuovo?",
       "options": [
-        "ero",
-        "sono",
-        "fui stata"
+        "Allora",
+        "Bisogno",
+        "Parlare"
       ],
-      "answer": "ero"
+      "answer": "Allora",
+      "sourceId": "tat-564020"
     },
     {
       "type": "gap",
-      "prompt": "La nonna ____ il pane ogni mattina.",
+      "prompt": "Qual è il piano, ____?",
       "options": [
-        "preparava",
-        "ha preparato",
-        "prepara"
+        "volta",
+        "visto",
+        "allora"
       ],
-      "answer": "preparava"
+      "answer": "allora",
+      "sourceId": "tat-3833766"
+    },
+    {
+      "type": "gap",
+      "prompt": "____, come va la vita nella grande città?",
+      "options": [
+        "Allora",
+        "Lavoro",
+        "Visto"
+      ],
+      "answer": "Allora",
+      "sourceId": "tat-3342738"
+    },
+    {
+      "type": "gap",
+      "prompt": "Avevo voglia di parlare con ____.",
+      "options": [
+        "qualcuno",
+        "allora",
+        "padre"
+      ],
+      "answer": "qualcuno",
+      "sourceId": "tat-2733773"
+    },
+    {
+      "type": "gap",
+      "prompt": "Avevo intenzione di finire il ____.",
+      "options": [
+        "lavoro",
+        "bisogno",
+        "tempo"
+      ],
+      "answer": "lavoro",
+      "sourceId": "tat-383778"
+    },
+    {
+      "type": "gap",
+      "prompt": "Avevo ____ di prendere aria.",
+      "options": [
+        "padre",
+        "bisogno",
+        "tempo"
+      ],
+      "answer": "bisogno",
+      "sourceId": "tat-6947376"
     },
     {
       "type": "choice",
-      "prompt": "'Una volta' means...",
+      "prompt": "Allora, che altro c'è di nuovo?",
       "options": [
-        "once, in the past",
-        "one time only tomorrow",
-        "at once"
+        "So, what else is new?",
+        "I was afraid of my father.",
+        "I was in a hurry to get home."
       ],
-      "answer": "once, in the past"
+      "answer": "So, what else is new?",
+      "sourceId": "tat-564020"
     },
     {
       "type": "choice",
-      "prompt": "'Mi ricordo' means...",
+      "prompt": "Non avevo nulla da dire a loro.",
       "options": [
-        "I remember",
-        "I forget",
-        "I return"
+        "I had nothing to say to them.",
+        "What's the plan, then?",
+        "I had no time to eat."
       ],
-      "answer": "I remember"
+      "answer": "I had nothing to say to them.",
+      "sourceId": "tat-6094956"
     },
     {
       "type": "choice",
-      "prompt": "Which describes a habit in the past?",
+      "prompt": "Io non avevo niente da nascondere.",
       "options": [
-        "Ogni domenica mangiavamo insieme.",
-        "Domenica abbiamo mangiato insieme."
+        "I had nothing to hide.",
+        "I had no idea you were so stupid.",
+        "I needed to get some air."
       ],
-      "answer": "Ogni domenica mangiavamo insieme."
+      "answer": "I had nothing to hide.",
+      "sourceId": "tat-3172592"
+    },
+    {
+      "type": "choice",
+      "prompt": "Una volta avevo una di quelle.",
+      "options": [
+        "I had no time to eat.",
+        "I used to have one of those.",
+        "I had a terrible stomachache."
+      ],
+      "answer": "I used to have one of those.",
+      "sourceId": "tat-2692077"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

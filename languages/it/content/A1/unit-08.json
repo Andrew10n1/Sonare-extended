@@ -2,177 +2,423 @@
   "id": "it-a1-u08",
   "language": "it",
   "level": "A1",
-  "title": "Al negozio",
+  "title": "Shopping and clothes",
   "canDo": "Buy things, say what you like",
   "vocab": [
     {
-      "it": "la maglietta",
-      "en": "T-shirt"
+      "it": "soldi",
+      "en": "money",
+      "example": "Ho abbastanza soldi per comprare questo libro.",
+      "exampleEn": "I have enough money to buy this book.",
+      "exampleSourceId": "tat-3369757",
+      "source": "https://en.wiktionary.org/wiki/soldi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "i pantaloni",
-      "en": "trousers"
+      "it": "negozio",
+      "en": "shop, a store; deal, bargain business",
+      "example": "Io sono andato a un negozio di scarpe ieri.",
+      "exampleEn": "I went to a shoe store yesterday.",
+      "exampleSourceId": "tat-1531889",
+      "source": "https://en.wiktionary.org/wiki/negozio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la giacca",
-      "en": "jacket"
+      "it": "comprare",
+      "en": "to buy",
+      "example": "Ho abbastanza soldi per comprare questo libro.",
+      "exampleEn": "I have enough money to buy this book.",
+      "exampleSourceId": "tat-3369757",
+      "source": "https://en.wiktionary.org/wiki/comprare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "le scarpe",
-      "en": "shoes"
+      "it": "casa",
+      "en": "house; home",
+      "example": "Perché hai deciso di comprare questa casa?",
+      "exampleEn": "Why did you decide to buy this house?",
+      "exampleSourceId": "tat-3413762",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la taglia",
-      "en": "size"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "E da dove vengono i soldi?",
+      "exampleEn": "And where is the money coming from?",
+      "exampleSourceId": "tat-1946316",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il colore",
-      "en": "colour"
+      "it": "loro",
+      "en": "they, them; them, to them",
+      "example": "Abbiamo dato loro soldi e vestiti.",
+      "exampleEn": "We provided them with money and clothes.",
+      "exampleSourceId": "tat-5352588",
+      "source": "https://en.wiktionary.org/wiki/loro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "rosso",
-      "en": "red"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Loro hanno bisogno dei soldi.",
+      "exampleEn": "They need the money.",
+      "exampleSourceId": "tat-2178302",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "blu",
-      "en": "blue"
+      "it": "troppo",
+      "en": "too much, too many; too much",
+      "example": "Quali scarpe sono troppo grandi?",
+      "exampleEn": "What shoes are too big?",
+      "exampleSourceId": "tat-2070440",
+      "source": "https://en.wiktionary.org/wiki/troppo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "nero",
-      "en": "black"
+      "it": "dato",
+      "en": "datum; given value",
+      "example": "Abbiamo dato loro soldi e vestiti.",
+      "exampleEn": "We provided them with money and clothes.",
+      "exampleSourceId": "tat-5352588",
+      "source": "https://en.wiktionary.org/wiki/dato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "bianco",
-      "en": "white"
+      "it": "abbastanza",
+      "en": "enough, sufficiently; quite, fairly",
+      "example": "Ho abbastanza soldi per comprare questo libro.",
+      "exampleEn": "I have enough money to buy this book.",
+      "exampleSourceId": "tat-3369757",
+      "source": "https://en.wiktionary.org/wiki/abbastanza#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "verde",
-      "en": "green"
+      "it": "ieri",
+      "en": "yesterday",
+      "example": "Io sono andato a un negozio di scarpe ieri.",
+      "exampleEn": "I went to a shoe store yesterday.",
+      "exampleSourceId": "tat-1531889",
+      "source": "https://en.wiktionary.org/wiki/ieri#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "questo",
-      "en": "this"
+      "it": "matrimonio",
+      "en": "marriage; wedding",
+      "example": "Cosa dovrei comprare come regalo di matrimonio?",
+      "exampleEn": "What should I buy as a wedding gift?",
+      "exampleSourceId": "tat-3279417",
+      "source": "https://en.wiktionary.org/wiki/matrimonio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "quello",
-      "en": "that"
+      "it": "libro",
+      "en": "book; phloem; foliage",
+      "example": "Ho abbastanza soldi per comprare questo libro.",
+      "exampleEn": "I have enough money to buy this book.",
+      "exampleSourceId": "tat-3369757",
+      "source": "https://en.wiktionary.org/wiki/libro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mi piace",
-      "en": "I like it"
+      "it": "deciso",
+      "en": "determined, resolute, firm",
+      "example": "Perché hai deciso di comprare questa casa?",
+      "exampleEn": "Why did you decide to buy this house?",
+      "exampleSourceId": "tat-3413762",
+      "source": "https://en.wiktionary.org/wiki/deciso#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "non mi piace",
-      "en": "I do not like it"
+      "it": "grandi",
+      "en": "a surname",
+      "example": "Quali scarpe sono troppo grandi?",
+      "exampleEn": "What shoes are too big?",
+      "exampleSourceId": "tat-2070440",
+      "source": "https://en.wiktionary.org/wiki/grandi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "provare",
-      "en": "to try on"
-    },
-    {
-      "it": "posso provare?",
-      "en": "may I try it on?"
-    },
-    {
-      "it": "costa troppo",
-      "en": "it costs too much"
-    },
-    {
-      "it": "è in offerta",
-      "en": "it is on sale"
-    },
-    {
-      "it": "lo prendo",
-      "en": "I will take it"
+      "it": "regalo",
+      "en": "present, gift",
+      "example": "Cosa dovrei comprare come regalo di matrimonio?",
+      "exampleEn": "What should I buy as a wedding gift?",
+      "exampleSourceId": "tat-3279417",
+      "source": "https://en.wiktionary.org/wiki/regalo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Al negozio",
-    "text": "Anna è in un negozio di vestiti. Cerca una giacca nera. La commessa dice: Questa giacca è molto bella. Anna chiede: Quanto costa? La giacca costa novanta euro. Anna dice: Costa troppo. La commessa risponde: Ma questa blu è in offerta, costa sessanta euro. Anna prova la giacca blu. La taglia è giusta e il colore le piace molto. Alla fine dice: Mi piace! Lo prendo. Poi paga e dice grazie.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Shopping and clothes",
+    "text": "Ho abbastanza soldi per comprare questo libro.\nIo sono andato a un negozio di scarpe ieri.\nAbbiamo dato loro soldi e vestiti.\nLoro hanno bisogno dei soldi.\nPerché hai deciso di comprare questa casa?\nE da dove vengono i soldi?\nQuali scarpe sono troppo grandi?\nCosa dovrei comprare come regalo di matrimonio?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Mi piace + singular noun: Mi piace la giacca. Questo/quello agree with the noun: questa giacca, quello zaino.",
-    "structuredInput": [
-      {
-        "prompt": "Anna dice: 'Costa troppo.' Per Anna la giacca nera è...",
-        "options": [
-          "cara",
-          "economica"
-        ],
-        "answer": "cara"
-      },
-      {
-        "prompt": "Anna dice: 'Lo prendo.' Anna...",
-        "options": [
-          "compra",
-          "lascia"
-        ],
-        "answer": "compra"
-      }
-    ]
+  "translations": {
+    "tat-3369757": "I have enough money to buy this book.",
+    "tat-1531889": "I went to a shoe store yesterday.",
+    "tat-5352588": "We provided them with money and clothes.",
+    "tat-2178302": "They need the money.",
+    "tat-3413762": "Why did you decide to buy this house?",
+    "tat-1946316": "And where is the money coming from?",
+    "tat-2070440": "What shoes are too big?",
+    "tat-3279417": "What should I buy as a wedding gift?"
   },
+  "sources": [
+    {
+      "id": "tat-3369757",
+      "type": "tatoeba",
+      "text": "Ho abbastanza soldi per comprare questo libro.",
+      "translation": "I have enough money to buy this book.",
+      "url": "https://tatoeba.org/en/sentences/show/3369757",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/253755"
+    },
+    {
+      "id": "tat-1531889",
+      "type": "tatoeba",
+      "text": "Io sono andato a un negozio di scarpe ieri.",
+      "translation": "I went to a shoe store yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/1531889",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1363389"
+    },
+    {
+      "id": "tat-5352588",
+      "type": "tatoeba",
+      "text": "Abbiamo dato loro soldi e vestiti.",
+      "translation": "We provided them with money and clothes.",
+      "url": "https://tatoeba.org/en/sentences/show/5352588",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/22727"
+    },
+    {
+      "id": "tat-2178302",
+      "type": "tatoeba",
+      "text": "Loro hanno bisogno dei soldi.",
+      "translation": "They need the money.",
+      "url": "https://tatoeba.org/en/sentences/show/2178302",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1829646"
+    },
+    {
+      "id": "tat-3413762",
+      "type": "tatoeba",
+      "text": "Perché hai deciso di comprare questa casa?",
+      "translation": "Why did you decide to buy this house?",
+      "url": "https://tatoeba.org/en/sentences/show/3413762",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1044924"
+    },
+    {
+      "id": "tat-1946316",
+      "type": "tatoeba",
+      "text": "E da dove vengono i soldi?",
+      "translation": "And where is the money coming from?",
+      "url": "https://tatoeba.org/en/sentences/show/1946316",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/43033"
+    },
+    {
+      "id": "tat-2070440",
+      "type": "tatoeba",
+      "text": "Quali scarpe sono troppo grandi?",
+      "translation": "What shoes are too big?",
+      "url": "https://tatoeba.org/en/sentences/show/2070440",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/687398"
+    },
+    {
+      "id": "tat-3279417",
+      "type": "tatoeba",
+      "text": "Cosa dovrei comprare come regalo di matrimonio?",
+      "translation": "What should I buy as a wedding gift?",
+      "url": "https://tatoeba.org/en/sentences/show/3279417",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2369673"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'Le scarpe' means...",
+      "type": "gap",
+      "prompt": "Ho abbastanza ____ per comprare questo libro.",
       "options": [
-        "shoes",
-        "trousers",
-        "jacket"
+        "dove",
+        "soldi",
+        "comprare"
       ],
-      "answer": "shoes"
-    },
-    {
-      "type": "choice",
-      "prompt": "Ask to try something on:",
-      "options": [
-        "Posso provare?",
-        "Quanto costa?",
-        "Dov'è?"
-      ],
-      "answer": "Posso provare?"
+      "answer": "soldi",
+      "sourceId": "tat-3369757"
     },
     {
       "type": "gap",
-      "prompt": "Questa giacca ____ molto bella.",
+      "prompt": "Io sono andato a un ____ di scarpe ieri.",
       "options": [
-        "è",
-        "sei",
-        "ho"
+        "comprare",
+        "loro",
+        "negozio"
       ],
-      "answer": "è"
+      "answer": "negozio",
+      "sourceId": "tat-1531889"
     },
     {
       "type": "gap",
-      "prompt": "Mi ____ il colore blu.",
+      "prompt": "Abbiamo dato loro ____ e vestiti.",
       "options": [
-        "piace",
-        "piaci",
-        "piacciono"
+        "dato",
+        "soldi",
+        "grandi"
       ],
-      "answer": "piace"
+      "answer": "soldi",
+      "sourceId": "tat-5352588"
     },
     {
       "type": "gap",
-      "prompt": "Quanto ____ la maglietta?",
+      "prompt": "Loro hanno bisogno dei ____.",
       "options": [
-        "costa",
-        "chiamo",
-        "vado"
+        "soldi",
+        "regalo",
+        "dove"
       ],
-      "answer": "costa"
+      "answer": "soldi",
+      "sourceId": "tat-2178302"
+    },
+    {
+      "type": "gap",
+      "prompt": "Perché hai deciso di ____ questa casa?",
+      "options": [
+        "deciso",
+        "libro",
+        "comprare"
+      ],
+      "answer": "comprare",
+      "sourceId": "tat-3413762"
+    },
+    {
+      "type": "gap",
+      "prompt": "E da dove vengono i ____?",
+      "options": [
+        "soldi",
+        "ieri",
+        "negozio"
+      ],
+      "answer": "soldi",
+      "sourceId": "tat-1946316"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quali scarpe sono ____ grandi?",
+      "options": [
+        "troppo",
+        "soldi",
+        "grandi"
+      ],
+      "answer": "troppo",
+      "sourceId": "tat-2070440"
+    },
+    {
+      "type": "gap",
+      "prompt": "Cosa dovrei ____ come regalo di matrimonio?",
+      "options": [
+        "matrimonio",
+        "comprare",
+        "bisogno"
+      ],
+      "answer": "comprare",
+      "sourceId": "tat-3279417"
     },
     {
       "type": "choice",
-      "prompt": "'È in offerta' means...",
+      "prompt": "E da dove vengono i soldi?",
       "options": [
-        "it is on sale",
-        "it is too big",
-        "it is red"
+        "We provided them with money and clothes.",
+        "And where is the money coming from?",
+        "They need the money."
       ],
-      "answer": "it is on sale"
+      "answer": "And where is the money coming from?",
+      "sourceId": "tat-1946316"
+    },
+    {
+      "type": "choice",
+      "prompt": "Ho abbastanza soldi per comprare questo libro.",
+      "options": [
+        "I have enough money to buy this book.",
+        "I went to a shoe store yesterday.",
+        "What should I buy as a wedding gift?"
+      ],
+      "answer": "I have enough money to buy this book.",
+      "sourceId": "tat-3369757"
+    },
+    {
+      "type": "choice",
+      "prompt": "Io sono andato a un negozio di scarpe ieri.",
+      "options": [
+        "I went to a shoe store yesterday.",
+        "And where is the money coming from?",
+        "I have enough money to buy this book."
+      ],
+      "answer": "I went to a shoe store yesterday.",
+      "sourceId": "tat-1531889"
+    },
+    {
+      "type": "choice",
+      "prompt": "Abbiamo dato loro soldi e vestiti.",
+      "options": [
+        "We provided them with money and clothes.",
+        "What shoes are too big?",
+        "Why did you decide to buy this house?"
+      ],
+      "answer": "We provided them with money and clothes.",
+      "sourceId": "tat-5352588"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

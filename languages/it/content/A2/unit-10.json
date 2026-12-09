@@ -2,177 +2,625 @@
   "id": "it-a2-u10",
   "language": "it",
   "level": "A2",
-  "title": "La mia città",
+  "title": "City life",
   "canDo": "Describe your city, give advice",
   "vocab": [
     {
-      "it": "la città",
-      "en": "city"
+      "it": "città",
+      "en": "town, city",
+      "example": "Boston è una bella città.",
+      "exampleEn": "Boston is a beautiful city.",
+      "exampleSourceId": "tat-2972627",
+      "source": "https://en.wiktionary.org/wiki/citt%C3%A0#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il centro storico",
-      "en": "old town"
+      "it": "consiglio",
+      "en": "advice, counsel; council",
+      "example": "Ho bisogno di un tuo consiglio.",
+      "exampleEn": "I need your advice.",
+      "exampleSourceId": "tat-384502",
+      "source": "https://en.wiktionary.org/wiki/consiglio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il quartiere",
-      "en": "neighbourhood"
+      "it": "rumore",
+      "en": "noise, sound; reputation, rumour, name, repute",
+      "example": "È necessario fare così tanto rumore?",
+      "exampleEn": "Is it necessary to make so much noise?",
+      "exampleSourceId": "tat-4986353",
+      "source": "https://en.wiktionary.org/wiki/rumore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "i mezzi pubblici",
-      "en": "public transport"
+      "it": "quartiere",
+      "en": "quarter; district, area",
+      "example": "Questo quartiere è molto pericoloso.",
+      "exampleEn": "This neighborhood is very dangerous.",
+      "exampleSourceId": "tat-5936212",
+      "source": "https://en.wiktionary.org/wiki/quartiere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'autobus",
-      "en": "bus"
+      "it": "traffico",
+      "en": "traffic; trade",
+      "example": "A quest'ora, c'è un traffico incredibile.",
+      "exampleEn": "At this hour, there is incredible traffic.",
+      "exampleSourceId": "tat-4519",
+      "source": "https://en.wiktionary.org/wiki/traffico#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la metropolitana",
-      "en": "underground"
+      "it": "allora",
+      "en": "then; at the time, back then",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/allora#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il traffico",
-      "en": "traffic"
+      "it": "così",
+      "en": "so; like this/that",
+      "example": "È necessario fare così tanto rumore?",
+      "exampleEn": "Is it necessary to make so much noise?",
+      "exampleSourceId": "tat-4986353",
+      "source": "https://en.wiktionary.org/wiki/cos%C3%AC#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "tranquillo",
-      "en": "quiet"
+      "it": "vita",
+      "en": "life; waist",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/vita#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "rumoroso",
-      "en": "noisy"
+      "it": "quanto",
+      "en": "how much, how many, however much, however many; how much, however much",
+      "example": "Quanto è lontana dalla prossima città?",
+      "exampleEn": "How far is it to the next town?",
+      "exampleSourceId": "tat-2170788",
+      "source": "https://en.wiktionary.org/wiki/quanto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "più grande di",
-      "en": "bigger than"
+      "it": "dopo",
+      "en": "later; after",
+      "example": "In quale città si ferma dopo l'autobus?",
+      "exampleEn": "What town does the bus stop at next?",
+      "exampleSourceId": "tat-3363357",
+      "source": "https://en.wiktionary.org/wiki/dopo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il più bello",
-      "en": "the most beautiful"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Ho bisogno di un tuo consiglio.",
+      "exampleEn": "I need your advice.",
+      "exampleSourceId": "tat-384502",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "dovresti",
-      "en": "you should"
+      "it": "dalla",
+      "en": "a surname",
+      "example": "Quanto è lontana dalla prossima città?",
+      "exampleEn": "How far is it to the next town?",
+      "exampleSourceId": "tat-2170788",
+      "source": "https://en.wiktionary.org/wiki/dalla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "potresti",
-      "en": "you could"
+      "it": "tanto",
+      "en": "so much; so many; much; many",
+      "example": "È necessario fare così tanto rumore?",
+      "exampleEn": "Is it necessary to make so much noise?",
+      "exampleSourceId": "tat-4986353",
+      "source": "https://en.wiktionary.org/wiki/tanto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ti consiglio di",
-      "en": "I advise you to"
+      "it": "grande",
+      "en": "really; great!",
+      "example": "Allora, come va la vita nella grande città?",
+      "exampleEn": "So, how is life in the big city?",
+      "exampleSourceId": "tat-3342738",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "secondo me",
-      "en": "in my opinion"
+      "it": "mondo",
+      "en": "world; people; society",
+      "example": "Parigi è la più bella città del mondo.",
+      "exampleEn": "Paris is the most beautiful city in the world.",
+      "exampleSourceId": "tat-995511",
+      "source": "https://en.wiktionary.org/wiki/mondo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "conviene",
-      "en": "it is worth it"
+      "it": "sentito",
+      "en": "sincere",
+      "example": "Ho sentito un rumore dietro di me.",
+      "exampleEn": "I heard a noise behind me.",
+      "exampleSourceId": "tat-381890",
+      "source": "https://en.wiktionary.org/wiki/sentito#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "evitare",
-      "en": "to avoid"
+      "it": "bella",
+      "en": "beauty, belle; sweetheart",
+      "example": "Boston è una bella città.",
+      "exampleEn": "Boston is a beautiful city.",
+      "exampleSourceId": "tat-2972627",
+      "source": "https://en.wiktionary.org/wiki/bella#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "visitare",
-      "en": "to visit"
-    },
-    {
-      "it": "la piazza principale",
-      "en": "main square"
-    },
-    {
-      "it": "fuori città",
-      "en": "outside the city"
+      "it": "abbastanza",
+      "en": "enough, sufficiently; quite, fairly",
+      "example": "L'aeroporto è abbastanza lontano dal centro della città.",
+      "exampleEn": "The airport is quite far from the city centre.",
+      "exampleSourceId": "tat-527182",
+      "source": "https://en.wiktionary.org/wiki/abbastanza#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "La mia città",
-    "text": "Vivo a Torino da cinque anni e secondo me è una delle città più eleganti d'Italia. Il centro storico è molto bello e ci sono piazze grandi, portici e tanti caffè. Il traffico è più intenso che in altre città, ma i mezzi pubblici funzionano bene: l'autobus e la metropolitana arrivano quasi ovunque. Se vieni a trovarmi, ti consiglio di arrivare in treno, perché parcheggiare in centro è difficile. Dovresti visitare il Museo Egizio, che è il più importante fuori dall'Egitto, e potresti fare una passeggiata lungo il fiume Po. Evita i ristoranti vicino alla stazione, perché sono più cari e meno buoni. Il mio quartiere è tranquillo e verde, mentre il centro di sera è più rumoroso. Se hai tempo, conviene andare anche sulle colline fuori città: la vista è splendida.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "City life",
+    "text": "Boston è una bella città.\nHo bisogno di un tuo consiglio.\nA quest'ora, c'è un traffico incredibile.\nDovresti seguire il consiglio del tuo professore.\nÈ necessario fare così tanto rumore?\nQuesto quartiere è molto pericoloso.\nTutta la classe era tranquilla.\nParigi è la più bella città del mondo.\nQuesta città è negli Stati Uniti.\nQual è il vostro consiglio?\nQuanto è lontana dalla prossima città?\nIn quale città si ferma dopo l'autobus?\nQuale treno va al centro della città?\nSono da sola nella città.\nHo sentito un rumore dietro di me.\nL'aeroporto è abbastanza lontano dal centro della città.\nAllora, come va la vita nella grande città?\nQual è la differenza tra un villaggio e una città?\nCi sono molti club nella vostra città?\nQuesta città si trova in Francia.\nIl ponte è chiuso al traffico.\nVado spesso in città la domenica.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Advice with the conditional: dovresti + infinitive (you should), potresti + infinitive (you could). Superlative: il più + adjective (il più bello). Comparative: più grande di.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Ti consiglio di arrivare in treno.' Perché?",
-        "options": [
-          "parcheggiare è difficile",
-          "il treno è gratis"
-        ],
-        "answer": "parcheggiare è difficile"
-      },
-      {
-        "prompt": "Il testo dice: 'Il mio quartiere è tranquillo.' Di sera il centro è...",
-        "options": [
-          "più rumoroso",
-          "più tranquillo"
-        ],
-        "answer": "più rumoroso"
-      }
-    ]
+  "translations": {
+    "tat-2972627": "Boston is a beautiful city.",
+    "tat-384502": "I need your advice.",
+    "tat-4519": "At this hour, there is incredible traffic.",
+    "tat-376688": "You should follow your teacher's advice.",
+    "tat-4986353": "Is it necessary to make so much noise?",
+    "tat-5936212": "This neighborhood is very dangerous.",
+    "tat-1471991": "The whole class was quiet.",
+    "tat-995511": "Paris is the most beautiful city in the world.",
+    "tat-3350865": "This city is in the United States.",
+    "tat-6989655": "What's your advice?",
+    "tat-2170788": "How far is it to the next town?",
+    "tat-3363357": "What town does the bus stop at next?",
+    "tat-3376955": "What train goes to the center of town?",
+    "tat-11554409": "I'm alone in the city.",
+    "tat-381890": "I heard a noise behind me.",
+    "tat-527182": "The airport is quite far from the city centre.",
+    "tat-3342738": "So, how is life in the big city?",
+    "tat-3213387": "What's the difference between a village and a city?",
+    "tat-3774732": "Are there many clubs in your city?",
+    "tat-1087938": "This city is located in France.",
+    "tat-971812": "The bridge is closed to traffic.",
+    "tat-373676": "I often go downtown on Sunday."
   },
+  "sources": [
+    {
+      "id": "tat-2972627",
+      "type": "tatoeba",
+      "text": "Boston è una bella città.",
+      "translation": "Boston is a beautiful city.",
+      "url": "https://tatoeba.org/en/sentences/show/2972627",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2045784"
+    },
+    {
+      "id": "tat-384502",
+      "type": "tatoeba",
+      "text": "Ho bisogno di un tuo consiglio.",
+      "translation": "I need your advice.",
+      "url": "https://tatoeba.org/en/sentences/show/384502",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2249"
+    },
+    {
+      "id": "tat-4519",
+      "type": "tatoeba",
+      "text": "A quest'ora, c'è un traffico incredibile.",
+      "translation": "At this hour, there is incredible traffic.",
+      "url": "https://tatoeba.org/en/sentences/show/4519",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2227"
+    },
+    {
+      "id": "tat-376688",
+      "type": "tatoeba",
+      "text": "Dovresti seguire il consiglio del tuo professore.",
+      "translation": "You should follow your teacher's advice.",
+      "url": "https://tatoeba.org/en/sentences/show/376688",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/15947"
+    },
+    {
+      "id": "tat-4986353",
+      "type": "tatoeba",
+      "text": "È necessario fare così tanto rumore?",
+      "translation": "Is it necessary to make so much noise?",
+      "url": "https://tatoeba.org/en/sentences/show/4986353",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4986343"
+    },
+    {
+      "id": "tat-5936212",
+      "type": "tatoeba",
+      "text": "Questo quartiere è molto pericoloso.",
+      "translation": "This neighborhood is very dangerous.",
+      "url": "https://tatoeba.org/en/sentences/show/5936212",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5933718"
+    },
+    {
+      "id": "tat-1471991",
+      "type": "tatoeba",
+      "text": "Tutta la classe era tranquilla.",
+      "translation": "The whole class was quiet.",
+      "url": "https://tatoeba.org/en/sentences/show/1471991",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/62892"
+    },
+    {
+      "id": "tat-995511",
+      "type": "tatoeba",
+      "text": "Parigi è la più bella città del mondo.",
+      "translation": "Paris is the most beautiful city in the world.",
+      "url": "https://tatoeba.org/en/sentences/show/995511",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1627"
+    },
+    {
+      "id": "tat-3350865",
+      "type": "tatoeba",
+      "text": "Questa città è negli Stati Uniti.",
+      "translation": "This city is in the United States.",
+      "url": "https://tatoeba.org/en/sentences/show/3350865",
+      "author": "bailujia",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/463274"
+    },
+    {
+      "id": "tat-6989655",
+      "type": "tatoeba",
+      "text": "Qual è il vostro consiglio?",
+      "translation": "What's your advice?",
+      "url": "https://tatoeba.org/en/sentences/show/6989655",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3737754"
+    },
+    {
+      "id": "tat-2170788",
+      "type": "tatoeba",
+      "text": "Quanto è lontana dalla prossima città?",
+      "translation": "How far is it to the next town?",
+      "url": "https://tatoeba.org/en/sentences/show/2170788",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1103024"
+    },
+    {
+      "id": "tat-3363357",
+      "type": "tatoeba",
+      "text": "In quale città si ferma dopo l'autobus?",
+      "translation": "What town does the bus stop at next?",
+      "url": "https://tatoeba.org/en/sentences/show/3363357",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/264194"
+    },
+    {
+      "id": "tat-3376955",
+      "type": "tatoeba",
+      "text": "Quale treno va al centro della città?",
+      "translation": "What train goes to the center of town?",
+      "url": "https://tatoeba.org/en/sentences/show/3376955",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/37470"
+    },
+    {
+      "id": "tat-11554409",
+      "type": "tatoeba",
+      "text": "Sono da sola nella città.",
+      "translation": "I'm alone in the city.",
+      "url": "https://tatoeba.org/en/sentences/show/11554409",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/10637549"
+    },
+    {
+      "id": "tat-381890",
+      "type": "tatoeba",
+      "text": "Ho sentito un rumore dietro di me.",
+      "translation": "I heard a noise behind me.",
+      "url": "https://tatoeba.org/en/sentences/show/381890",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/250835"
+    },
+    {
+      "id": "tat-527182",
+      "type": "tatoeba",
+      "text": "L'aeroporto è abbastanza lontano dal centro della città.",
+      "translation": "The airport is quite far from the city centre.",
+      "url": "https://tatoeba.org/en/sentences/show/527182",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/526672"
+    },
+    {
+      "id": "tat-3342738",
+      "type": "tatoeba",
+      "text": "Allora, come va la vita nella grande città?",
+      "translation": "So, how is life in the big city?",
+      "url": "https://tatoeba.org/en/sentences/show/3342738",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3342735"
+    },
+    {
+      "id": "tat-3213387",
+      "type": "tatoeba",
+      "text": "Qual è la differenza tra un villaggio e una città?",
+      "translation": "What's the difference between a village and a city?",
+      "url": "https://tatoeba.org/en/sentences/show/3213387",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2716994"
+    },
+    {
+      "id": "tat-3774732",
+      "type": "tatoeba",
+      "text": "Ci sono molti club nella vostra città?",
+      "translation": "Are there many clubs in your city?",
+      "url": "https://tatoeba.org/en/sentences/show/3774732",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3738931"
+    },
+    {
+      "id": "tat-1087938",
+      "type": "tatoeba",
+      "text": "Questa città si trova in Francia.",
+      "translation": "This city is located in France.",
+      "url": "https://tatoeba.org/en/sentences/show/1087938",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1725303"
+    },
+    {
+      "id": "tat-971812",
+      "type": "tatoeba",
+      "text": "Il ponte è chiuso al traffico.",
+      "translation": "The bridge is closed to traffic.",
+      "url": "https://tatoeba.org/en/sentences/show/971812",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/48657"
+    },
+    {
+      "id": "tat-373676",
+      "type": "tatoeba",
+      "text": "Vado spesso in città la domenica.",
+      "translation": "I often go downtown on Sunday.",
+      "url": "https://tatoeba.org/en/sentences/show/373676",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/259853"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "Give polite advice: '____ visitare il museo.'",
-      "options": [
-        "Dovresti",
-        "Devi sempre io",
-        "Dovevo"
-      ],
-      "answer": "Dovresti"
-    },
-    {
       "type": "gap",
-      "prompt": "Torino è ____ grande di Parma.",
+      "prompt": "Boston è una bella ____.",
       "options": [
-        "più",
-        "meno più",
+        "città",
+        "dopo",
         "tanto"
       ],
-      "answer": "più"
+      "answer": "città",
+      "sourceId": "tat-2972627"
     },
     {
       "type": "gap",
-      "prompt": "È il museo ____ importante d'Italia.",
+      "prompt": "Ho bisogno di un tuo ____.",
       "options": [
-        "più",
-        "il più",
-        "molto più"
+        "abbastanza",
+        "consiglio",
+        "bisogno"
       ],
-      "answer": "più"
+      "answer": "consiglio",
+      "sourceId": "tat-384502"
     },
     {
       "type": "gap",
-      "prompt": "Se vieni, ____ fare una passeggiata. (potere, condizionale)",
+      "prompt": "A quest'ora, c'è un ____ incredibile.",
       "options": [
-        "potresti",
-        "puoi ieri",
-        "potevi"
+        "tanto",
+        "traffico",
+        "sentito"
       ],
-      "answer": "potresti"
+      "answer": "traffico",
+      "sourceId": "tat-4519"
+    },
+    {
+      "type": "gap",
+      "prompt": "Dovresti seguire il ____ del tuo professore.",
+      "options": [
+        "consiglio",
+        "bisogno",
+        "traffico"
+      ],
+      "answer": "consiglio",
+      "sourceId": "tat-376688"
+    },
+    {
+      "type": "gap",
+      "prompt": "È necessario fare così tanto ____?",
+      "options": [
+        "rumore",
+        "dopo",
+        "consiglio"
+      ],
+      "answer": "rumore",
+      "sourceId": "tat-4986353"
+    },
+    {
+      "type": "gap",
+      "prompt": "Questo ____ è molto pericoloso.",
+      "options": [
+        "quartiere",
+        "abbastanza",
+        "bisogno"
+      ],
+      "answer": "quartiere",
+      "sourceId": "tat-5936212"
+    },
+    {
+      "type": "gap",
+      "prompt": "Parigi è la più bella ____ del mondo.",
+      "options": [
+        "rumore",
+        "città",
+        "allora"
+      ],
+      "answer": "città",
+      "sourceId": "tat-995511"
+    },
+    {
+      "type": "gap",
+      "prompt": "Questa ____ è negli Stati Uniti.",
+      "options": [
+        "rumore",
+        "città",
+        "così"
+      ],
+      "answer": "città",
+      "sourceId": "tat-3350865"
     },
     {
       "type": "choice",
-      "prompt": "'I mezzi pubblici' means...",
+      "prompt": "In quale città si ferma dopo l'autobus?",
       "options": [
-        "public transport",
-        "public places",
-        "private cars"
+        "I heard a noise behind me.",
+        "Are there many clubs in your city?",
+        "What town does the bus stop at next?"
       ],
-      "answer": "public transport"
+      "answer": "What town does the bus stop at next?",
+      "sourceId": "tat-3363357"
     },
     {
       "type": "choice",
-      "prompt": "'Secondo me' introduces...",
+      "prompt": "Ho sentito un rumore dietro di me.",
       "options": [
-        "an opinion",
-        "a question",
-        "a time"
+        "Paris is the most beautiful city in the world.",
+        "I heard a noise behind me.",
+        "I often go downtown on Sunday."
       ],
-      "answer": "an opinion"
+      "answer": "I heard a noise behind me.",
+      "sourceId": "tat-381890"
+    },
+    {
+      "type": "choice",
+      "prompt": "Allora, come va la vita nella grande città?",
+      "options": [
+        "Boston is a beautiful city.",
+        "This neighborhood is very dangerous.",
+        "So, how is life in the big city?"
+      ],
+      "answer": "So, how is life in the big city?",
+      "sourceId": "tat-3342738"
+    },
+    {
+      "type": "choice",
+      "prompt": "È necessario fare così tanto rumore?",
+      "options": [
+        "I heard a noise behind me.",
+        "How far is it to the next town?",
+        "Is it necessary to make so much noise?"
+      ],
+      "answer": "Is it necessary to make so much noise?",
+      "sourceId": "tat-4986353"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

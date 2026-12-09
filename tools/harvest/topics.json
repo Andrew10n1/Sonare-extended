@@ -1,0 +1,28 @@
+{"A1": [
+ {"title":"Greetings and introductions","canDo":"Greet, introduce yourself, ask how someone is","keywords":["ciao","buongiorno","buonasera","piacere","chiamo","stai","grazie","prego","scusa","arrivederci","benvenut","salve"]},
+ {"title":"Where are you from?","canDo":"Say where you are from and what you speak","keywords":["italian","tedesc","francese","inglese","american","spagnol","paese","lingua","parli","vengo","nazion"]},
+ {"title":"Numbers and age","canDo":"Numbers, age, phone numbers","keywords":["anni","numero","telefono","età","tre","quattro","cinque","dieci","venti","cento","mille"]},
+ {"title":"Family and people","canDo":"Talk about your family","keywords":["madre","padre","fratell","sorell","famiglia","figli","nonn","marito","moglie","genitori","zio","amic"]},
+ {"title":"Food and drink","canDo":"Order and talk about food and drink","keywords":["caffè","tè","acqua","pane","latte","mangi","bere","ristorante","colazione","cena","pranzo","conto","vino","pasta"]},
+ {"title":"My day","canDo":"Describe your day, tell the time","keywords":["mattina","sera","giorno","sveglio","lavor","dorm","sempre","presto","tardi","ore","pomeriggio","notte"]},
+ {"title":"In the city","canDo":"Ask and give simple directions","keywords":["strada","stazione","destra","sinistra","dov","città","banca","ospedale","piazza","vicin","lontan","autobus","negozio"]},
+ {"title":"Shopping and clothes","canDo":"Buy things, say what you like","keywords":["compr","vestit","scarpe","giacca","camicia","colore","rosso","blu","costa","prezzo","negozio","soldi"]},
+ {"title":"Home","canDo":"Describe your home","keywords":["casa","camera","cucina","bagno","tavolo","letto","finestra","porta","giardino","stanza","appartamento"]},
+ {"title":"Work and study","canDo":"Say what you do for work or study","keywords":["lavor","student","scuola","università","professor","medico","ufficio","studi","lezione","insegnant"]},
+ {"title":"Last weekend","canDo":"Say what you did at the weekend","keywords":["ieri","scorso","domenica","sabato","film","abbiamo","parco","partita","weekend"]},
+ {"title":"Travel and trains","canDo":"Buy a ticket and travel","keywords":["treno","biglietto","aeroporto","aereo","viaggi","valigia","partire","arriv","binario","hotel","albergo"]}
+],
+"A2": [
+ {"title":"Telling what happened","canDo":"Narrate yesterday and last week","keywords":["ieri","settimana scorsa","ho visto","sono andat","siamo","abbiamo","è stato","ho fatto","ho preso"]},
+ {"title":"When I was a child","canDo":"Describe how things used to be","keywords":["quando ero","da piccol","una volta","avevo","abitavo","giocavo","infanzia","allora"]},
+ {"title":"Health","canDo":"Describe symptoms, see a doctor","keywords":["male","medico","dottor","febbre","testa","gola","stomaco","malato","salute","dolore","medicina"]},
+ {"title":"Plans and the future","canDo":"Talk about plans and arrangements","keywords":["domani","prossim","andrò","farò","sarà","avrò","progetto","futuro","vacanz","prenot"]},
+ {"title":"Shopping for food","canDo":"Shop for food, compare prices","keywords":["mercato","frutta","verdura","formaggio","carne","pesce","chilo","fresco","costa","più caro","supermercato"]},
+ {"title":"Eating out","canDo":"Order a full meal, make requests","keywords":["menù","antipasto","dolce","cameriere","tavolo","prenot","ristorante","conto","vorrei","buon appetito"]},
+ {"title":"Hotels and travel","canDo":"Book a room, ask for information","keywords":["albergo","camera","hotel","prenot","notte","chiave","viaggio","turist","stazione","aeroporto"]},
+ {"title":"Weather and seasons","canDo":"Talk about weather and seasons","keywords":["tempo","pioggia","piove","sole","neve","vento","caldo","freddo","estate","inverno","primavera","autunno"]},
+ {"title":"Phone and messages","canDo":"Phone calls and short messages","keywords":["telefon","messaggio","chiam","risponde","pronto","email","scriv","numero","cellulare"]},
+ {"title":"City life","canDo":"Describe your city, give advice","keywords":["città","traffico","quartiere","abit","consigli","dovresti","secondo me","tranquill","rumor"]},
+ {"title":"Free time","canDo":"Talk about free time and media","keywords":["libro","film","musica","tempo libero","sport","calcio","suon","leggere","guarda","serie","concerto"]},
+ {"title":"Little stories","canDo":"Tell short stories and what happened","keywords":["mentre","all'improvviso","finalmente","dopo","poi","perché","però","successo","storia"]}
+]}

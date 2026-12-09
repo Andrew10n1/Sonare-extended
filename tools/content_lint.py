@@ -11,6 +11,38 @@ def level_cfg(root):
     try: return json.load(open(os.path.join(root, "config", "levels.json")))["levels"]
     except Exception: return {}
 
+STATUSES = {"open", "unlicensed"}
+
+def check_provenance(path, unit):
+    """HARD RULE (Andrew, Dec 9 2026): Italian content is human-authored only. Every Italian sentence in a unit must
+    be a verbatim copy of a listed source with URL, licence and licence status. No AI-written learner text."""
+    out = []
+    q = unit.get("quality", {})
+    if q.get("humanAuthored") is not True: out.append(f"{path}: quality.humanAuthored must be true")
+    if unit.get("grammarNote"): out.append(f"{path}: grammarNote text must come from a human source; none allowed until sourced")
+    src = {s.get("id"): s for s in unit.get("sources", [])}
+    if not src: out.append(f"{path}: no sources")
+    for s in src.values():
+        for k in ("id", "type", "url", "text", "licence", "licenceStatus", "retrieved"):
+            if not s.get(k): out.append(f"{path}: source {s.get('id')} missing {k}")
+        if s.get("licenceStatus") not in STATUSES: out.append(f"{path}: source {s.get('id')} licenceStatus must be open or unlicensed")
+        if s.get("type") != "tatoeba" and len(s.get("text", "").split()) > 120:
+            out.append(f"{path}: source {s.get('id')} excerpt too long (short excerpts only)")
+    texts = {s.get("text") for s in src.values()}
+    for line in (unit.get("reading") or {}).get("text", "").split("\n"):
+        if line.strip() and line not in texts: out.append(f"{path}: reading line is not a verbatim source text: {line[:50]}")
+    for i, ex in enumerate(unit.get("exercises", [])):
+        sid = ex.get("sourceId")
+        if sid not in src: out.append(f"{path}: exercise {i} has no valid sourceId"); continue
+        base = ex["prompt"].replace("____", ex["answer"]) if ex.get("type") == "gap" else ex["prompt"]
+        if base != src[sid]["text"]: out.append(f"{path}: exercise {i} text is not the source sentence")
+        if ex.get("type") == "choice" and ex["answer"] != src[sid].get("translation"):
+            out.append(f"{path}: exercise {i} answer is not the source translation")
+    for v in unit.get("vocab", []):
+        if not v.get("source") or v.get("licenceStatus") not in STATUSES: out.append(f"{path}: vocab {v.get('it')} needs source and licenceStatus")
+        if v.get("exampleSourceId") not in src: out.append(f"{path}: vocab {v.get('it')} example not from a listed source")
+    return out
+
 def check_unit(path, unit, lv):
     out = []
     root = path.split("languages/")[0] or "."
@@ -20,9 +52,10 @@ def check_unit(path, unit, lv):
         n = len(text.split())
         lo, hi = cfg["readingWords"]
         if not (lo <= n <= hi): out.append(f"{path}: reading has {n} words, level {lv} allows {lo}-{hi}")
-        if not unit["reading"].get("source") or not unit["reading"].get("licence"):
+        if not unit["reading"].get("source") or not unit["reading"].get("licence") or unit["reading"].get("licenceStatus") not in STATUSES:
             out.append(f"{path}: reading needs source and licence")
         vocab = " ".join(v["it"] if "it" in v else "" for v in unit.get("vocab", [])).lower()
+    out += check_provenance(path, unit)
     for i, ex in enumerate(unit.get("exercises", [])):
         if "answer" not in ex: out.append(f"{path}: exercise {i} has no answer")
         if ex.get("type") in ("choice", "gap") and ex.get("answer") not in ex.get("options", []):

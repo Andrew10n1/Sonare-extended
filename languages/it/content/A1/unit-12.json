@@ -2,177 +2,426 @@
   "id": "it-a1-u12",
   "language": "it",
   "level": "A1",
-  "title": "In treno",
+  "title": "Travel and trains",
   "canDo": "Buy a ticket and travel",
   "vocab": [
     {
-      "it": "il treno",
-      "en": "train"
+      "it": "arrivato",
+      "en": "successful",
+      "example": "Il nostro aereo è arrivato in ritardo.",
+      "exampleEn": "Our plane arrived late.",
+      "exampleSourceId": "tat-6167281",
+      "source": "https://en.wiktionary.org/wiki/arrivato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il biglietto",
-      "en": "ticket"
+      "it": "arrivare",
+      "en": "to arrive, to come, to reach; to come, to be placed",
+      "example": "Potete dirmi come arrivare lì?",
+      "exampleEn": "Could you tell me how to get there?",
+      "exampleSourceId": "tat-762896",
+      "source": "https://en.wiktionary.org/wiki/arrivare#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "andata e ritorno",
-      "en": "return trip"
+      "it": "viaggio",
+      "en": "journey, trip, tour, voyage; travels, travel, travelling/traveling",
+      "example": "Come stai? Hai fatto un buon viaggio?",
+      "exampleEn": "How are you? Did you have a good trip?",
+      "exampleSourceId": "tat-4452",
+      "source": "https://en.wiktionary.org/wiki/viaggio#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "solo andata",
-      "en": "one way"
+      "it": "aereo",
+      "en": "aerial; aeroplane, airplane",
+      "example": "Il nostro aereo è arrivato in ritardo.",
+      "exampleEn": "Our plane arrived late.",
+      "exampleSourceId": "tat-6167281",
+      "source": "https://en.wiktionary.org/wiki/aereo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il binario",
-      "en": "platform, track"
+      "it": "tempo",
+      "en": "time; time, age, period",
+      "example": "Noi siamo arrivati in tempo all'ufficio.",
+      "exampleEn": "We arrived at the office on time.",
+      "exampleSourceId": "tat-1358832",
+      "source": "https://en.wiktionary.org/wiki/tempo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la partenza",
-      "en": "departure"
+      "it": "parte",
+      "en": "part; deal",
+      "example": "A che ora parte il vostro aereo?",
+      "exampleEn": "What time does your plane leave?",
+      "exampleSourceId": "tat-5676374",
+      "source": "https://en.wiktionary.org/wiki/parte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'arrivo",
-      "en": "arrival"
+      "it": "nostro",
+      "en": "our; of ours",
+      "example": "Il nostro aereo è arrivato in ritardo.",
+      "exampleEn": "Our plane arrived late.",
+      "exampleSourceId": "tat-6167281",
+      "source": "https://en.wiktionary.org/wiki/nostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il ritardo",
-      "en": "delay"
+      "it": "soldi",
+      "en": "money",
+      "example": "Avete abbastanza soldi per il viaggio?",
+      "exampleEn": "Do you have enough money for the trip?",
+      "exampleSourceId": "tat-3038999",
+      "source": "https://en.wiktionary.org/wiki/soldi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "vorrei un biglietto per...",
-      "en": "I would like a ticket to..."
+      "it": "mondo",
+      "en": "world; people; society",
+      "example": "La fine del mondo sta arrivando.",
+      "exampleEn": "The end of the world is coming.",
+      "exampleSourceId": "tat-2995139",
+      "source": "https://en.wiktionary.org/wiki/mondo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "a che ora parte?",
-      "en": "what time does it leave?"
+      "it": "fine",
+      "en": "thin; fine",
+      "example": "La fine del mondo sta arrivando.",
+      "exampleEn": "The end of the world is coming.",
+      "exampleSourceId": "tat-2995139",
+      "source": "https://en.wiktionary.org/wiki/fine#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "da quale binario?",
-      "en": "from which platform?"
+      "it": "abbastanza",
+      "en": "enough, sufficiently; quite, fairly",
+      "example": "Avete abbastanza soldi per il viaggio?",
+      "exampleEn": "Do you have enough money for the trip?",
+      "exampleSourceId": "tat-3038999",
+      "source": "https://en.wiktionary.org/wiki/abbastanza#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "posso",
-      "en": "I can"
+      "it": "vostro",
+      "en": "your; plural and polite forms; yours",
+      "example": "A che ora parte il vostro aereo?",
+      "exampleEn": "What time does your plane leave?",
+      "exampleSourceId": "tat-5676374",
+      "source": "https://en.wiktionary.org/wiki/vostro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "devo",
-      "en": "I must"
+      "it": "quanti",
+      "en": "synonym of chi sg: those who",
+      "example": "Quanti anni ha questo aereo?",
+      "exampleEn": "How old is this airplane?",
+      "exampleSourceId": "tat-5180619",
+      "source": "https://en.wiktionary.org/wiki/quanti#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "voglio",
-      "en": "I want"
+      "it": "dirmi",
+      "en": "compound of the infinitive dire with mi",
+      "example": "Potete dirmi come arrivare lì?",
+      "exampleEn": "Could you tell me how to get there?",
+      "exampleSourceId": "tat-762896",
+      "source": "https://en.wiktionary.org/wiki/dirmi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "prima classe",
-      "en": "first class"
-    },
-    {
-      "it": "seconda classe",
-      "en": "second class"
-    },
-    {
-      "it": "quanto costa il biglietto?",
-      "en": "how much is the ticket?"
-    },
-    {
-      "it": "buon viaggio",
-      "en": "have a good trip"
-    },
-    {
-      "it": "il controllore",
-      "en": "ticket inspector"
-    },
-    {
-      "it": "la fermata",
-      "en": "stop"
+      "it": "ritardo",
+      "en": "delay, lag; retardation, retard",
+      "example": "Il nostro aereo è arrivato in ritardo.",
+      "exampleEn": "Our plane arrived late.",
+      "exampleSourceId": "tat-6167281",
+      "source": "https://en.wiktionary.org/wiki/ritardo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "In treno",
-    "text": "Marco: Buongiorno, vorrei un biglietto per Firenze, per favore.\nImpiegata: Solo andata o andata e ritorno?\nMarco: Andata e ritorno. Posso partire domani mattina?\nImpiegata: Certo. C'è un treno alle otto e trenta. Arriva a Firenze alle dieci e dieci.\nMarco: Quanto costa il biglietto in seconda classe?\nImpiegata: Sono trentacinque euro. Il treno parte dal binario quattro.\nMarco: Va bene. Devo cambiare treno?\nImpiegata: No, è diretto. Buon viaggio!",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Travel and trains",
+    "text": "Come stai? Hai fatto un buon viaggio?\nIl nostro aereo è arrivato in ritardo.\nA che ora siete arrivati?\nAvete abbastanza soldi per il viaggio?\nA che ora parte il vostro aereo?\nNoi siamo arrivati in tempo all'ufficio.\nLa fine del mondo sta arrivando.\nPotete dirmi come arrivare lì?\nQuanti anni ha questo aereo?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Modal verbs: volere (voglio), potere (posso), dovere (devo) + infinitive: Voglio partire, posso pagare, devo cambiare.",
-    "structuredInput": [
-      {
-        "prompt": "L'impiegata dice: 'Il treno è diretto.' Marco...",
-        "options": [
-          "non cambia treno",
-          "cambia treno"
-        ],
-        "answer": "non cambia treno"
-      },
-      {
-        "prompt": "Il treno parte dal binario quattro. Marco va al binario...",
-        "options": [
-          "quattro",
-          "otto"
-        ],
-        "answer": "quattro"
-      }
-    ]
+  "translations": {
+    "tat-4452": "How are you? Did you have a good trip?",
+    "tat-6167281": "Our plane arrived late.",
+    "tat-7911003": "What time did you arrive?",
+    "tat-3038999": "Do you have enough money for the trip?",
+    "tat-5676374": "What time does your plane leave?",
+    "tat-1358832": "We arrived at the office on time.",
+    "tat-2995139": "The end of the world is coming.",
+    "tat-762896": "Could you tell me how to get there?",
+    "tat-5180619": "How old is this airplane?"
   },
+  "sources": [
+    {
+      "id": "tat-4452",
+      "type": "tatoeba",
+      "text": "Come stai? Hai fatto un buon viaggio?",
+      "translation": "How are you? Did you have a good trip?",
+      "url": "https://tatoeba.org/en/sentences/show/4452",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1716"
+    },
+    {
+      "id": "tat-6167281",
+      "type": "tatoeba",
+      "text": "Il nostro aereo è arrivato in ritardo.",
+      "translation": "Our plane arrived late.",
+      "url": "https://tatoeba.org/en/sentences/show/6167281",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/6213489"
+    },
+    {
+      "id": "tat-7911003",
+      "type": "tatoeba",
+      "text": "A che ora siete arrivati?",
+      "translation": "What time did you arrive?",
+      "url": "https://tatoeba.org/en/sentences/show/7911003",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/7942938"
+    },
+    {
+      "id": "tat-3038999",
+      "type": "tatoeba",
+      "text": "Avete abbastanza soldi per il viaggio?",
+      "translation": "Do you have enough money for the trip?",
+      "url": "https://tatoeba.org/en/sentences/show/3038999",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1341112"
+    },
+    {
+      "id": "tat-5676374",
+      "type": "tatoeba",
+      "text": "A che ora parte il vostro aereo?",
+      "translation": "What time does your plane leave?",
+      "url": "https://tatoeba.org/en/sentences/show/5676374",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/503849"
+    },
+    {
+      "id": "tat-1358832",
+      "type": "tatoeba",
+      "text": "Noi siamo arrivati in tempo all'ufficio.",
+      "translation": "We arrived at the office on time.",
+      "url": "https://tatoeba.org/en/sentences/show/1358832",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/64909"
+    },
+    {
+      "id": "tat-2995139",
+      "type": "tatoeba",
+      "text": "La fine del mondo sta arrivando.",
+      "translation": "The end of the world is coming.",
+      "url": "https://tatoeba.org/en/sentences/show/2995139",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1531046"
+    },
+    {
+      "id": "tat-762896",
+      "type": "tatoeba",
+      "text": "Potete dirmi come arrivare lì?",
+      "translation": "Could you tell me how to get there?",
+      "url": "https://tatoeba.org/en/sentences/show/762896",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/50888"
+    },
+    {
+      "id": "tat-5180619",
+      "type": "tatoeba",
+      "text": "Quanti anni ha questo aereo?",
+      "translation": "How old is this airplane?",
+      "url": "https://tatoeba.org/en/sentences/show/5180619",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5029267"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'Solo andata' means...",
+      "type": "gap",
+      "prompt": "Come stai? Hai fatto un buon ____?",
       "options": [
-        "one way",
-        "return",
-        "first class"
+        "arrivato",
+        "arrivare",
+        "viaggio"
       ],
-      "answer": "one way"
-    },
-    {
-      "type": "choice",
-      "prompt": "Ask for a ticket to Rome:",
-      "options": [
-        "Vorrei un biglietto per Roma.",
-        "Io sono Roma.",
-        "Ho Roma treno."
-      ],
-      "answer": "Vorrei un biglietto per Roma."
+      "answer": "viaggio",
+      "sourceId": "tat-4452"
     },
     {
       "type": "gap",
-      "prompt": "A che ora ____ il treno?",
+      "prompt": "Il nostro aereo è ____ in ritardo.",
+      "options": [
+        "arrivato",
+        "aereo",
+        "ritardo"
+      ],
+      "answer": "arrivato",
+      "sourceId": "tat-6167281"
+    },
+    {
+      "type": "gap",
+      "prompt": "Avete abbastanza soldi per il ____?",
+      "options": [
+        "soldi",
+        "dirmi",
+        "viaggio"
+      ],
+      "answer": "viaggio",
+      "sourceId": "tat-3038999"
+    },
+    {
+      "type": "gap",
+      "prompt": "A che ora parte il vostro ____?",
+      "options": [
+        "viaggio",
+        "aereo",
+        "fine"
+      ],
+      "answer": "aereo",
+      "sourceId": "tat-5676374"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi siamo arrivati in ____ all'ufficio.",
       "options": [
         "parte",
-        "partire",
-        "parto"
+        "tempo",
+        "fine"
       ],
-      "answer": "parte"
+      "answer": "tempo",
+      "sourceId": "tat-1358832"
     },
     {
       "type": "gap",
-      "prompt": "Io ____ partire domani.",
+      "prompt": "La fine del ____ sta arrivando.",
       "options": [
-        "voglio",
-        "vuole",
-        "volere"
+        "mondo",
+        "arrivato",
+        "parte"
       ],
-      "answer": "voglio"
+      "answer": "mondo",
+      "sourceId": "tat-2995139"
     },
     {
       "type": "gap",
-      "prompt": "Non ____ pagare con la carta?",
+      "prompt": "Potete dirmi come ____ lì?",
       "options": [
-        "posso",
-        "puoi io",
-        "potere"
+        "soldi",
+        "dirmi",
+        "arrivare"
       ],
-      "answer": "posso"
+      "answer": "arrivare",
+      "sourceId": "tat-762896"
+    },
+    {
+      "type": "gap",
+      "prompt": "Quanti anni ha questo ____?",
+      "options": [
+        "aereo",
+        "fine",
+        "vostro"
+      ],
+      "answer": "aereo",
+      "sourceId": "tat-5180619"
     },
     {
       "type": "choice",
-      "prompt": "'Il ritardo' means...",
+      "prompt": "Potete dirmi come arrivare lì?",
       "options": [
-        "the delay",
-        "the arrival",
-        "the stop"
+        "What time does your plane leave?",
+        "Could you tell me how to get there?",
+        "Our plane arrived late."
       ],
-      "answer": "the delay"
+      "answer": "Could you tell me how to get there?",
+      "sourceId": "tat-762896"
+    },
+    {
+      "type": "choice",
+      "prompt": "A che ora siete arrivati?",
+      "options": [
+        "What time did you arrive?",
+        "Our plane arrived late.",
+        "How are you? Did you have a good trip?"
+      ],
+      "answer": "What time did you arrive?",
+      "sourceId": "tat-7911003"
+    },
+    {
+      "type": "choice",
+      "prompt": "Noi siamo arrivati in tempo all'ufficio.",
+      "options": [
+        "We arrived at the office on time.",
+        "Do you have enough money for the trip?",
+        "How old is this airplane?"
+      ],
+      "answer": "We arrived at the office on time.",
+      "sourceId": "tat-1358832"
+    },
+    {
+      "type": "choice",
+      "prompt": "Avete abbastanza soldi per il viaggio?",
+      "options": [
+        "Do you have enough money for the trip?",
+        "How are you? Did you have a good trip?",
+        "Could you tell me how to get there?"
+      ],
+      "answer": "Do you have enough money for the trip?",
+      "sourceId": "tat-3038999"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

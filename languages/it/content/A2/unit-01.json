@@ -2,194 +2,651 @@
   "id": "it-a2-u01",
   "language": "it",
   "level": "A2",
-  "title": "Un weekend a Roma",
+  "title": "Telling what happened",
   "canDo": "Narrate yesterday and last week",
   "vocab": [
     {
-      "it": "sono andato/a",
-      "en": "I went"
+      "it": "ieri",
+      "en": "yesterday",
+      "example": "Ti è piaciuto il film che abbiamo visto ieri?",
+      "exampleEn": "Did you like the movie we watched yesterday?",
+      "exampleSourceId": "tat-5475801",
+      "source": "https://en.wiktionary.org/wiki/ieri#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono arrivato/a",
-      "en": "I arrived"
+      "it": "qualcosa",
+      "en": "something; anything",
+      "example": "Noi abbiamo qualcosa in comune.",
+      "exampleEn": "We have something in common.",
+      "exampleSourceId": "tat-2347127",
+      "source": "https://en.wiktionary.org/wiki/qualcosa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono tornato/a",
-      "en": "I came back"
+      "it": "così",
+      "en": "so; like this/that",
+      "example": "Perché eri così occupato ieri?",
+      "exampleEn": "Why were you so busy yesterday?",
+      "exampleSourceId": "tat-7859982",
+      "source": "https://en.wiktionary.org/wiki/cos%C3%AC#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono partito/a",
-      "en": "I left"
+      "it": "casa",
+      "en": "house; home",
+      "example": "Abbiamo venduto la nostra casa ieri.",
+      "exampleEn": "We sold our house yesterday.",
+      "exampleSourceId": "tat-10126354",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "sono stato/a",
-      "en": "I was"
+      "it": "dove",
+      "en": "where; where, whereabouts",
+      "example": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "exampleEn": "Where can we find what we need?",
+      "exampleSourceId": "tat-4602205",
+      "source": "https://en.wiktionary.org/wiki/dove#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho visto",
-      "en": "I saw"
+      "it": "tempo",
+      "en": "time; time, age, period",
+      "example": "Noi siamo arrivati in tempo all'ufficio.",
+      "exampleEn": "We arrived at the office on time.",
+      "exampleSourceId": "tat-1358832",
+      "source": "https://en.wiktionary.org/wiki/tempo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho preso",
-      "en": "I took"
+      "it": "visto",
+      "en": "visa",
+      "example": "Ti è piaciuto il film che abbiamo visto ieri?",
+      "exampleEn": "Did you like the movie we watched yesterday?",
+      "exampleSourceId": "tat-5475801",
+      "source": "https://en.wiktionary.org/wiki/visto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho fatto",
-      "en": "I did, made"
+      "it": "lavoro",
+      "en": "work; labour/labor",
+      "example": "Abbiamo fatto un buon lavoro.",
+      "exampleEn": "We did a good job.",
+      "exampleSourceId": "tat-4888147",
+      "source": "https://en.wiktionary.org/wiki/lavoro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho scritto",
-      "en": "I wrote"
+      "it": "volta",
+      "en": "time, instance, occasion; turn",
+      "example": "Una volta ogni tanto siamo d'accordo.",
+      "exampleEn": "We agree from time to time.",
+      "exampleSourceId": "tat-1334612",
+      "source": "https://en.wiktionary.org/wiki/volta#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho letto",
-      "en": "I read"
+      "it": "uomo",
+      "en": "person, man",
+      "example": "Ha visto un uomo alto ieri.",
+      "exampleEn": "She saw a tall man yesterday.",
+      "exampleSourceId": "tat-384861",
+      "source": "https://en.wiktionary.org/wiki/uomo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho bevuto",
-      "en": "I drank"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "exampleEn": "Where can we find what we need?",
+      "exampleSourceId": "tat-4602205",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho aperto",
-      "en": "I opened"
+      "it": "ogni",
+      "en": "each, every",
+      "example": "Una volta ogni tanto siamo d'accordo.",
+      "exampleEn": "We agree from time to time.",
+      "exampleSourceId": "tat-1334612",
+      "source": "https://en.wiktionary.org/wiki/ogni#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il museo",
-      "en": "museum"
+      "it": "tanto",
+      "en": "so much; so many; much; many",
+      "example": "Una volta ogni tanto siamo d'accordo.",
+      "exampleEn": "We agree from time to time.",
+      "exampleSourceId": "tat-1334612",
+      "source": "https://en.wiktionary.org/wiki/tanto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la chiesa",
-      "en": "church"
+      "it": "sulla",
+      "en": "plant of the genus Sulla, particularly Sulla coronaria.",
+      "example": "Noi siamo tutte sulla stessa barca.",
+      "exampleEn": "We're all in the same boat.",
+      "exampleSourceId": "tat-2506973",
+      "source": "https://en.wiktionary.org/wiki/sulla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il viaggio",
-      "en": "trip"
+      "it": "grande",
+      "en": "really; great!",
+      "example": "Ho preso un pesce grande ieri.",
+      "exampleEn": "I caught a big fish yesterday.",
+      "exampleSourceId": "tat-1268759",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la settimana scorsa",
-      "en": "last week"
+      "it": "sapere",
+      "en": "to know; to be able to, can, could",
+      "example": "Abbiamo bisogno di sapere cosa succede.",
+      "exampleEn": "We need to know what's going on.",
+      "exampleSourceId": "tat-5552803",
+      "source": "https://en.wiktionary.org/wiki/sapere#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "due giorni fa",
-      "en": "two days ago"
+      "it": "preso",
+      "en": "busy, taken up, preoccupied; taken, occupied",
+      "example": "Ho preso un pesce grande ieri.",
+      "exampleEn": "I caught a big fish yesterday.",
+      "exampleSourceId": "tat-1268759",
+      "source": "https://en.wiktionary.org/wiki/preso#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "all'inizio",
-      "en": "at the beginning"
-    },
-    {
-      "it": "alla fine",
-      "en": "in the end"
-    },
-    {
-      "it": "purtroppo",
-      "en": "unfortunately"
-    },
-    {
-      "it": "per fortuna",
-      "en": "luckily"
-    },
-    {
-      "it": "perdere",
-      "en": "to lose, miss"
+      "it": "tuoi",
+      "en": "\"your parents\"",
+      "example": "Ho incontrato i tuoi genitori ieri.",
+      "exampleEn": "I met your parents yesterday.",
+      "exampleSourceId": "tat-377195",
+      "source": "https://en.wiktionary.org/wiki/tuoi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Un weekend a Roma",
-    "text": "La settimana scorsa sono andata a Roma con la mia amica Giulia. Siamo partite venerdì sera con il treno e siamo arrivate in albergo a mezzanotte. Il sabato mattina ci siamo alzate presto, abbiamo fatto colazione e abbiamo preso la metropolitana fino al Colosseo. Abbiamo visto il Foro Romano e poi abbiamo mangiato una pizza in una piccola trattoria. Nel pomeriggio siamo state al museo, ma purtroppo abbiamo perso un'ora in fila. La sera abbiamo fatto una lunga passeggiata in centro e abbiamo bevuto un caffè vicino alla fontana di Trevi. Domenica ho scritto una cartolina a mia madre e poi siamo tornate a casa. Per fortuna il tempo è stato bellissimo e il viaggio è stato tranquillo. Alla fine eravamo stanche, ma molto contente.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Telling what happened",
+    "text": "Ti è piaciuto il film che abbiamo visto ieri?\nIeri sera siamo andati al teatro.\nFaceva molto freddo ieri mattina.\nAbbiamo venduto la nostra casa ieri.\nNoi abbiamo avuto molta pioggia ieri.\nÈ partito per Londra ieri l'altro.\nNoi siamo i suoi figli.\nAbbiamo fatto un buon lavoro.\nNoi siamo arrivati in tempo all'ufficio.\nNoi siamo tutte sulla stessa barca.\nNoi siamo marito e moglie.\nHo comprato un libro ieri.\nHo incontrato i tuoi genitori ieri.\nIo ho bevuto della birra ieri sera.\nNoi siamo fratello e sorella.\nDove possiamo trovare ciò di cui abbiamo bisogno?\nPerché eri così occupato ieri?\nHa visto un uomo alto ieri.\nEravate al cinema ieri sera?\nNoi abbiamo tutto sotto controllo.\nHo preso un pesce grande ieri.\nNoi abbiamo qualcosa in comune.\nAbbiamo bisogno di sapere cosa succede.\nUna volta ogni tanto siamo d'accordo.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Passato prossimo: verbs of movement and state take essere and agree with the subject (sono andata, siamo partite); most others take avere (ho visto). Irregular participles: fatto, preso, scritto, letto, aperto, bevuto.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'Siamo partite venerdì sera.' Chi è partita?",
-        "options": [
-          "Giulia e l'autrice",
-          "solo la madre"
-        ],
-        "answer": "Giulia e l'autrice"
-      },
-      {
-        "prompt": "Il testo dice: 'Abbiamo perso un'ora in fila.' Dove?",
-        "options": [
-          "al museo",
-          "in albergo"
-        ],
-        "answer": "al museo"
-      }
-    ]
+  "translations": {
+    "tat-5475801": "Did you like the movie we watched yesterday?",
+    "tat-3262166": "Last night, we went to the theater.",
+    "tat-409901": "It was very cold yesterday morning.",
+    "tat-10126354": "We sold our house yesterday.",
+    "tat-5454703": "We had a lot of rain yesterday.",
+    "tat-425881": "He departed for London the day before yesterday.",
+    "tat-373763": "We are his sons.",
+    "tat-4888147": "We did a good job.",
+    "tat-1358832": "We arrived at the office on time.",
+    "tat-2506973": "We're all in the same boat.",
+    "tat-2983601": "We are husband and wife.",
+    "tat-758467": "I bought a book yesterday.",
+    "tat-377195": "I met your parents yesterday.",
+    "tat-7724851": "I drank beer last night.",
+    "tat-1803063": "We're brother and sister.",
+    "tat-4602205": "Where can we find what we need?",
+    "tat-7859982": "Why were you so busy yesterday?",
+    "tat-384861": "She saw a tall man yesterday.",
+    "tat-5240272": "Were you at the cinema last night?",
+    "tat-1689096": "We have everything under control.",
+    "tat-1268759": "I caught a big fish yesterday.",
+    "tat-2347127": "We have something in common.",
+    "tat-5552803": "We need to know what's going on.",
+    "tat-1334612": "We agree from time to time."
   },
+  "sources": [
+    {
+      "id": "tat-5475801",
+      "type": "tatoeba",
+      "text": "Ti è piaciuto il film che abbiamo visto ieri?",
+      "translation": "Did you like the movie we watched yesterday?",
+      "url": "https://tatoeba.org/en/sentences/show/5475801",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4064460"
+    },
+    {
+      "id": "tat-3262166",
+      "type": "tatoeba",
+      "text": "Ieri sera siamo andati al teatro.",
+      "translation": "Last night, we went to the theater.",
+      "url": "https://tatoeba.org/en/sentences/show/3262166",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3260212"
+    },
+    {
+      "id": "tat-409901",
+      "type": "tatoeba",
+      "text": "Faceva molto freddo ieri mattina.",
+      "translation": "It was very cold yesterday morning.",
+      "url": "https://tatoeba.org/en/sentences/show/409901",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/244455"
+    },
+    {
+      "id": "tat-10126354",
+      "type": "tatoeba",
+      "text": "Abbiamo venduto la nostra casa ieri.",
+      "translation": "We sold our house yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/10126354",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/10126323"
+    },
+    {
+      "id": "tat-5454703",
+      "type": "tatoeba",
+      "text": "Noi abbiamo avuto molta pioggia ieri.",
+      "translation": "We had a lot of rain yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/5454703",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/244399"
+    },
+    {
+      "id": "tat-425881",
+      "type": "tatoeba",
+      "text": "È partito per Londra ieri l'altro.",
+      "translation": "He departed for London the day before yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/425881",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/64965"
+    },
+    {
+      "id": "tat-373763",
+      "type": "tatoeba",
+      "text": "Noi siamo i suoi figli.",
+      "translation": "We are his sons.",
+      "url": "https://tatoeba.org/en/sentences/show/373763",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/247784"
+    },
+    {
+      "id": "tat-4888147",
+      "type": "tatoeba",
+      "text": "Abbiamo fatto un buon lavoro.",
+      "translation": "We did a good job.",
+      "url": "https://tatoeba.org/en/sentences/show/4888147",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4887834"
+    },
+    {
+      "id": "tat-1358832",
+      "type": "tatoeba",
+      "text": "Noi siamo arrivati in tempo all'ufficio.",
+      "translation": "We arrived at the office on time.",
+      "url": "https://tatoeba.org/en/sentences/show/1358832",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/64909"
+    },
+    {
+      "id": "tat-2506973",
+      "type": "tatoeba",
+      "text": "Noi siamo tutte sulla stessa barca.",
+      "translation": "We're all in the same boat.",
+      "url": "https://tatoeba.org/en/sentences/show/2506973",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2163047"
+    },
+    {
+      "id": "tat-2983601",
+      "type": "tatoeba",
+      "text": "Noi siamo marito e moglie.",
+      "translation": "We are husband and wife.",
+      "url": "https://tatoeba.org/en/sentences/show/2983601",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/263263"
+    },
+    {
+      "id": "tat-758467",
+      "type": "tatoeba",
+      "text": "Ho comprato un libro ieri.",
+      "translation": "I bought a book yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/758467",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/244674"
+    },
+    {
+      "id": "tat-377195",
+      "type": "tatoeba",
+      "text": "Ho incontrato i tuoi genitori ieri.",
+      "translation": "I met your parents yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/377195",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/63320"
+    },
+    {
+      "id": "tat-7724851",
+      "type": "tatoeba",
+      "text": "Io ho bevuto della birra ieri sera.",
+      "translation": "I drank beer last night.",
+      "url": "https://tatoeba.org/en/sentences/show/7724851",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/244761"
+    },
+    {
+      "id": "tat-1803063",
+      "type": "tatoeba",
+      "text": "Noi siamo fratello e sorella.",
+      "translation": "We're brother and sister.",
+      "url": "https://tatoeba.org/en/sentences/show/1803063",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2545074"
+    },
+    {
+      "id": "tat-4602205",
+      "type": "tatoeba",
+      "text": "Dove possiamo trovare ciò di cui abbiamo bisogno?",
+      "translation": "Where can we find what we need?",
+      "url": "https://tatoeba.org/en/sentences/show/4602205",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3737668"
+    },
+    {
+      "id": "tat-7859982",
+      "type": "tatoeba",
+      "text": "Perché eri così occupato ieri?",
+      "translation": "Why were you so busy yesterday?",
+      "url": "https://tatoeba.org/en/sentences/show/7859982",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/4011800"
+    },
+    {
+      "id": "tat-384861",
+      "type": "tatoeba",
+      "text": "Ha visto un uomo alto ieri.",
+      "translation": "She saw a tall man yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/384861",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/310734"
+    },
+    {
+      "id": "tat-5240272",
+      "type": "tatoeba",
+      "text": "Eravate al cinema ieri sera?",
+      "translation": "Were you at the cinema last night?",
+      "url": "https://tatoeba.org/en/sentences/show/5240272",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2182743"
+    },
+    {
+      "id": "tat-1689096",
+      "type": "tatoeba",
+      "text": "Noi abbiamo tutto sotto controllo.",
+      "translation": "We have everything under control.",
+      "url": "https://tatoeba.org/en/sentences/show/1689096",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1689094"
+    },
+    {
+      "id": "tat-1268759",
+      "type": "tatoeba",
+      "text": "Ho preso un pesce grande ieri.",
+      "translation": "I caught a big fish yesterday.",
+      "url": "https://tatoeba.org/en/sentences/show/1268759",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/257790"
+    },
+    {
+      "id": "tat-2347127",
+      "type": "tatoeba",
+      "text": "Noi abbiamo qualcosa in comune.",
+      "translation": "We have something in common.",
+      "url": "https://tatoeba.org/en/sentences/show/2347127",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2064769"
+    },
+    {
+      "id": "tat-5552803",
+      "type": "tatoeba",
+      "text": "Abbiamo bisogno di sapere cosa succede.",
+      "translation": "We need to know what's going on.",
+      "url": "https://tatoeba.org/en/sentences/show/5552803",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/5548477"
+    },
+    {
+      "id": "tat-1334612",
+      "type": "tatoeba",
+      "text": "Una volta ogni tanto siamo d'accordo.",
+      "translation": "We agree from time to time.",
+      "url": "https://tatoeba.org/en/sentences/show/1334612",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1360047"
+    }
+  ],
   "exercises": [
     {
+      "type": "gap",
+      "prompt": "Ti è piaciuto il film che abbiamo visto ____?",
+      "options": [
+        "preso",
+        "bisogno",
+        "ieri"
+      ],
+      "answer": "ieri",
+      "sourceId": "tat-5475801"
+    },
+    {
+      "type": "gap",
+      "prompt": "____ sera siamo andati al teatro.",
+      "options": [
+        "Ieri",
+        "Lavoro",
+        "Preso"
+      ],
+      "answer": "Ieri",
+      "sourceId": "tat-3262166"
+    },
+    {
+      "type": "gap",
+      "prompt": "Faceva molto freddo ____ mattina.",
+      "options": [
+        "ieri",
+        "casa",
+        "tempo"
+      ],
+      "answer": "ieri",
+      "sourceId": "tat-409901"
+    },
+    {
+      "type": "gap",
+      "prompt": "Abbiamo venduto la nostra casa ____.",
+      "options": [
+        "ogni",
+        "casa",
+        "ieri"
+      ],
+      "answer": "ieri",
+      "sourceId": "tat-10126354"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi abbiamo avuto molta pioggia ____.",
+      "options": [
+        "tempo",
+        "volta",
+        "ieri"
+      ],
+      "answer": "ieri",
+      "sourceId": "tat-5454703"
+    },
+    {
+      "type": "gap",
+      "prompt": "È partito per Londra ____ l'altro.",
+      "options": [
+        "ogni",
+        "volta",
+        "ieri"
+      ],
+      "answer": "ieri",
+      "sourceId": "tat-425881"
+    },
+    {
+      "type": "gap",
+      "prompt": "Abbiamo fatto un buon ____.",
+      "options": [
+        "sapere",
+        "lavoro",
+        "casa"
+      ],
+      "answer": "lavoro",
+      "sourceId": "tat-4888147"
+    },
+    {
+      "type": "gap",
+      "prompt": "Noi siamo arrivati in ____ all'ufficio.",
+      "options": [
+        "qualcosa",
+        "tempo",
+        "visto"
+      ],
+      "answer": "tempo",
+      "sourceId": "tat-1358832"
+    },
+    {
       "type": "choice",
-      "prompt": "Which auxiliary: 'Io ____ andata a Roma.'",
+      "prompt": "Perché eri così occupato ieri?",
       "options": [
-        "sono",
-        "ho"
+        "We have everything under control.",
+        "Why were you so busy yesterday?",
+        "I drank beer last night."
       ],
-      "answer": "sono"
-    },
-    {
-      "type": "gap",
-      "prompt": "Ieri ____ una pizza.",
-      "options": [
-        "ho mangiato",
-        "sono mangiato",
-        "mangio"
-      ],
-      "answer": "ho mangiato"
-    },
-    {
-      "type": "gap",
-      "prompt": "Noi ____ arrivate a mezzanotte.",
-      "options": [
-        "siamo",
-        "abbiamo",
-        "sono"
-      ],
-      "answer": "siamo"
-    },
-    {
-      "type": "gap",
-      "prompt": "Ho ____ una cartolina. (scrivere)",
-      "options": [
-        "scritto",
-        "scrivuto",
-        "scritta"
-      ],
-      "answer": "scritto"
-    },
-    {
-      "type": "gap",
-      "prompt": "Che cosa hai ____ ? (fare)",
-      "options": [
-        "fatto",
-        "fato",
-        "facciuto"
-      ],
-      "answer": "fatto"
+      "answer": "Why were you so busy yesterday?",
+      "sourceId": "tat-7859982"
     },
     {
       "type": "choice",
-      "prompt": "'Per fortuna' means...",
+      "prompt": "Ho incontrato i tuoi genitori ieri.",
       "options": [
-        "luckily",
-        "unfortunately",
-        "in the end"
+        "I met your parents yesterday.",
+        "We have something in common.",
+        "We're all in the same boat."
       ],
-      "answer": "luckily"
+      "answer": "I met your parents yesterday.",
+      "sourceId": "tat-377195"
     },
     {
       "type": "choice",
-      "prompt": "'Due giorni fa' means...",
+      "prompt": "Noi siamo i suoi figli.",
       "options": [
-        "two days ago",
-        "in two days",
-        "every two days"
+        "She saw a tall man yesterday.",
+        "We have something in common.",
+        "We are his sons."
       ],
-      "answer": "two days ago"
+      "answer": "We are his sons.",
+      "sourceId": "tat-373763"
+    },
+    {
+      "type": "choice",
+      "prompt": "Noi siamo arrivati in tempo all'ufficio.",
+      "options": [
+        "I bought a book yesterday.",
+        "She saw a tall man yesterday.",
+        "We arrived at the office on time."
+      ],
+      "answer": "We arrived at the office on time.",
+      "sourceId": "tat-1358832"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

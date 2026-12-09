@@ -2,177 +2,651 @@
   "id": "it-a2-u03",
   "language": "it",
   "level": "A2",
-  "title": "Dal medico",
+  "title": "Health",
   "canDo": "Describe symptoms, see a doctor",
   "vocab": [
     {
-      "it": "la testa",
-      "en": "head"
+      "it": "male",
+      "en": "badly, wrongly; evil, harm",
+      "example": "Mi fa male la testa.",
+      "exampleEn": "I have a headache.",
+      "exampleSourceId": "tat-4448",
+      "source": "https://en.wiktionary.org/wiki/male#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la gola",
-      "en": "throat"
+      "it": "testa",
+      "en": "head; obverse",
+      "example": "Mi fa male la testa.",
+      "exampleEn": "I have a headache.",
+      "exampleSourceId": "tat-4448",
+      "source": "https://en.wiktionary.org/wiki/testa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "lo stomaco",
-      "en": "stomach"
+      "it": "dottore",
+      "en": "doctor; doctor, graduate, Mr",
+      "example": "Dottore, ho male allo stomaco.",
+      "exampleEn": "Doctor, my stomach hurts.",
+      "exampleSourceId": "tat-1129018",
+      "source": "https://en.wiktionary.org/wiki/dottore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la schiena",
-      "en": "back"
+      "it": "medico",
+      "en": "medical; doctor, physician",
+      "example": "Suo padre è un medico?",
+      "exampleEn": "Is his father a doctor?",
+      "exampleSourceId": "tat-608992",
+      "source": "https://en.wiktionary.org/wiki/medico#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il braccio",
-      "en": "arm"
+      "it": "dolore",
+      "en": "ache, pain; sorrow, grief",
+      "example": "Il mio cuore era pieno di dolore.",
+      "exampleEn": "My heart was filled with sorrow.",
+      "exampleSourceId": "tat-3540271",
+      "source": "https://en.wiktionary.org/wiki/dolore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la gamba",
-      "en": "leg"
+      "it": "salute",
+      "en": "health, wellbeing; cheers!",
+      "example": "Mangiare troppo fa male alla salute.",
+      "exampleEn": "Eating too much is bad for your health.",
+      "exampleSourceId": "tat-2230879",
+      "source": "https://en.wiktionary.org/wiki/salute#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "mi fa male",
-      "en": "it hurts"
+      "it": "malato",
+      "en": "ill, sick, unwell, affected, sore; diseased",
+      "example": "La settimana scorsa era malato.",
+      "exampleEn": "He was sick last week.",
+      "exampleSourceId": "tat-631605",
+      "source": "https://en.wiktionary.org/wiki/malato#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho mal di testa",
-      "en": "I have a headache"
+      "it": "medicina",
+      "en": "medicine",
+      "example": "Il dottore gli ha dato la medicina.",
+      "exampleEn": "The doctor gave him the medicine.",
+      "exampleSourceId": "tat-2975123",
+      "source": "https://en.wiktionary.org/wiki/medicina#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho la febbre",
-      "en": "I have a fever"
+      "it": "gola",
+      "en": "throat; gluttony",
+      "example": "Mi fa male la gola.",
+      "exampleEn": "My throat hurts.",
+      "exampleSourceId": "tat-3256379",
+      "source": "https://en.wiktionary.org/wiki/gola#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "ho la tosse",
-      "en": "I have a cough"
+      "it": "stomaco",
+      "en": "stomach, tummy",
+      "example": "Dottore, ho male allo stomaco.",
+      "exampleEn": "Doctor, my stomach hurts.",
+      "exampleSourceId": "tat-1129018",
+      "source": "https://en.wiktionary.org/wiki/stomaco#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "il raffreddore",
-      "en": "cold"
+      "it": "qualcosa",
+      "en": "something; anything",
+      "example": "Ha qualcosa per fare passare il mal di testa?",
+      "exampleEn": "Do you have anything to relieve a headache?",
+      "exampleSourceId": "tat-2481871",
+      "source": "https://en.wiktionary.org/wiki/qualcosa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "stare male",
-      "en": "to feel ill"
+      "it": "ancora",
+      "en": "still; again",
+      "example": "Mi fanno ancora male le gambe.",
+      "exampleEn": "My legs still hurt.",
+      "exampleSourceId": "tat-2268811",
+      "source": "https://en.wiktionary.org/wiki/ancora#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la medicina",
-      "en": "medicine"
+      "it": "casa",
+      "en": "house; home",
+      "example": "C'è un medico nella casa?",
+      "exampleEn": "Is there a doctor in the house?",
+      "exampleSourceId": "tat-1350667",
+      "source": "https://en.wiktionary.org/wiki/casa#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la ricetta",
-      "en": "prescription"
+      "it": "parte",
+      "en": "part; deal",
+      "example": "La testa è una parte del corpo umano.",
+      "exampleEn": "The head is a part of the human body.",
+      "exampleSourceId": "tat-2687339",
+      "source": "https://en.wiktionary.org/wiki/parte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'appuntamento",
-      "en": "appointment"
+      "it": "padre",
+      "en": "father; God; also, the first person of the Holy Trinity",
+      "example": "Suo padre è un medico?",
+      "exampleEn": "Is his father a doctor?",
+      "exampleSourceId": "tat-608992",
+      "source": "https://en.wiktionary.org/wiki/padre#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "riposarsi",
-      "en": "to rest"
+      "it": "bisogno",
+      "en": "need; excrement, faeces",
+      "example": "Avevano bisogno di un medico.",
+      "exampleEn": "They needed a doctor.",
+      "exampleSourceId": "tat-5470368",
+      "source": "https://en.wiktionary.org/wiki/bisogno#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "bere molta acqua",
-      "en": "drink plenty of water"
+      "it": "troppo",
+      "en": "too much, too many; too much",
+      "example": "Mangiare troppo fa male alla salute.",
+      "exampleEn": "Eating too much is bad for your health.",
+      "exampleSourceId": "tat-2230879",
+      "source": "https://en.wiktionary.org/wiki/troppo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "prenda",
-      "en": "take (formal)"
-    },
-    {
-      "it": "due volte al giorno",
-      "en": "twice a day"
-    },
-    {
-      "it": "guarire",
-      "en": "to recover"
+      "it": "favore",
+      "en": "favour/favor",
+      "example": "Chiama un dottore, per favore.",
+      "exampleEn": "Please call in a doctor.",
+      "exampleSourceId": "tat-5563893",
+      "source": "https://en.wiktionary.org/wiki/favore#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Dal medico",
-    "text": "Paolo: Buongiorno, dottoressa. Sto male da tre giorni.\nDottoressa: Buongiorno. Che cosa sente?\nPaolo: Ho mal di gola e la tosse. Ieri sera avevo anche la febbre, trentotto e mezzo. Mi fa male anche la testa e sono molto stanco.\nDottoressa: Apra la bocca, per favore. Sì, la gola è rossa. Non è niente di grave, è un forte raffreddore.\nPaolo: Devo prendere delle medicine?\nDottoressa: Prenda questa medicina due volte al giorno, dopo i pasti. Beva molta acqua e si riposi per qualche giorno. Non vada al lavoro fino a lunedì.\nPaolo: Grazie, dottoressa. Quando guarisco?\nDottoressa: Tra quattro o cinque giorni starà meglio. Se la febbre non passa, torni da me.\nPaolo: Posso fare sport questa settimana?\nDottoressa: No, meglio di no. Stia a casa, mangi bene e dorma molto. Quando la febbre sarà passata, potrà tornare a correre piano.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Health",
+    "text": "Mi fa male la testa.\nMi fa male la gola.\nSuo padre è un medico?\nDottore, ho male allo stomaco.\nMangiare troppo fa male alla salute.\nIl dottore gli ha dato la medicina.\nLa settimana scorsa era malato.\nIl mio cuore era pieno di dolore.\nMi fanno ancora male le gambe.\nCome vi siete fatti male?\nC'è un medico nella casa?\nLui sembra di buona salute.\nChiama un dottore, per favore.\nLui ha abbandonato la speranza di diventare dottore.\nSuo fratello è un dottore molto capace.\nAvevano bisogno di un medico.\nHa qualcosa per fare passare il mal di testa?\nAvevo un terribile mal di stomaco.\nQuale occhio ti fa male?\nLa testa è una parte del corpo umano.\nCredevo che fosse un dottore.\nQuesta donna è una dottoressa.\nLe fa male mentre respira?\nScusami, però mi sento male.",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Mi fa male + singular body part, mi fanno male + plural: Mi fa male la testa, mi fanno male le gambe. Formal imperative: prenda, beva, si riposi.",
-    "structuredInput": [
-      {
-        "prompt": "La dottoressa dice: 'È un forte raffreddore.' Paolo ha...",
-        "options": [
-          "una malattia leggera",
-          "una malattia grave"
-        ],
-        "answer": "una malattia leggera"
-      },
-      {
-        "prompt": "La dottoressa dice: 'Prenda la medicina due volte al giorno.' Quante volte?",
-        "options": [
-          "due",
-          "una"
-        ],
-        "answer": "due"
-      }
-    ]
+  "translations": {
+    "tat-4448": "I have a headache.",
+    "tat-3256379": "My throat hurts.",
+    "tat-608992": "Is his father a doctor?",
+    "tat-1129018": "Doctor, my stomach hurts.",
+    "tat-2230879": "Eating too much is bad for your health.",
+    "tat-2975123": "The doctor gave him the medicine.",
+    "tat-631605": "He was sick last week.",
+    "tat-3540271": "My heart was filled with sorrow.",
+    "tat-2268811": "My legs still hurt.",
+    "tat-2031767": "How did you get hurt?",
+    "tat-1350667": "Is there a doctor in the house?",
+    "tat-1690299": "He looks healthy.",
+    "tat-5563893": "Please call in a doctor.",
+    "tat-3294079": "He abandoned his hope of becoming a doctor.",
+    "tat-1073983": "His brother is a very capable doctor.",
+    "tat-5470368": "They needed a doctor.",
+    "tat-2481871": "Do you have anything to relieve a headache?",
+    "tat-2347101": "I had a terrible stomachache.",
+    "tat-664260": "Which eye is hurting you?",
+    "tat-2687339": "The head is a part of the human body.",
+    "tat-2798887": "I believed that he was a doctor.",
+    "tat-3054434": "This woman is a doctor.",
+    "tat-3256847": "Does it hurt when you breathe?",
+    "tat-1922061": "Excuse me, but I feel sick."
   },
+  "sources": [
+    {
+      "id": "tat-4448",
+      "type": "tatoeba",
+      "text": "Mi fa male la testa.",
+      "translation": "I have a headache.",
+      "url": "https://tatoeba.org/en/sentences/show/4448",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1712"
+    },
+    {
+      "id": "tat-3256379",
+      "type": "tatoeba",
+      "text": "Mi fa male la gola.",
+      "translation": "My throat hurts.",
+      "url": "https://tatoeba.org/en/sentences/show/3256379",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3256233"
+    },
+    {
+      "id": "tat-608992",
+      "type": "tatoeba",
+      "text": "Suo padre è un medico?",
+      "translation": "Is his father a doctor?",
+      "url": "https://tatoeba.org/en/sentences/show/608992",
+      "author": "rado",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/287430"
+    },
+    {
+      "id": "tat-1129018",
+      "type": "tatoeba",
+      "text": "Dottore, ho male allo stomaco.",
+      "translation": "Doctor, my stomach hurts.",
+      "url": "https://tatoeba.org/en/sentences/show/1129018",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/707331"
+    },
+    {
+      "id": "tat-2230879",
+      "type": "tatoeba",
+      "text": "Mangiare troppo fa male alla salute.",
+      "translation": "Eating too much is bad for your health.",
+      "url": "https://tatoeba.org/en/sentences/show/2230879",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/536360"
+    },
+    {
+      "id": "tat-2975123",
+      "type": "tatoeba",
+      "text": "Il dottore gli ha dato la medicina.",
+      "translation": "The doctor gave him the medicine.",
+      "url": "https://tatoeba.org/en/sentences/show/2975123",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/27930"
+    },
+    {
+      "id": "tat-631605",
+      "type": "tatoeba",
+      "text": "La settimana scorsa era malato.",
+      "translation": "He was sick last week.",
+      "url": "https://tatoeba.org/en/sentences/show/631605",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/272762"
+    },
+    {
+      "id": "tat-3540271",
+      "type": "tatoeba",
+      "text": "Il mio cuore era pieno di dolore.",
+      "translation": "My heart was filled with sorrow.",
+      "url": "https://tatoeba.org/en/sentences/show/3540271",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/251241"
+    },
+    {
+      "id": "tat-2268811",
+      "type": "tatoeba",
+      "text": "Mi fanno ancora male le gambe.",
+      "translation": "My legs still hurt.",
+      "url": "https://tatoeba.org/en/sentences/show/2268811",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/250648"
+    },
+    {
+      "id": "tat-2031767",
+      "type": "tatoeba",
+      "text": "Come vi siete fatti male?",
+      "translation": "How did you get hurt?",
+      "url": "https://tatoeba.org/en/sentences/show/2031767",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1885926"
+    },
+    {
+      "id": "tat-1350667",
+      "type": "tatoeba",
+      "text": "C'è un medico nella casa?",
+      "translation": "Is there a doctor in the house?",
+      "url": "https://tatoeba.org/en/sentences/show/1350667",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/64661"
+    },
+    {
+      "id": "tat-1690299",
+      "type": "tatoeba",
+      "text": "Lui sembra di buona salute.",
+      "translation": "He looks healthy.",
+      "url": "https://tatoeba.org/en/sentences/show/1690299",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/295923"
+    },
+    {
+      "id": "tat-5563893",
+      "type": "tatoeba",
+      "text": "Chiama un dottore, per favore.",
+      "translation": "Please call in a doctor.",
+      "url": "https://tatoeba.org/en/sentences/show/5563893",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/27901"
+    },
+    {
+      "id": "tat-3294079",
+      "type": "tatoeba",
+      "text": "Lui ha abbandonato la speranza di diventare dottore.",
+      "translation": "He abandoned his hope of becoming a doctor.",
+      "url": "https://tatoeba.org/en/sentences/show/3294079",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/293631"
+    },
+    {
+      "id": "tat-1073983",
+      "type": "tatoeba",
+      "text": "Suo fratello è un dottore molto capace.",
+      "translation": "His brother is a very capable doctor.",
+      "url": "https://tatoeba.org/en/sentences/show/1073983",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/285920"
+    },
+    {
+      "id": "tat-5470368",
+      "type": "tatoeba",
+      "text": "Avevano bisogno di un medico.",
+      "translation": "They needed a doctor.",
+      "url": "https://tatoeba.org/en/sentences/show/5470368",
+      "author": "dnnywld",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2647065"
+    },
+    {
+      "id": "tat-2481871",
+      "type": "tatoeba",
+      "text": "Ha qualcosa per fare passare il mal di testa?",
+      "translation": "Do you have anything to relieve a headache?",
+      "url": "https://tatoeba.org/en/sentences/show/2481871",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/25053"
+    },
+    {
+      "id": "tat-2347101",
+      "type": "tatoeba",
+      "text": "Avevo un terribile mal di stomaco.",
+      "translation": "I had a terrible stomachache.",
+      "url": "https://tatoeba.org/en/sentences/show/2347101",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1152593"
+    },
+    {
+      "id": "tat-664260",
+      "type": "tatoeba",
+      "text": "Quale occhio ti fa male?",
+      "translation": "Which eye is hurting you?",
+      "url": "https://tatoeba.org/en/sentences/show/664260",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/664027"
+    },
+    {
+      "id": "tat-2687339",
+      "type": "tatoeba",
+      "text": "La testa è una parte del corpo umano.",
+      "translation": "The head is a part of the human body.",
+      "url": "https://tatoeba.org/en/sentences/show/2687339",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2687340"
+    },
+    {
+      "id": "tat-2798887",
+      "type": "tatoeba",
+      "text": "Credevo che fosse un dottore.",
+      "translation": "I believed that he was a doctor.",
+      "url": "https://tatoeba.org/en/sentences/show/2798887",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1202045"
+    },
+    {
+      "id": "tat-3054434",
+      "type": "tatoeba",
+      "text": "Questa donna è una dottoressa.",
+      "translation": "This woman is a doctor.",
+      "url": "https://tatoeba.org/en/sentences/show/3054434",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3054431"
+    },
+    {
+      "id": "tat-3256847",
+      "type": "tatoeba",
+      "text": "Le fa male mentre respira?",
+      "translation": "Does it hurt when you breathe?",
+      "url": "https://tatoeba.org/en/sentences/show/3256847",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/1810715"
+    },
+    {
+      "id": "tat-1922061",
+      "type": "tatoeba",
+      "text": "Scusami, però mi sento male.",
+      "translation": "Excuse me, but I feel sick.",
+      "url": "https://tatoeba.org/en/sentences/show/1922061",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/51488"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'Mi fa male la gola' means...",
-      "options": [
-        "my throat hurts",
-        "my throat is red",
-        "I like my throat"
-      ],
-      "answer": "my throat hurts"
-    },
-    {
       "type": "gap",
-      "prompt": "Mi ____ male le gambe.",
+      "prompt": "Mi fa ____ la testa.",
       "options": [
-        "fanno",
-        "fa",
-        "fai"
-      ],
-      "answer": "fanno"
-    },
-    {
-      "type": "gap",
-      "prompt": "Ho ____ di testa.",
-      "options": [
-        "mal",
+        "testa",
         "male",
-        "malo"
+        "casa"
       ],
-      "answer": "mal"
+      "answer": "male",
+      "sourceId": "tat-4448"
     },
     {
       "type": "gap",
-      "prompt": "Dottoressa: ____ questa medicina! (prendere, formal)",
+      "prompt": "Mi fa ____ la gola.",
       "options": [
-        "Prenda",
-        "Prendi",
-        "Prendere"
+        "male",
+        "salute",
+        "medico"
       ],
-      "answer": "Prenda"
+      "answer": "male",
+      "sourceId": "tat-3256379"
+    },
+    {
+      "type": "gap",
+      "prompt": "Suo padre è un ____?",
+      "options": [
+        "medico",
+        "casa",
+        "male"
+      ],
+      "answer": "medico",
+      "sourceId": "tat-608992"
+    },
+    {
+      "type": "gap",
+      "prompt": "Dottore, ho ____ allo stomaco.",
+      "options": [
+        "parte",
+        "padre",
+        "male"
+      ],
+      "answer": "male",
+      "sourceId": "tat-1129018"
+    },
+    {
+      "type": "gap",
+      "prompt": "Mangiare troppo fa ____ alla salute.",
+      "options": [
+        "male",
+        "stomaco",
+        "medico"
+      ],
+      "answer": "male",
+      "sourceId": "tat-2230879"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il ____ gli ha dato la medicina.",
+      "options": [
+        "dottore",
+        "favore",
+        "dolore"
+      ],
+      "answer": "dottore",
+      "sourceId": "tat-2975123"
+    },
+    {
+      "type": "gap",
+      "prompt": "La settimana scorsa era ____.",
+      "options": [
+        "male",
+        "favore",
+        "malato"
+      ],
+      "answer": "malato",
+      "sourceId": "tat-631605"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il mio cuore era pieno di ____.",
+      "options": [
+        "dottore",
+        "dolore",
+        "testa"
+      ],
+      "answer": "dolore",
+      "sourceId": "tat-3540271"
     },
     {
       "type": "choice",
-      "prompt": "'La ricetta' at a doctor is...",
+      "prompt": "Suo fratello è un dottore molto capace.",
       "options": [
-        "the prescription",
-        "the recipe at home",
-        "the appointment"
+        "I believed that he was a doctor.",
+        "His brother is a very capable doctor.",
+        "This woman is a doctor."
       ],
-      "answer": "the prescription"
+      "answer": "His brother is a very capable doctor.",
+      "sourceId": "tat-1073983"
     },
     {
       "type": "choice",
-      "prompt": "Say you have a fever:",
+      "prompt": "Mangiare troppo fa male alla salute.",
       "options": [
-        "Ho la febbre.",
-        "Sono la febbre.",
-        "Fa la febbre."
+        "Is his father a doctor?",
+        "Eating too much is bad for your health.",
+        "My legs still hurt."
       ],
-      "answer": "Ho la febbre."
+      "answer": "Eating too much is bad for your health.",
+      "sourceId": "tat-2230879"
+    },
+    {
+      "type": "choice",
+      "prompt": "La testa è una parte del corpo umano.",
+      "options": [
+        "He abandoned his hope of becoming a doctor.",
+        "The head is a part of the human body.",
+        "Excuse me, but I feel sick."
+      ],
+      "answer": "The head is a part of the human body.",
+      "sourceId": "tat-2687339"
+    },
+    {
+      "type": "choice",
+      "prompt": "Il mio cuore era pieno di dolore.",
+      "options": [
+        "Please call in a doctor.",
+        "My heart was filled with sorrow.",
+        "They needed a doctor."
+      ],
+      "answer": "My heart was filled with sorrow.",
+      "sourceId": "tat-3540271"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }

@@ -2,177 +2,625 @@
   "id": "it-a2-u08",
   "language": "it",
   "level": "A2",
-  "title": "Che tempo fa?",
+  "title": "Weather and seasons",
   "canDo": "Talk about weather and seasons",
   "vocab": [
     {
-      "it": "il tempo",
-      "en": "weather"
+      "it": "tempo",
+      "en": "time; time, age, period",
+      "example": "Com'è il tempo a New York?",
+      "exampleEn": "How's the weather in New York?",
+      "exampleSourceId": "tat-848806",
+      "source": "https://en.wiktionary.org/wiki/tempo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "fa caldo",
-      "en": "it is hot"
+      "it": "sole",
+      "en": "sun; star",
+      "example": "Il Sole è una stella.",
+      "exampleEn": "The sun is a star.",
+      "exampleSourceId": "tat-3616571",
+      "source": "https://en.wiktionary.org/wiki/sole#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "fa freddo",
-      "en": "it is cold"
+      "it": "freddo",
+      "en": "cold; the cold",
+      "example": "Faceva molto freddo ieri mattina.",
+      "exampleEn": "It was very cold yesterday morning.",
+      "exampleSourceId": "tat-409901",
+      "source": "https://en.wiktionary.org/wiki/freddo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "piove",
-      "en": "it rains"
+      "it": "caldo",
+      "en": "warm, hot; heat",
+      "example": "Il tè, caldo o freddo?",
+      "exampleEn": "Do you want the tea hot or iced?",
+      "exampleSourceId": "tat-470049",
+      "source": "https://en.wiktionary.org/wiki/caldo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "nevica",
-      "en": "it snows"
+      "it": "estate",
+      "en": "summer",
+      "example": "Va da qualche parte questa estate?",
+      "exampleEn": "Are you going to go anywhere this summer?",
+      "exampleSourceId": "tat-1816521",
+      "source": "https://en.wiktionary.org/wiki/estate#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "c'è il sole",
-      "en": "it is sunny"
+      "it": "vento",
+      "en": "wind; a surname",
+      "example": "C'è un vento freddo oggi.",
+      "exampleEn": "There's a cold wind today.",
+      "exampleSourceId": "tat-7072858",
+      "source": "https://en.wiktionary.org/wiki/vento#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "c'è vento",
-      "en": "it is windy"
+      "it": "pioggia",
+      "en": "rain; shower",
+      "example": "Ti piace la pioggia, vero?",
+      "exampleEn": "You like rain, don't you?",
+      "exampleSourceId": "tat-373641",
+      "source": "https://en.wiktionary.org/wiki/pioggia#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "è nuvoloso",
-      "en": "it is cloudy"
+      "it": "davvero",
+      "en": "really, in fact; certainly, seriously",
+      "example": "Il vento è davvero forte.",
+      "exampleEn": "The wind is really strong.",
+      "exampleSourceId": "tat-13450599",
+      "source": "https://en.wiktionary.org/wiki/davvero#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la pioggia",
-      "en": "rain"
+      "it": "vero",
+      "en": "true; real, genuine",
+      "example": "Ti piace la pioggia, vero?",
+      "exampleEn": "You like rain, don't you?",
+      "exampleSourceId": "tat-373641",
+      "source": "https://en.wiktionary.org/wiki/vero#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la neve",
-      "en": "snow"
+      "it": "quanto",
+      "en": "how much, how many, however much, however many; how much, however much",
+      "example": "Per quanto tempo hanno vissuto in Inghilterra?",
+      "exampleEn": "How long did they live in England?",
+      "exampleSourceId": "tat-3761769",
+      "source": "https://en.wiktionary.org/wiki/quanto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "la primavera",
-      "en": "spring"
+      "it": "parte",
+      "en": "part; deal",
+      "example": "Va da qualche parte questa estate?",
+      "exampleEn": "Are you going to go anywhere this summer?",
+      "exampleSourceId": "tat-1816521",
+      "source": "https://en.wiktionary.org/wiki/parte#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'estate",
-      "en": "summer"
+      "it": "lavoro",
+      "en": "work; labour/labor",
+      "example": "Potete finire in tempo il lavoro?",
+      "exampleEn": "Can you get the work finished in time?",
+      "exampleSourceId": "tat-2780470",
+      "source": "https://en.wiktionary.org/wiki/lavoro#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'autunno",
-      "en": "autumn"
+      "it": "qualche",
+      "en": "few; some, any",
+      "example": "Va da qualche parte questa estate?",
+      "exampleEn": "Are you going to go anywhere this summer?",
+      "exampleSourceId": "tat-1816521",
+      "source": "https://en.wiktionary.org/wiki/qualche#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "l'inverno",
-      "en": "winter"
+      "it": "nuovo",
+      "en": "new",
+      "example": "Nulla di nuovo sotto il sole.",
+      "exampleEn": "Nothing new under the sun.",
+      "exampleSourceId": "tat-708275",
+      "source": "https://en.wiktionary.org/wiki/nuovo#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "gennaio",
-      "en": "January"
+      "it": "grande",
+      "en": "really; great!",
+      "example": "Qual è più grande, il sole o la terra?",
+      "exampleEn": "Which is larger, the sun or the earth?",
+      "exampleSourceId": "tat-920669",
+      "source": "https://en.wiktionary.org/wiki/grande#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "luglio",
-      "en": "July"
+      "it": "oggi",
+      "en": "today",
+      "example": "C'è un vento freddo oggi.",
+      "exampleEn": "There's a cold wind today.",
+      "exampleSourceId": "tat-7072858",
+      "source": "https://en.wiktionary.org/wiki/oggi#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "dicembre",
-      "en": "December"
+      "it": "nulla",
+      "en": "nothing, anything; nothing",
+      "example": "Nulla di nuovo sotto il sole.",
+      "exampleEn": "Nothing new under the sun.",
+      "exampleSourceId": "tat-708275",
+      "source": "https://en.wiktionary.org/wiki/nulla#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     },
     {
-      "it": "stare + gerundio",
-      "en": "to be doing"
-    },
-    {
-      "it": "sta nevicando",
-      "en": "it is snowing (right now)"
-    },
-    {
-      "it": "la previsione",
-      "en": "forecast"
+      "it": "sotto",
+      "en": "under, beneath, underneath; below, south of",
+      "example": "Nulla di nuovo sotto il sole.",
+      "exampleEn": "Nothing new under the sun.",
+      "exampleSourceId": "tat-708275",
+      "source": "https://en.wiktionary.org/wiki/sotto#Italian",
+      "licence": "CC BY-SA 4.0",
+      "licenceStatus": "open"
     }
   ],
   "reading": {
-    "title": "Che tempo fa?",
-    "text": "In Italia il tempo cambia molto da nord a sud. In inverno a Milano fa freddo e spesso nevica, mentre in Sicilia di solito ci sono quindici gradi e c'è il sole. La primavera è la mia stagione preferita: fa bel tempo, gli alberi sono in fiore e le giornate diventano più lunghe. D'estate fa molto caldo, soprattutto a luglio e ad agosto, e molte persone vanno al mare. In autunno piove spesso e la sera fa fresco. Oggi sto guardando la previsione del tempo: domani sarà nuvoloso, nel pomeriggio pioverà e ci sarà un po' di vento. Per questo ho deciso di non andare in montagna. Mentre guardo fuori dalla finestra, sta cominciando a piovere. Resto a casa, preparo un tè caldo e leggo un libro.",
-    "source": "original text written for this app",
-    "licence": "own work"
+    "title": "Weather and seasons",
+    "text": "Faceva molto freddo ieri mattina.\nVa da qualche parte questa estate?\nCom'è il tempo a New York?\nIl Sole è una stella.\nIl tè, caldo o freddo?\nTi piace la pioggia, vero?\nC'è un vento freddo oggi.\nIl treno è arrivato in tempo.\nQual è più grande, il sole o la terra?\nLa Terra gira intorno al Sole.\nCome sarà il tempo domani?\nPer quanto tempo hanno vissuto in Inghilterra?\nHai passato una buona estate?\nQuanto tempo ci vorrà per arrivare lì?\nPotete finire in tempo il lavoro?\nChe cosa fate nel tempo libero?\nQual è il pianeta più vicino al sole?\nQuanto tempo conti di rimanere in questo paese?\nNulla di nuovo sotto il sole.\nIl vento è davvero forte.\nOggi è piuttosto freddo, ma penso che domani farà abbastanza caldo.\nQuanto tempo avete intenzione di restare?",
+    "source": "Tatoeba, native-contributed sentences (per-sentence ids, authors in sources)",
+    "licence": "CC BY 2.0 FR",
+    "licenceStatus": "open",
+    "kind": "sentence-set"
   },
-  "grammarNote": {
-    "title": "Weather uses fare and impersonal verbs: fa caldo, fa freddo, piove, nevica, c'è il sole. Stare + gerund shows an action in progress: sto leggendo, sta piovendo, stiamo mangiando.",
-    "structuredInput": [
-      {
-        "prompt": "Il testo dice: 'In Sicilia ci sono quindici gradi.' Là in inverno...",
-        "options": [
-          "non fa molto freddo",
-          "nevica sempre"
-        ],
-        "answer": "non fa molto freddo"
-      },
-      {
-        "prompt": "Il testo dice: 'Domani pioverà.' Il narratore...",
-        "options": [
-          "resta a casa",
-          "va in montagna"
-        ],
-        "answer": "resta a casa"
-      }
-    ]
+  "translations": {
+    "tat-409901": "It was very cold yesterday morning.",
+    "tat-1816521": "Are you going to go anywhere this summer?",
+    "tat-848806": "How's the weather in New York?",
+    "tat-3616571": "The sun is a star.",
+    "tat-470049": "Do you want the tea hot or iced?",
+    "tat-373641": "You like rain, don't you?",
+    "tat-7072858": "There's a cold wind today.",
+    "tat-374056": "The train arrived on time.",
+    "tat-920669": "Which is larger, the sun or the earth?",
+    "tat-691871": "The earth moves around the sun.",
+    "tat-3256386": "What will the weather be like tomorrow?",
+    "tat-3761769": "How long did they live in England?",
+    "tat-1919083": "Did you have a nice summer?",
+    "tat-2746674": "How long will it take to get there?",
+    "tat-2780470": "Can you get the work finished in time?",
+    "tat-388169": "What do you do in your free time?",
+    "tat-3973896": "Which planet is nearest to the Sun?",
+    "tat-5073114": "How long do you plan to stay in this country?",
+    "tat-708275": "Nothing new under the sun.",
+    "tat-13450599": "The wind is really strong.",
+    "tat-3343564": "It's rather cold today, but I think it'll be fairly warm tomorrow.",
+    "tat-2516220": "How long are you planning to stay?"
   },
+  "sources": [
+    {
+      "id": "tat-409901",
+      "type": "tatoeba",
+      "text": "Faceva molto freddo ieri mattina.",
+      "translation": "It was very cold yesterday morning.",
+      "url": "https://tatoeba.org/en/sentences/show/409901",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/244455"
+    },
+    {
+      "id": "tat-1816521",
+      "type": "tatoeba",
+      "text": "Va da qualche parte questa estate?",
+      "translation": "Are you going to go anywhere this summer?",
+      "url": "https://tatoeba.org/en/sentences/show/1816521",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/60201"
+    },
+    {
+      "id": "tat-848806",
+      "type": "tatoeba",
+      "text": "Com'è il tempo a New York?",
+      "translation": "How's the weather in New York?",
+      "url": "https://tatoeba.org/en/sentences/show/848806",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/35917"
+    },
+    {
+      "id": "tat-3616571",
+      "type": "tatoeba",
+      "text": "Il Sole è una stella.",
+      "translation": "The sun is a star.",
+      "url": "https://tatoeba.org/en/sentences/show/3616571",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2300598"
+    },
+    {
+      "id": "tat-470049",
+      "type": "tatoeba",
+      "text": "Il tè, caldo o freddo?",
+      "translation": "Do you want the tea hot or iced?",
+      "url": "https://tatoeba.org/en/sentences/show/470049",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/470053"
+    },
+    {
+      "id": "tat-373641",
+      "type": "tatoeba",
+      "text": "Ti piace la pioggia, vero?",
+      "translation": "You like rain, don't you?",
+      "url": "https://tatoeba.org/en/sentences/show/373641",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/20103"
+    },
+    {
+      "id": "tat-7072858",
+      "type": "tatoeba",
+      "text": "C'è un vento freddo oggi.",
+      "translation": "There's a cold wind today.",
+      "url": "https://tatoeba.org/en/sentences/show/7072858",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2985457"
+    },
+    {
+      "id": "tat-374056",
+      "type": "tatoeba",
+      "text": "Il treno è arrivato in tempo.",
+      "translation": "The train arrived on time.",
+      "url": "https://tatoeba.org/en/sentences/show/374056",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/43422"
+    },
+    {
+      "id": "tat-920669",
+      "type": "tatoeba",
+      "text": "Qual è più grande, il sole o la terra?",
+      "translation": "Which is larger, the sun or the earth?",
+      "url": "https://tatoeba.org/en/sentences/show/920669",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/275094"
+    },
+    {
+      "id": "tat-691871",
+      "type": "tatoeba",
+      "text": "La Terra gira intorno al Sole.",
+      "translation": "The earth moves around the sun.",
+      "url": "https://tatoeba.org/en/sentences/show/691871",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/277136"
+    },
+    {
+      "id": "tat-3256386",
+      "type": "tatoeba",
+      "text": "Come sarà il tempo domani?",
+      "translation": "What will the weather be like tomorrow?",
+      "url": "https://tatoeba.org/en/sentences/show/3256386",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/687444"
+    },
+    {
+      "id": "tat-3761769",
+      "type": "tatoeba",
+      "text": "Per quanto tempo hanno vissuto in Inghilterra?",
+      "translation": "How long did they live in England?",
+      "url": "https://tatoeba.org/en/sentences/show/3761769",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/305491"
+    },
+    {
+      "id": "tat-1919083",
+      "type": "tatoeba",
+      "text": "Hai passato una buona estate?",
+      "translation": "Did you have a nice summer?",
+      "url": "https://tatoeba.org/en/sentences/show/1919083",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/66730"
+    },
+    {
+      "id": "tat-2746674",
+      "type": "tatoeba",
+      "text": "Quanto tempo ci vorrà per arrivare lì?",
+      "translation": "How long will it take to get there?",
+      "url": "https://tatoeba.org/en/sentences/show/2746674",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/50865"
+    },
+    {
+      "id": "tat-2780470",
+      "type": "tatoeba",
+      "text": "Potete finire in tempo il lavoro?",
+      "translation": "Can you get the work finished in time?",
+      "url": "https://tatoeba.org/en/sentences/show/2780470",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/245430"
+    },
+    {
+      "id": "tat-388169",
+      "type": "tatoeba",
+      "text": "Che cosa fate nel tempo libero?",
+      "translation": "What do you do in your free time?",
+      "url": "https://tatoeba.org/en/sentences/show/388169",
+      "author": "Pharamp",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/23957"
+    },
+    {
+      "id": "tat-3973896",
+      "type": "tatoeba",
+      "text": "Qual è il pianeta più vicino al sole?",
+      "translation": "Which planet is nearest to the Sun?",
+      "url": "https://tatoeba.org/en/sentences/show/3973896",
+      "author": "valealb",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/3565449"
+    },
+    {
+      "id": "tat-5073114",
+      "type": "tatoeba",
+      "text": "Quanto tempo conti di rimanere in questo paese?",
+      "translation": "How long do you plan to stay in this country?",
+      "url": "https://tatoeba.org/en/sentences/show/5073114",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/59253"
+    },
+    {
+      "id": "tat-708275",
+      "type": "tatoeba",
+      "text": "Nulla di nuovo sotto il sole.",
+      "translation": "Nothing new under the sun.",
+      "url": "https://tatoeba.org/en/sentences/show/708275",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/708210"
+    },
+    {
+      "id": "tat-13450599",
+      "type": "tatoeba",
+      "text": "Il vento è davvero forte.",
+      "translation": "The wind is really strong.",
+      "url": "https://tatoeba.org/en/sentences/show/13450599",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/11796100"
+    },
+    {
+      "id": "tat-3343564",
+      "type": "tatoeba",
+      "text": "Oggi è piuttosto freddo, ma penso che domani farà abbastanza caldo.",
+      "translation": "It's rather cold today, but I think it'll be fairly warm tomorrow.",
+      "url": "https://tatoeba.org/en/sentences/show/3343564",
+      "author": "bailujia",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/242894"
+    },
+    {
+      "id": "tat-2516220",
+      "type": "tatoeba",
+      "text": "Quanto tempo avete intenzione di restare?",
+      "translation": "How long are you planning to stay?",
+      "url": "https://tatoeba.org/en/sentences/show/2516220",
+      "author": "Guybrush88",
+      "licence": "CC BY 2.0 FR",
+      "licenceStatus": "open",
+      "retrieved": "2026-12-09",
+      "translationUrl": "https://tatoeba.org/en/sentences/show/2514993"
+    }
+  ],
   "exercises": [
     {
-      "type": "choice",
-      "prompt": "'Fa freddo' means...",
+      "type": "gap",
+      "prompt": "Faceva molto ____ ieri mattina.",
       "options": [
-        "it is cold",
-        "it is far",
-        "he does cold"
+        "qualche",
+        "quanto",
+        "freddo"
       ],
-      "answer": "it is cold"
+      "answer": "freddo",
+      "sourceId": "tat-409901"
     },
     {
       "type": "gap",
-      "prompt": "In inverno ____ spesso.",
+      "prompt": "Va da qualche parte questa ____?",
       "options": [
-        "nevica",
-        "nevicano",
-        "neve"
+        "caldo",
+        "estate",
+        "vento"
       ],
-      "answer": "nevica"
+      "answer": "estate",
+      "sourceId": "tat-1816521"
     },
     {
       "type": "gap",
-      "prompt": "Adesso io ____ leggendo un libro.",
+      "prompt": "Com'è il ____ a New York?",
       "options": [
-        "sto",
-        "sono",
-        "faccio"
+        "caldo",
+        "parte",
+        "tempo"
       ],
-      "answer": "sto"
+      "answer": "tempo",
+      "sourceId": "tat-848806"
     },
     {
       "type": "gap",
-      "prompt": "Che tempo ____ oggi?",
+      "prompt": "Il ____ è una stella.",
       "options": [
-        "fa",
-        "è",
-        "ha"
+        "Sole",
+        "Pioggia",
+        "Tempo"
       ],
-      "answer": "fa"
+      "answer": "Sole",
+      "sourceId": "tat-3616571"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il tè, caldo o ____?",
+      "options": [
+        "freddo",
+        "qualche",
+        "parte"
+      ],
+      "answer": "freddo",
+      "sourceId": "tat-470049"
+    },
+    {
+      "type": "gap",
+      "prompt": "Ti piace la ____, vero?",
+      "options": [
+        "sotto",
+        "pioggia",
+        "quanto"
+      ],
+      "answer": "pioggia",
+      "sourceId": "tat-373641"
+    },
+    {
+      "type": "gap",
+      "prompt": "C'è un vento ____ oggi.",
+      "options": [
+        "nulla",
+        "tempo",
+        "freddo"
+      ],
+      "answer": "freddo",
+      "sourceId": "tat-7072858"
+    },
+    {
+      "type": "gap",
+      "prompt": "Il treno è arrivato in ____.",
+      "options": [
+        "vero",
+        "davvero",
+        "tempo"
+      ],
+      "answer": "tempo",
+      "sourceId": "tat-374056"
     },
     {
       "type": "choice",
-      "prompt": "Which is a season?",
+      "prompt": "Come sarà il tempo domani?",
       "options": [
-        "l'autunno",
-        "il vento",
-        "la neve"
+        "Nothing new under the sun.",
+        "What will the weather be like tomorrow?",
+        "The sun is a star."
       ],
-      "answer": "l'autunno"
+      "answer": "What will the weather be like tomorrow?",
+      "sourceId": "tat-3256386"
     },
     {
       "type": "choice",
-      "prompt": "'Sta piovendo' means...",
+      "prompt": "Hai passato una buona estate?",
       "options": [
-        "it is raining now",
-        "it will rain",
-        "it rained"
+        "Which is larger, the sun or the earth?",
+        "Did you have a nice summer?",
+        "Nothing new under the sun."
       ],
-      "answer": "it is raining now"
+      "answer": "Did you have a nice summer?",
+      "sourceId": "tat-1919083"
+    },
+    {
+      "type": "choice",
+      "prompt": "Il treno è arrivato in tempo.",
+      "options": [
+        "The train arrived on time.",
+        "The sun is a star.",
+        "Which is larger, the sun or the earth?"
+      ],
+      "answer": "The train arrived on time.",
+      "sourceId": "tat-374056"
+    },
+    {
+      "type": "choice",
+      "prompt": "Quanto tempo conti di rimanere in questo paese?",
+      "options": [
+        "How long do you plan to stay in this country?",
+        "How long will it take to get there?",
+        "The wind is really strong."
+      ],
+      "answer": "How long do you plan to stay in this country?",
+      "sourceId": "tat-5073114"
     }
-  ]
+  ],
+  "quality": {
+    "humanAuthored": true,
+    "selection": "native-author filter, level word-frequency filter, topic keywords, automated grammar check",
+    "nativeReview": "none yet"
+  }
 }
