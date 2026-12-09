@@ -426,7 +426,10 @@ class MainViewModel internal constructor(
                 _feedbackIntensity.value = prefs[ContentPrefs.FEEDBACK_INTENSITY] ?: "Ausgewogen"
                 _speakingIntensity.value = prefs[ContentPrefs.SPEAKING_INTENSITY] ?: "Ausgewogen"
                 _reviewFrequencyDays.value = prefs[ContentPrefs.REVIEW_FREQUENCY_DAYS] ?: 1
-                _targetRetention.value = prefs[ContentPrefs.TARGET_RETENTION] ?: 0.90f
+                _targetRetention.value = com.example.domain.language.RetentionDefaults.effective(
+                    prefs[ContentPrefs.TARGET_RETENTION],
+                    com.example.ui.screens.LearningTrackStore.load(getApplication()).level
+                )
                 _preferredFormats.value =
                     prefs[ContentPrefs.PREFERRED_FORMATS] ?: setOf("Story", "Infografik", "Medien")
                 _themeMode.value = com.example.ui.theme.ThemeMode.fromId(prefs[ContentPrefs.THEME_MODE])
