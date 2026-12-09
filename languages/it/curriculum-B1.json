@@ -1,0 +1,103 @@
+{
+  "language": "it",
+  "level": "B1",
+  "basis": "CEFR B1 can-do (Council of Europe 2020). First draft; vocabulary target 2750-3250 lemmas cumulative (design, see docs/research/LEVEL-NEEDS.md). Readings 300-600 words per config/levels.json.",
+  "units": [
+    {
+      "id": "it-b1-u01",
+      "slug": "work-career",
+      "canDo": "Talk about jobs, experience and plans",
+      "vocabThemes": "work, career",
+      "grammarFocus": "passato prossimo vs imperfetto in narrative, trapassato prossimo",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u02",
+      "slug": "news-media",
+      "canDo": "Summarise a news item and report what was said",
+      "vocabThemes": "news, media",
+      "grammarFocus": "discorso indiretto, congiunzioni (perche, anche se, mentre)",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u03",
+      "slug": "environment",
+      "canDo": "Discuss everyday environmental issues",
+      "vocabThemes": "environment",
+      "grammarFocus": "condizionale presente e passato, ipotesi del primo tipo",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u04",
+      "slug": "technology",
+      "canDo": "Describe how you use technology, give opinions",
+      "vocabThemes": "technology",
+      "grammarFocus": "pronomi combinati (me lo, glielo), si passivante",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u05",
+      "slug": "health-lifestyle",
+      "canDo": "Discuss habits and give advice",
+      "vocabThemes": "health, lifestyle",
+      "grammarFocus": "imperativo con pronomi, congiuntivo presente (intro: penso che)",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u06",
+      "slug": "travel-stories",
+      "canDo": "Tell a longer travel story",
+      "vocabThemes": "travel, stories",
+      "grammarFocus": "passato remoto in testi scritti (intro), connettivi narrativi",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u07",
+      "slug": "culture-traditions",
+      "canDo": "Explain traditions and festivals",
+      "vocabThemes": "culture, traditions",
+      "grammarFocus": "forma passiva, ci/ne avanzati, relative con cui",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u08",
+      "slug": "education",
+      "canDo": "Compare school systems, discuss studies",
+      "vocabThemes": "education",
+      "grammarFocus": "comparativi avanzati, congiuntivo dopo verbi di opinione",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u09",
+      "slug": "housing",
+      "canDo": "Rent a flat, handle problems with a landlord",
+      "vocabThemes": "housing",
+      "grammarFocus": "periodo ipotetico (se + imperfetto congiuntivo, intro), lessico formale",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u10",
+      "slug": "relationships",
+      "canDo": "Describe people and relationships",
+      "vocabThemes": "relationships",
+      "grammarFocus": "aggettivi e pronomi indefiniti, gerundio",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u11",
+      "slug": "money-consumers",
+      "canDo": "Complain, ask for a refund, compare offers",
+      "vocabThemes": "money, consumers",
+      "grammarFocus": "registro formale, richieste con condizionale, futuro anteriore (intro)",
+      "status": "planned"
+    },
+    {
+      "id": "it-b1-u12",
+      "slug": "review-b1",
+      "canDo": "Consolidate B1: longer texts and opinions",
+      "vocabThemes": "review, b1",
+      "grammarFocus": "tempi del passato e congiuntivo, connettivi di opposizione",
+      "status": "planned"
+    }
+  ]
+}
