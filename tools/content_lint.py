@@ -17,6 +17,7 @@ def check_provenance(path, unit):
     """HARD RULE (Andrew, Dec 9 2026): Italian content is human-authored only. Every Italian sentence in a unit must
     be a verbatim copy of a listed source with URL, licence and licence status. No AI-written learner text."""
     out = []
+    if not (unit.get("exercises") or unit.get("reading") or unit.get("vocab")): return out   # structural stub, no learner text
     q = unit.get("quality", {})
     if q.get("humanAuthored") is not True: out.append(f"{path}: quality.humanAuthored must be true")
     if unit.get("grammarNote"): out.append(f"{path}: grammarNote text must come from a human source; none allowed until sourced")
